@@ -1,0 +1,505 @@
+[
+ {
+  "id": "university-of-illinois-urbana-champaign",
+  "university": "University of Illinois Urbana-Champaign",
+  "city": "Urbana-Champaign",
+  "state": "IL",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Physics (optics)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Viktor Gruev",
+    "lab": "Biosensors Lab",
+    "focus": "CMOS image sensors with nanostructure spectral/polarization filters, bio-inspired multispectral imaging",
+    "url": "https://ece.illinois.edu/about/directory/faculty/vgruev"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "\"Scores on the GRE general aptitude tests verbal, quantitative, and analytical portions are optional.\" GRE At Home accepted. Intl: TOEFL iBT min 96 / IELTS 6.5 (full admission above 102 / 7.0).",
+  "deadline": "2025-12-15",
+  "deadline_note": "Only the Fall 2026 cycle is posted: Fall deadline Jan 15, 2026 and Dec 15 (2025) for complete fellowship/award consideration. Dec 15 used as the earlier date.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$90",
+  "fit": 5,
+  "fit_reason": "Gruev's lab builds multispectral and spectral-polarization CMOS sensors with nanostructure filters, a direct match to filter-on-sensor cameras.",
+  "admissions_url": "https://ece.illinois.edu/admissions/graduate/graduate-dates-and-deadlines",
+  "sources": [
+   "https://ece.illinois.edu/admissions/graduate/graduate-dates-and-deadlines",
+   "https://ece.illinois.edu/admissions/graduate/phd",
+   "https://ece.illinois.edu/admissions/graduate/admissions-requirements-and-process",
+   "https://ece.illinois.edu/about/directory/faculty/vgruev",
+   "https://biosensors.web.engr.illinois.edu/"
+  ],
+  "notes": "Only one faculty confirmed. Admits with a master's degree only if a faculty member agrees to advise (catalog, via search). Submit Preferences Form after applying."
+ },
+ {
+  "id": "purdue-university",
+  "university": "Purdue University",
+  "city": "West Lafayette",
+  "state": "IN",
+  "program": "PhD Electrical and Computer Engineering (Elmore Family School of ECE)",
+  "alt_programs": [
+   "PhD Agricultural and Biological Engineering",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Jian Jin",
+    "lab": "ABE Plant Sensor Lab (LeafSpec)",
+    "focus": "hyperspectral/multispectral leaf imaging and plant stress phenotyping",
+    "url": "https://engineering.purdue.edu/ABEPlantSensorLab/people"
+   },
+   {
+    "name": "Prof. Stanley Chan",
+    "lab": "Intelligent Imaging Lab (i2Lab)",
+    "focus": "computational imaging, photon-limited imaging, image restoration",
+    "url": "https://engineering.purdue.edu/ChanGroup/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "\"The GRE is optional for all applicants.\"",
+  "deadline": "2026-12-01",
+  "deadline_note": "Dec 1 is the priority deadline for financial support; final deadline Apr 1. Page gives month/day only, no year.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Strong computational imaging (Chan) plus a hyperspectral plant-imaging group (Jin) in ABE; Young Kim (BME) also does spectral recovery from ordinary cameras but was not confirmed on a faculty page.",
+  "admissions_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions/PhD",
+  "sources": [
+   "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions/PhD",
+   "https://engineering.purdue.edu/ABEPlantSensorLab/people",
+   "https://engineering.purdue.edu/ChanGroup/",
+   "https://engineering.purdue.edu/ChanGroup/stanleychan.html",
+   "https://www.purdue.edu/newsroom/2025/Q3/more-than-just-an-image-purdue-tech-extracts-hyperspectral-info-from-conventional-photos/"
+  ],
+  "notes": "Fee not on ECE page (points to OGSPS How to Apply). Lab people page last modified Oct 2022; Jin listed as Professor. ABE PhD deadlines not checked."
+ },
+ {
+  "id": "university-of-michigan",
+  "university": "University of Michigan",
+  "city": "Ann Arbor",
+  "state": "MI",
+  "program": "PhD Electrical and Computer Engineering (ECE Division of EECS)",
+  "alt_programs": [
+   "PhD Applied Physics",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. L. Jay Guo",
+    "lab": "Guo Lab",
+    "focus": "metasurface/plasmonic optical and structural-color filters",
+    "url": "https://guolab.engin.umich.edu/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "ECE site (via search snippet): \"GRE general test scores are no longer included in the admissions process for the PhD program.\" Direct fetch of the ECE page returned 403.",
+  "deadline": null,
+  "deadline_note": "ECE pages returned 403 on fetch. A search snippet quoted Dec 15 from an undated FAQ and a different date on the apply page; unreliable, so left null.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Guo's group designs metasurface and plasmonic color filters, relevant to spectral camera filters; Euisik Yoon (image sensors) not confirmed.",
+  "admissions_url": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/",
+  "sources": [
+   "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/",
+   "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/grad-faqs/",
+   "https://guolab.engin.umich.edu/",
+   "https://ece.engin.umich.edu/stories/jay-guo-named-emmett-leith-collegiate-professor-of-eecs"
+  ],
+  "notes": "Deadline and fee need manual check (site blocks fetch). Guo appointment confirmed by ECE news story (Emmett Leith Collegiate Professor, May 2025)."
+ },
+ {
+  "id": "northwestern-university",
+  "university": "Northwestern University",
+  "city": "Evanston",
+  "state": "IL",
+  "program": "PhD Electrical and Computer Engineering (McCormick)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Emma Alexander",
+    "lab": "Bio Inspired Vision Lab (BIVlab)",
+    "focus": "nontraditional color sensing, hyperspectral reconstruction, bio-inspired cameras",
+    "url": "http://www.alexander.vision/"
+   },
+   {
+    "name": "Prof. Aggelos Katsaggelos",
+    "lab": "Image and Video Processing Lab",
+    "focus": "image processing; hyperspectral/multispectral imaging of manuscripts (with NU-ACCESS)",
+    "url": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "\"For the Fall 2027 admissions cycle, the GRE will not be required for MS or PhD applicants.\"",
+  "deadline": "2026-12-15",
+  "deadline_note": "\"The deadline for Fall 2027 PhD applicants is December 15, 2026.\"",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Relevant color-sensing and imaging faculty but no dedicated spectral camera group confirmed.",
+  "admissions_url": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/",
+  "sources": [
+   "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/",
+   "http://www.alexander.vision/",
+   "https://ciera.northwestern.edu/directory/emma-alexander/"
+  ],
+  "notes": "Alexander is Assistant Professor of CS (confirmed on her lab site); Katsaggelos faculty status taken from a search result, not fetched, and the URL given is the ECE admissions page, not his page. Cossairt status not verified. Fee not on ECE page."
+ },
+ {
+  "id": "university-of-wisconsin-madison",
+  "university": "University of Wisconsin-Madison",
+  "city": "Madison",
+  "state": "WI",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Biological Systems Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Zongfu Yu",
+    "lab": "Photonics Lab",
+    "focus": "hyperspectral imaging, on-chip spectral sensors, multi-modal visual sensors",
+    "url": "https://photonics.engr.wisc.edu/"
+   },
+   {
+    "name": "Prof. Mikhail Kats",
+    "lab": "Kats Group",
+    "focus": "optical/thermal photonics, spectral sensing with Yu; Wisconsin Center for Semiconductor Thermal Photonics",
+    "url": "https://katsgroup.ece.wisc.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Program table: GRE \"Not required.\" Intl: English proficiency waiver applied automatically if eligible.",
+  "deadline": "2026-12-01",
+  "deadline_note": "Fall deadline \"December 1\" on the official program page (no year); admits fall only. A lab page says Dec 15; the program page is used.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 5,
+  "fit_reason": "Yu's lab builds hyperspectral imagers and spectral sensors, with Kats on thermal and spectral photonics: dedicated spectral imaging hardware.",
+  "admissions_url": "https://engineering.wisc.edu/department/electrical-computer-engineering/academics/doctor-philosophy-electrical-engineering",
+  "sources": [
+   "https://engineering.wisc.edu/department/electrical-computer-engineering/academics/doctor-philosophy-electrical-engineering",
+   "https://guide.wisc.edu/graduate/electrical-computer-engineering/electrical-computer-engineering-phd/",
+   "https://photonics.engr.wisc.edu/",
+   "https://engineering.wisc.edu/news/once-confined-to-the-lab-new-hyperspectral-imaging-tech-is-on-the-cusp-of-application-for-remote-biometric-sensing-and-much-more/"
+  ],
+  "notes": "Fee ($75 + $6 international processing) is from the official catalog via search snippet; program page says only 'one-time fee'. Yu confirmed on lab page; Kats via department news. Lab page itself does not mention hyperspectral, news pages do."
+ },
+ {
+  "id": "university-of-minnesota-twin-cities",
+  "university": "University of Minnesota Twin Cities",
+  "city": "Minneapolis",
+  "state": "MN",
+  "program": "PhD Electrical Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. James Leger",
+    "lab": "Leger Research Group",
+    "focus": "micro-optical systems with computational imaging, hyperspectral imaging",
+    "url": "https://cse.umn.edu/ece/james-leger"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "\"GRE scores are currently not required for admission to our program.\" (via search snippet of ECE page)",
+  "deadline": "2026-12-01",
+  "deadline_note": "Priority deadline Dec 1 (for additional fellowships); final deadline Mar 1. Year not stated on page.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Leger's micro-optics and computational imaging group lists hyperspectral imaging, but it is one faculty member.",
+  "admissions_url": "https://cse.umn.edu/ece/how-apply-phd",
+  "sources": [
+   "https://cse.umn.edu/ece/how-apply-phd",
+   "https://cse.umn.edu/ece/program-and-admission-faqs",
+   "https://cse.umn.edu/ece/james-leger"
+  ],
+  "notes": "Admissions page not fetched directly, only via search; fee not given on ECE pages."
+ },
+ {
+  "id": "the-ohio-state-university",
+  "university": "The Ohio State University",
+  "city": "Columbus",
+  "state": "OH",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Geodetic Science",
+   "PhD Food, Agricultural and Biological Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Dr. Niru K. Nahar",
+    "lab": "HELIOS (Hyperspectral Engine Lab for Integrated Optical Systems), ElectroScience Lab",
+    "focus": "terahertz spectroscopy and imaging, hyperspectral fusion for security",
+    "url": "https://ece.osu.edu/helios"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "\"The GRE is not required for the ECE Master's of Science or PhD graduate admission application.\" (via search snippet)",
+  "deadline": "2026-11-30",
+  "deadline_note": "Nov 30 for PhD fellowship consideration; Mar 1 for general PhD admission and other funding. Year not stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$70",
+  "fit": 3,
+  "fit_reason": "One terahertz hyperspectral lab (research associate professor, not tenure-track); few visible-band spectral camera groups confirmed.",
+  "admissions_url": "https://ece.osu.edu/graduate-admissions",
+  "sources": [
+   "https://ece.osu.edu/graduate-admissions",
+   "https://ece.osu.edu/helios"
+  ],
+  "notes": "Fee is $60 domestic, $70 international (search snippet of official page). Nahar is a Research Associate Professor, which may limit PhD advising; check."
+ },
+ {
+  "id": "washington-university-in-st-louis",
+  "university": "Washington University in St. Louis",
+  "city": "St. Louis",
+  "state": "MO",
+  "program": "PhD Electrical Engineering (Electrical & Systems Engineering)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Imaging Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Lan Yang",
+    "lab": "Yang Lab (Electrical & Systems Engineering)",
+    "focus": "photonics; AI-enhanced hyperspectral imaging for virtual tissue staining (2025 seed project)",
+    "url": "https://aihealth.wustl.edu/ai-for-health-seed-funding-program/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Engineering checklist: PhD programs have GRE optional (via search snippet).",
+  "deadline": "2026-12-01",
+  "deadline_note": "Fall PhD application closes Dec 1; decisions by Mar 15 (search snippet of engineering admissions page).",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Lan Yang has an AI hyperspectral imaging project, but spectral imaging looks secondary to her photonics work.",
+  "admissions_url": "https://engineering.wustl.edu/prospective-students/graduate-admissions/Pages/application-process.aspx",
+  "sources": [
+   "https://engineering.wustl.edu/prospective-students/graduate-admissions/Pages/application-process.aspx",
+   "https://engineering.wustl.edu/prospective-students/graduate-admissions/Pages/application-checklist.aspx",
+   "https://aihealth.wustl.edu/ai-for-health-seed-funding-program/"
+  ],
+  "notes": "ESE faculty page for Yang not fetched; confirmed only via AI for Health page listing her as Skinner Professor of ESE. Admissions pages seen via search only."
+ },
+ {
+  "id": "university-of-notre-dame",
+  "university": "University of Notre Dame",
+  "city": "Notre Dame",
+  "state": "IN",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Aerospace and Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Gary H. Bernstein",
+    "lab": "Bernstein Group / NDnano",
+    "focus": "nanoscale infrared antenna imagers; co-PI on hyperspectral nanoscale sensors project",
+    "url": "https://garyhbernstein.nd.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate School listing: \"GRE General Test optional\"; another EE page says recommended but not required.",
+  "deadline": "2026-12-15",
+  "deadline_note": "EE PhD fall deadline Dec 15 (search snippet of ND pages); year not stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 3,
+  "fit_reason": "Bernstein's nanoscale sensor work touches hyperspectral imaging, but that is one faculty member.",
+  "admissions_url": "https://graduateschool.nd.edu/degree-programs/electrical-engineering-phd---doctoral/",
+  "sources": [
+   "https://graduateschool.nd.edu/degree-programs/electrical-engineering-phd---doctoral/",
+   "https://engineering.nd.edu/departments-programs/graduate-programs/phd-in-electrical-engineering/",
+   "https://garyhbernstein.nd.edu/assets/637341/bernstein_cv_2025_11_05_for_web_page.pdf"
+  ],
+  "notes": "GRE wording conflicts between pages. Bernstein's CV dated Nov 2025 on his ND page; fee from Graduate School FAQ via search."
+ },
+ {
+  "id": "michigan-state-university",
+  "university": "Michigan State University",
+  "city": "East Lansing",
+  "state": "MI",
+  "program": "PhD Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Biosystems Engineering (BAE)",
+   "PhD Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Yuzhen Lu",
+    "lab": "Biosystems and Agricultural Engineering",
+    "focus": "hyperspectral imaging, optical sensing, machine vision for agriculture and food",
+    "url": "https://engineering.msu.edu/directory/faculty/luyuzhen"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "\"GRE aptitude scores are required for all international applicants. GRE is strongly advised for domestic students, but not required.\" Verbal below 146 or analytical below 3.0 generally not acceptable.",
+  "deadline": "2026-12-30",
+  "deadline_note": "Fall full-consideration date for admission, financial support and fellowships; later applications reviewed without guarantee. Year not stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Yuzhen Lu (BAE) works on hyperspectral imaging for agriculture; ECE side thin on spectral imaging.",
+  "admissions_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-phd",
+  "sources": [
+   "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-phd",
+   "https://engineering.msu.edu/directory/faculty/luyuzhen",
+   "https://www.canr.msu.edu/people/renfu-lu"
+  ],
+  "notes": "GRE and deadline are for ECE (via search snippet); the BAE PhD policy was not checked. Renfu Lu (USDA-ARS, BAE) is another hyperspectral lead but is a USDA researcher."
+ },
+ {
+  "id": "iowa-state-university",
+  "university": "Iowa State University",
+  "city": "Ames",
+  "state": "IA",
+  "program": "PhD Electrical Engineering (ECpE Department)",
+  "alt_programs": [
+   "PhD Agricultural and Biosystems Engineering",
+   "PhD Plant Breeding (Agronomy)"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "Graduate College page: \"GRE is optional\" and \"Program Requires GRE: No.\"",
+  "deadline": "2027-01-15",
+  "deadline_note": "Fall funding-priority deadline Jan 15; later applications still considered. Year not stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "Hyperspectral crop phenotyping exists (Singh/Soynomics group, AI Institute for Resilient Agriculture) but no faculty page was confirmed.",
+  "admissions_url": "https://www.grad-college.iastate.edu/programs/electrical_engineering",
+  "sources": [
+   "https://www.grad-college.iastate.edu/programs/electrical_engineering",
+   "https://www.psi.iastate.edu/resources/news-and-announcements/"
+  ],
+  "notes": "Labs left empty: faculty not confirmed on university pages (search budget ran out, direct page guesses failed). Candidate leads to verify: Asheesh Singh (Agronomy), Soumik Sarkar (ME)."
+ },
+ {
+  "id": "university-of-nebraska-lincoln",
+  "university": "University of Nebraska-Lincoln",
+  "city": "Lincoln",
+  "state": "NE",
+  "program": "PhD Electrical Engineering (ECE)",
+  "alt_programs": [
+   "PhD Engineering (Biological Systems Engineering)",
+   "PhD Computer Science"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "ECE lists the GRE as an optional entrance exam (via search snippet).",
+  "deadline": "2027-01-15",
+  "deadline_note": "Target date for full financial consideration (rolling admission otherwise); another page lists Dec 1 priority for computer engineering. Year not stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$50",
+  "fit": 2,
+  "fit_reason": "No spectral imaging faculty confirmed; Yufeng Ge (Biological Systems Engineering, plant hyperspectral) is a lead to verify.",
+  "admissions_url": "https://engineering.unl.edu/ece/graduate-students/admission-requirements/",
+  "sources": [
+   "https://engineering.unl.edu/ece/graduate-students/admission-requirements/",
+   "https://engineering.unl.edu/ece/phd-computer-engineering/",
+   "https://graduate.unl.edu/academics/programs/ELEC-PHD/"
+  ],
+  "notes": "Labs empty: faculty not confirmed on UNL pages. Deadline conflicts across UNL pages (Jan 15 vs Dec 1). Admissions page itself lists the $50 fee, no GRE or date."
+ },
+ {
+  "id": "case-western-reserve-university",
+  "university": "Case Western Reserve University",
+  "city": "Cleveland",
+  "state": "OH",
+  "program": "PhD Electrical Engineering (ECSE)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Computer Engineering"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "Computer Engineering PhD page: GRE \"while encouraged, is currently not required.\" EE program page still says \"waived for Fall 2021\" (outdated).",
+  "deadline": "2027-01-15",
+  "deadline_note": "Fall 2027 PhD deadline Jan 15, 2027 (midnight EST); no earlier international or fellowship date listed.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$85",
+  "fit": 2,
+  "fit_reason": "No spectral imaging faculty confirmed.",
+  "admissions_url": "https://case.edu/gradstudies/prospective-students/admissions-information/application-deadlines",
+  "sources": [
+   "https://case.edu/gradstudies/prospective-students/admissions-information/application-deadlines",
+   "https://case.edu/programs/electrical-engineering-phd",
+   "https://case.edu/engineering/electrical-computer-and-systems-engineering/academics/doctoral/phd-computer-engineering"
+  ],
+  "notes": "Labs empty: faculty directory fetch failed. Fee $85 on EE program page; other pages show $50 (conflict). GRE labeled Optional from CompE page, EE page outdated."
+ },
+ {
+  "id": "university-of-dayton",
+  "university": "University of Dayton",
+  "city": "Dayton",
+  "state": "OH",
+  "program": "PhD Electro-Optics and Photonics",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Materials Engineering"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "\"Results from the GRE are not required. However, candidates are welcome to submit a score\" (program page); an older catalog says GRE required (conflict).",
+  "deadline": null,
+  "deadline_note": "No formal deadlines on the program page (rolling); general graduate calendar lists Jun 1 for Fall.",
+  "deadline_cycle": null,
+  "fee": "$50",
+  "fit": 4,
+  "fit_reason": "Electro-Optics is a dedicated optics and photonics PhD program; no individual faculty were confirmed on a university page.",
+  "admissions_url": "https://udayton.edu/academics/programs/electro-optics-phd/index.php",
+  "sources": [
+   "https://udayton.edu/academics/programs/electro-optics-phd/index.php",
+   "https://catalog.udayton.edu/graduate/schoolofengineering/programsofstudy/electrooptics/"
+  ],
+  "notes": "Labs empty: faculty profile fetch redirected away. Leads to verify: Andrew Sarangan (optical filters), Vamsy Chodavarapu. Fee: $50 for all applicants from Summer 2027 (search snippet). PhD requires a master's with 3.5 GPA. Fit 4 is provisional."
+ },
+ {
+  "id": "university-of-illinois-chicago",
+  "university": "University of Illinois Chicago",
+  "city": "Chicago",
+  "state": "IL",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Ahmet Enis Cetin",
+    "lab": "ECE Department",
+    "focus": "computational camera design, biomedical image processing, agricultural signal processing",
+    "url": "https://ece.uic.edu/profiles/ahmet-enis-cetin/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Applicants \"do not need to submit scores\" but may if they think it helps. Intl: TOEFL iBT 80 / IELTS 6.5 / PTE 54; $100 credential fee for international credentials.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Dec 15, 2026 is the PhD date for the College of Engineering fee waiver; the page defers to the Graduate College for the general deadline.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "Cetin does computational camera design but no hyperspectral work is listed.",
+  "admissions_url": "https://ece.uic.edu/graduate/admissions/",
+  "sources": [
+   "https://ece.uic.edu/graduate/admissions/",
+   "https://ece.uic.edu/profiles/ahmet-enis-cetin/",
+   "https://ece.uic.edu/people/faculty/"
+  ],
+  "notes": "Base application fee amount not on the page (CS page says $80, unconfirmed for ECE). General Graduate College deadline not checked."
+ }
+]

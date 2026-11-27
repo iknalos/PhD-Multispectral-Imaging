@@ -1,0 +1,4 @@
+__pycache__/
+logs/
+# cached copies of vacancy pages, rebuilt by check_openings.py
+research/openings_cache/

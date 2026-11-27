@@ -1,0 +1,604 @@
+[
+ {
+  "id": "rice-university",
+  "university": "Rice University",
+  "city": "Houston",
+  "state": "TX",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Applied Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Tomasz Tkaczyk",
+    "lab": "Tkaczyk Lab (Modern Optical Instrumentation and Bio-Imaging)",
+    "focus": "snapshot hyperspectral imaging (image mapping spectrometers), miniature optics",
+    "url": "https://profiles.rice.edu/faculty/tomasz-tkaczyk"
+   },
+   {
+    "name": "Prof. Ashok Veeraraghavan",
+    "lab": "Rice Computational Imaging Group",
+    "focus": "computational cameras, lensless imaging",
+    "url": "https://computationalimaging.rice.edu/team/"
+   },
+   {
+    "name": "Prof. Kevin Kelly",
+    "lab": "Kelly Lab",
+    "focus": "compressive and single-pixel imaging",
+    "url": "https://rcqm.rice.edu/who-we-are/kevin-f-kelly"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: GRE 'optional, but strongly recommended for MS/PhD only'. International applicants need TOEFL (min 90), IELTS (min 7) or Duolingo (min 115) unless English-medium degree.",
+  "deadline": "2026-12-21",
+  "deadline_note": "ECE page lists fall PhD deadline Dec 21 (late deadline Jan 1) without stating the year; assumed to be the current cycle. No separate international deadline listed. Year not stated, so treated as the last posted cycle.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$0 (PhD fee waived)",
+  "fit": 5,
+  "fit_reason": "Tkaczyk's lab builds snapshot hyperspectral imagers, plus Veeraraghavan (computational cameras) and Kelly (compressive imaging) in the same department.",
+  "admissions_url": "https://eceweb.rice.edu/academics/graduate-programs/graduate-admissions",
+  "sources": [
+   "https://eceweb.rice.edu/academics/graduate-programs/graduate-admissions",
+   "https://profiles.rice.edu/faculty/tomasz-tkaczyk",
+   "https://computationalimaging.rice.edu/team/",
+   "https://rcqm.rice.edu/who-we-are/kevin-f-kelly"
+  ],
+  "notes": "Deadline year not stated on page. Tkaczyk is jointly Bioengineering and ECE. Veeraraghavan page does not itself mention spectral work."
+ },
+ {
+  "id": "duke-university",
+  "university": "Duke University",
+  "city": "Durham",
+  "state": "NC",
+  "program": "PhD Electrical and Computer Engineering (Pratt School of Engineering)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Michael Gehm",
+    "lab": "Sensing & Imaging theme (computational spectral imaging)",
+    "focus": "compressive and coded-aperture spectral imaging",
+    "url": "https://ece.duke.edu/people/michael-gehm/"
+   },
+   {
+    "name": "Prof. Roarke Horstmeyer",
+    "lab": "Computational Optics Lab",
+    "focus": "computational cameras and microscopes, multi-camera arrays",
+    "url": "https://horstmeyer.pratt.duke.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Duke Graduate School ECE page lists 'GRE General (Optional)'.",
+  "deadline": "2026-12-01",
+  "deadline_note": "Fall deadline Dec 1, 2026; applications after that and before 2027-02-25 reviewed subject to space and funding. No earlier international deadline found.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$105",
+  "fit": 4,
+  "fit_reason": "Gehm works on compressive spectral imaging and Horstmeyer on computational optics; no dedicated multispectral camera group found.",
+  "admissions_url": "https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering/",
+  "sources": [
+   "https://gradschool.duke.edu/academics/programs-degrees/electrical-and-computer-engineering/",
+   "https://gradschool.duke.edu/admissions/application-instructions/application-fee/",
+   "https://ece.duke.edu/people/michael-gehm/",
+   "https://horstmeyer.pratt.duke.edu/"
+  ],
+  "notes": "Fee waivers central only for US citizens/PRs. Horstmeyer page mentions multi-wavelength work but not hyperspectral explicitly. Litchinitser (metamaterials) not individually confirmed."
+ },
+ {
+  "id": "georgia-institute-of-technology",
+  "university": "Georgia Institute of Technology",
+  "city": "Atlanta",
+  "state": "GA",
+  "program": "PhD Electrical and Computer Engineering (School of ECE)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Saibal Mukhopadhyay",
+    "lab": "CogniSense (Center on Cognitive Multispectral Sensors, JUMP 2.0)",
+    "focus": "cognitive multispectral sensor systems",
+    "url": "https://ece.gatech.edu/news/2025/12/cognisense-holds-third-annual-review"
+   },
+   {
+    "name": "Prof. Ali Adibi",
+    "lab": "Photonics Research Group",
+    "focus": "reconfigurable metasurfaces, nanophotonic sensing",
+    "url": "https://ece.gatech.edu/directory/ali-adibi"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: GRE scores 'will be considered if submitted, but are not necessary'; must be within 5 years. Duolingo not accepted; TOEFL/IELTS required for international applicants.",
+  "deadline": "2026-12-16",
+  "deadline_note": "ECE page lists Dec 16 (11:59 PM ET) for Atlanta fall PhD, year not stated; TOEFL rules mention post-Jan-2026 scores so it appears current.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$105",
+  "fit": 3,
+  "fit_reason": "CogniSense center on multispectral sensors and Adibi's metasurface photonics are relevant, but no dedicated spectral camera lab confirmed.",
+  "admissions_url": "https://ece.gatech.edu/graduate-admissions",
+  "sources": [
+   "https://ece.gatech.edu/graduate-admissions",
+   "https://grad.gatech.edu/faq/knowledgebase.php?article=120",
+   "https://ece.gatech.edu/news/2025/12/cognisense-holds-third-annual-review",
+   "https://ece.gatech.edu/directory/ali-adibi"
+  ],
+  "notes": "Fee $105 international per Georgia Tech Graduate FAQ (2023 figure). CogniSense page names only Mukhopadhyay as GT lead; spectral specifics not confirmed."
+ },
+ {
+  "id": "university-of-texas-at-austin",
+  "university": "University of Texas at Austin",
+  "city": "Austin",
+  "state": "TX",
+  "program": "PhD Electrical and Computer Engineering (Chandra Family Dept of ECE)",
+  "alt_programs": [
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Shwetadwip Chowdhury",
+    "lab": "Chowdhury Lab (Center for Emerging Imaging Technologies)",
+    "focus": "co-designed optical imaging hardware and computation",
+    "url": "https://www.ece.utexas.edu/people/faculty/shwetadwip-chowdhury"
+   },
+   {
+    "name": "Prof. James Tunnell",
+    "lab": "Tunnell Lab (BME)",
+    "focus": "optical spectroscopy and imaging for cancer diagnostics",
+    "url": "https://bme.utexas.edu/about-us/faculty-directory/tunnell"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "ECE page: 'GRE scores are not considered in our application process.' TOEFL or IELTS required for international applicants.",
+  "deadline": "2026-12-01",
+  "deadline_note": "ECE lists one deadline for 2026-2027 academic year (Dec 1, 2026), PhD chosen as degree objective.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Optical computational imaging (Chowdhury) and biomedical optical spectroscopy (Tunnell) but no confirmed spectral-camera group.",
+  "admissions_url": "https://www.ece.utexas.edu/academics/graduate/admissions",
+  "sources": [
+   "https://www.ece.utexas.edu/academics/graduate/admissions",
+   "https://www.ece.utexas.edu/people/faculty/shwetadwip-chowdhury",
+   "https://bme.utexas.edu/about-us/faculty-directory/tunnell"
+  ],
+  "notes": "Fee amount not stated on page I read (null). ECE does not waive fee except for US fellowship holders; payment can be deferred. Chowdhury page does not mention spectral imaging. ARL:UT MIRA lab does multispectral remote sensing but is not a PhD faculty lab."
+ },
+ {
+  "id": "texas-am-university",
+  "university": "Texas A&M University",
+  "city": "College Station",
+  "state": "TX",
+  "program": "PhD Electrical Engineering (Dept of Electrical and Computer Engineering)",
+  "alt_programs": [
+   "PhD Materials Science and Engineering",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Yuxuan Cosmi Lin",
+    "lab": "Lin group (Materials Science and Engineering)",
+    "focus": "electrochromic hyperspectral embedding sensors (with Prof. Linda Katehi)",
+    "url": "https://news.engineering.tamu.edu/news/2026/05/12/smarter-sensors-save-time-and-energy/"
+   },
+   {
+    "name": "Prof. Anthony Filippi",
+    "lab": "Geography (imaging spectroscopy)",
+    "focus": "hyperspectral remote sensing of rivers and coastal waters",
+    "url": "https://artsci.tamu.edu/geography/contact/profiles/anthony-filippi.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE admissions page: 'The GRE is optional for all applicants.' TOEFL (code B887) or IELTS required if native language is not English; minimums not listed on page.",
+  "deadline": "2027-02-01",
+  "deadline_note": "Page lists Fall international deadline Feb 1 (domestic May 1); Feb 1 is also the departmental fellowship consideration date. Page does not give a PhD-specific date or year.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$90 (TAMU international) plus $58 EngineeringCAS",
+  "fit": 3,
+  "fit_reason": "A new hyperspectral-sensor project (Lin/Katehi) and a hyperspectral remote-sensing faculty member in Geography, but no dedicated spectral camera group in ECE.",
+  "admissions_url": "https://engineering.tamu.edu/electrical/admissions-and-aid/graduate-admissions/index.html",
+  "sources": [
+   "https://engineering.tamu.edu/electrical/admissions-and-aid/graduate-admissions/index.html",
+   "https://news.engineering.tamu.edu/news/2026/05/12/smarter-sensors-save-time-and-energy/",
+   "https://artsci.tamu.edu/geography/contact/profiles/anthony-filippi.html"
+  ],
+  "notes": "Katehi's department not confirmed. Lin is Assistant Professor in MSEN (via news article); no personal faculty page checked. College of Engineering general page also mentions Dec 15 PhD date in a search snippet, not confirmed."
+ },
+ {
+  "id": "university-of-florida",
+  "university": "University of Florida",
+  "city": "Gainesville",
+  "state": "FL",
+  "program": "PhD Electrical and Computer Engineering (Herbert Wertheim College of Engineering)",
+  "alt_programs": [
+   "PhD Agricultural and Biological Engineering (IFAS)",
+   "PhD Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Alina Zare",
+    "lab": "Machine Learning and Sensing Laboratory",
+    "focus": "hyperspectral image algorithms, soil/root and plant hyperspectral sensing",
+    "url": "https://faculty.eng.ufl.edu/machine-learning/"
+   },
+   {
+    "name": "Prof. Sanjeev Koppal",
+    "lab": "FOCUS Lab",
+    "focus": "computational photography and novel optical sensors, hyperspectral root imaging with Zare",
+    "url": "https://focus.ece.ufl.edu/news/"
+   },
+   {
+    "name": "Prof. Won Suk Lee",
+    "lab": "Precision Agriculture Lab (ABE)",
+    "focus": "multispectral/hyperspectral imaging for citrus and blueberry",
+    "url": "https://abe.ufl.edu/abe-research/pages/precag/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: 'GRE scores are not required for our program'; advises against submitting. English: IELTS 6.5 or TOEFL new scale 4.5 (4.0 per section); no waiver by language of instruction.",
+  "deadline": "2026-12-05",
+  "deadline_note": "ECE page lists PhD fall deadline Dec 5 with no year; page last updated well over a year ago.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Several faculty (Zare, Koppal, Lee) with funded hyperspectral sensing projects including hyperspectral cameras for soil and plants.",
+  "admissions_url": "https://ece.ufl.edu/admissions/graduate/",
+  "sources": [
+   "https://ece.ufl.edu/admissions/graduate/",
+   "https://ece.ufl.edu/admissions/graduate/application-procedure/",
+   "https://faculty.eng.ufl.edu/machine-learning/",
+   "https://focus.ece.ufl.edu/news/",
+   "https://abe.ufl.edu/abe-research/pages/precag/"
+  ],
+  "notes": "Application fee not stated on the ECE page (null). Koppal and Lee were taken from a search summary; current faculty status of Lee and Koppal not independently opened. Zare page confirmed ECE."
+ },
+ {
+  "id": "university-of-north-carolina-at-charlotte",
+  "university": "University of North Carolina at Charlotte",
+  "city": "Charlotte",
+  "state": "NC",
+  "program": "PhD Optical Science and Engineering (Aggarwal Dept of Physics and Optical Science)",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Applied Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. You Zhou",
+    "lab": "Zhou Lab",
+    "focus": "nanophotonics, optical metasurfaces, sensing and imaging",
+    "url": "https://physics.charlotte.edu/people/you-zhou/"
+   },
+   {
+    "name": "Prof. Susan Trammell",
+    "lab": "Trammell Lab",
+    "focus": "optical and near-infrared spectroscopy, imaging, polarimetry",
+    "url": "https://pages.charlotte.edu/susan-trammell/"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "OSE admissions page: 'A minimum combined score of 301 on the verbal and quantitative portions of the GRE revised General Test'; waived for UNC Charlotte grads of past 3 years with 3.4 major GPA and current OSE/Applied Physics MS students. An FAQ says waivers are case by case. International: TOEFL/Duolingo/IELTS unless degree from an English-official country.",
+  "deadline": "2027-03-01",
+  "deadline_note": "Page gives only a funding priority: applications completed before March 1 get best consideration for assistantships. Graduate School general deadlines per search summary: Fall priority Mar 1, final Aug 1. Year not stated.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "OSE PhD with a metasurface nanophotonics lab and a spectroscopy/imaging lab, but no confirmed hyperspectral camera group.",
+  "admissions_url": "https://physics.charlotte.edu/academics/optical-science-engineering/admissions/",
+  "sources": [
+   "https://physics.charlotte.edu/academics/optical-science-engineering/admissions/",
+   "https://physics.charlotte.edu/research/research-groups/",
+   "https://physics.charlotte.edu/people/you-zhou/",
+   "https://pages.charlotte.edu/susan-trammell/"
+  ],
+  "notes": "Fee not found on pages read. Neither lab page explicitly says hyperspectral. Program pages are old, so GRE rule may have changed; confirm with the program."
+ },
+ {
+  "id": "north-carolina-state-university",
+  "university": "North Carolina State University",
+  "city": "Raleigh",
+  "state": "NC",
+  "program": "PhD Electrical Engineering (Dept of Electrical and Computer Engineering)",
+  "alt_programs": [
+   "PhD Biological and Agricultural Engineering",
+   "PhD Joint Biomedical Engineering (UNC/NC State)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Michael Kudenov",
+    "lab": "Optical Sensing Lab (OSL)",
+    "focus": "spectral and polarimetric imaging instrumentation, UV to thermal IR, agricultural sensing",
+    "url": "https://engr.ncsu.edu/people/mwkudeno/"
+   },
+   {
+    "name": "Prof. Yuzhen Lu",
+    "lab": "Biological and Agricultural Engineering",
+    "focus": "hyperspectral imaging for plant phenotyping",
+    "url": "https://bae.ncsu.edu/people/ylu52/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: 'GRE scores are no longer required for admission. If you submit them, they will be considered.' International: TOEFL iBT ECE minimums 90 total (Speaking 19), IELTS 6.5 overall (Speaking 7.0), Duolingo 110.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE page: PhD funding consideration Dec 15; preferred deadline Feb 1; Graduate School priority June 25 (U.S.). International applicants are told to check Graduate School dates (search summary: Mar 1). Dec 15 chosen as earliest funding date.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 5,
+  "fit_reason": "Kudenov's Optical Sensing Lab builds spectral and polarimetric imagers and applies them to agriculture; Lu adds hyperspectral plant phenotyping.",
+  "admissions_url": "https://ece.ncsu.edu/grad/apply/",
+  "sources": [
+   "https://ece.ncsu.edu/grad/apply/",
+   "https://engr.ncsu.edu/people/mwkudeno/",
+   "https://ece.ncsu.edu/2025/sensing-success/",
+   "https://bae.ncsu.edu/people/ylu52/"
+  ],
+  "notes": "Application fee amount not on ECE page. Kudenov confirmed as ECE professor via NC State pages (search summary; direct ece.ncsu.edu people URL returned 404). Older ECE FAQ listed Jan 9, ignore."
+ },
+ {
+  "id": "virginia-tech",
+  "university": "Virginia Tech",
+  "city": "Blacksburg",
+  "state": "VA",
+  "program": "PhD Electrical Engineering (Bradley Dept of ECE)",
+  "alt_programs": [
+   "PhD Biological Systems Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Yiming Feng",
+    "lab": "Sustainable & Intelligent Seafood Bioprocessing Lab (BSE)",
+    "focus": "hyperspectral imaging with machine learning for seafood safety",
+    "url": "https://www.bse.vt.edu/about/people/faculty/yiming-feng.html"
+   },
+   {
+    "name": "Prof. Yizheng Zhu",
+    "lab": "Center for Photonics Technology (ECE)",
+    "focus": "quantitative optical microscopy, spectral interferometry",
+    "url": "https://photonics.ece.vt.edu/people.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: 'The GRE is optional for all applicants.' TOEFL or IELTS required for non-English-institution degrees.",
+  "deadline": "2027-01-15",
+  "deadline_note": "ECE page: Jan 15 to be fully considered for funding; international applicants Feb 20; domestic July 1. Jan 15 is the earliest. Year not stated (page footer 2026).",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$75",
+  "fit": 3,
+  "fit_reason": "Hyperspectral work exists in biological systems engineering, and ECE has photonics faculty, but no dedicated spectral imaging system group.",
+  "admissions_url": "https://ece.vt.edu/grad/phdadmissions.html",
+  "sources": [
+   "https://ece.vt.edu/grad/phdadmissions.html",
+   "https://www.bse.vt.edu/about/people/faculty/yiming-feng.html",
+   "https://photonics.ece.vt.edu/people.html"
+  ],
+  "notes": "Zhu's relevance to spectral imaging is weak; his page was not opened, only the photonics center listing. Feng's recruitment notice was for 2025."
+ },
+ {
+  "id": "university-of-virginia",
+  "university": "University of Virginia",
+  "city": "Charlottesville",
+  "state": "VA",
+  "program": "PhD Electrical Engineering (Dept of ECE)",
+  "alt_programs": [
+   "PhD Computer Engineering",
+   "PhD Data Science",
+   "PhD Systems Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Nikolaos Sidiropoulos",
+    "lab": "ECE (signal processing)",
+    "focus": "tensor fusion of multispectral and hyperspectral images",
+    "url": "https://engineering.virginia.edu/news-events/news/uva-professor-nikolaos-sidiropoulos-receives-lifetime-achievement-award-electrical-engineering"
+   },
+   {
+    "name": "Prof. Bill Basener",
+    "lab": "School of Data Science / Systems and Information Engineering",
+    "focus": "hyperspectral image processing",
+    "url": "https://datascience.virginia.edu/news/hyperspectral-imaging-qa-bill-basener"
+   },
+   {
+    "name": "Prof. Cheng Peng",
+    "lab": "Multi-Modal Computer Vision Lab (Data Science)",
+    "focus": "computational imaging and vision, invisible signals",
+    "url": "https://datascience.virginia.edu/labs/multi-modal-computer-vision-lab"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "UVA Engineering: GRE requirement waived for all 2027 applications; international applicants strongly encouraged to submit. TOEFL/IELTS/DET required for non-native speakers; TOEFL minimum was 90 for pre-Jan-2026 tests.",
+  "deadline": "2026-12-15",
+  "deadline_note": "EE PhD Fall 2027 deadline Dec 15, 2026; late applications considered until July 30, 2027 subject to funding. Computer Engineering PhD is Dec 14, 2026, no late.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$0 (no application fee for 2027 admission)",
+  "fit": 3,
+  "fit_reason": "Hyperspectral image-processing researchers (Sidiropoulos, Basener), but no spectral camera or optics hardware group.",
+  "admissions_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+  "sources": [
+   "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+   "https://engineering.virginia.edu/department/electrical-and-computer-engineering/academics/electrical-engineering-graduate-programs",
+   "https://datascience.virginia.edu/labs/multi-modal-computer-vision-lab",
+   "https://datascience.virginia.edu/news/hyperspectral-imaging-qa-bill-basener"
+  ],
+  "notes": "Admission page returned 403 to direct fetch; GRE, fee and deadline come from search summaries of the official page. Basener's Q&A is older, so current status not confirmed; Sidiropoulos and Basener not verified on current directories."
+ },
+ {
+  "id": "vanderbilt-university",
+  "university": "Vanderbilt University",
+  "city": "Nashville",
+  "state": "TN",
+  "program": "PhD Biomedical Engineering (School of Engineering)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Audrey Bowden",
+    "lab": "Bowden Biomedical Optics Laboratory (BME and ECE)",
+    "focus": "biomedical optical imaging and sensing devices",
+    "url": "https://lab.vanderbilt.edu/bowdenlab/people/"
+   },
+   {
+    "name": "Prof. Anita Mahadevan-Jansen",
+    "lab": "Biomedical Photonics / Biomedical Optics Laboratory",
+    "focus": "optical spectroscopy and hyperspectral fluorescence imaging for clinical use",
+    "url": "https://www.vanderbilt.edu/vbc/biomedical_optics_lab/members/index.php"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Engineering page: 'The GRE is not required' (School of Engineering does not require GRE for Spring and Fall 2027). International: TOEFL 89, IELTS 7.0, Duolingo 130.",
+  "deadline": "2027-01-08",
+  "deadline_note": "School of Engineering final PhD deadline Jan 8, 2027; Dec 15 recommended; Graduate School program table lists Dec 15 for ECE PhD, conflicting. Fee waiver deadline Dec 1, 2026.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$95",
+  "fit": 3,
+  "fit_reason": "Biomedical optics groups with a home-built hyperspectral fluorescence imager, but spectral imaging is one application among several.",
+  "admissions_url": "https://engineering.vanderbilt.edu/departments/electrical-computer-engineering/graduate-programs/",
+  "sources": [
+   "https://engineering.vanderbilt.edu/departments/electrical-computer-engineering/graduate-programs/",
+   "https://lab.vanderbilt.edu/bowdenlab/people/",
+   "https://www.vanderbilt.edu/vbc/biomedical_optics_lab/members/index.php",
+   "https://gradschool.vanderbilt.edu/admissions/apply/application-requirements-by-program/"
+  ],
+  "notes": "ECE graduate page read for GRE, fee, deadline. Faculty pages came via search; Mahadevan-Jansen members page 404 on direct fetch and some lab pages are old. Dec 15 vs Jan 8 conflict unresolved."
+ },
+ {
+  "id": "clemson-university",
+  "university": "Clemson University",
+  "city": "Clemson",
+  "state": "SC",
+  "program": "PhD Electrical Engineering (Holcombe Dept of ECE)",
+  "alt_programs": [
+   "PhD Photonic Science and Technology",
+   "PhD Bioengineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Eric Johnson",
+    "lab": "Micro-Photonics Lab",
+    "focus": "micro-optics and nanophotonics, spectral and polarization filtering",
+    "url": "https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/ejohnson.html"
+   },
+   {
+    "name": "Prof. Judson Ryckman",
+    "lab": "Nanophotonics Laboratory",
+    "focus": "silicon and nanophotonic devices and sensing",
+    "url": "http://cecas.clemson.edu/nanophotonics/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE FAQ: 'GRE scores are not required, but you may submit them.' An older PhD page says GRE required, so sources conflict. International: TOEFL iBT 80, IELTS 6.5, Duolingo 115.",
+  "deadline": "2027-02-01",
+  "deadline_note": "ECE FAQ: Feb 1 priority for fall, rolling to May 1. No year or PhD-specific date given.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$0",
+  "fit": 3,
+  "fit_reason": "Micro-photonics and spectral/polarization filter optics (Johnson) plus a cleanroom, but no dedicated spectral imaging group found.",
+  "admissions_url": "https://www.clemson.edu/cecas/departments/ece/academics/grad/faq.html",
+  "sources": [
+   "https://www.clemson.edu/cecas/departments/ece/academics/grad/faq.html",
+   "https://www.clemson.edu/cecas/departments/ece/research/areas/photonics.html",
+   "https://www.clemson.edu/cecas/departments/ece/academics/grad/phd_degrees.html"
+  ],
+  "notes": "FAQ says no application fee for Summer 2023 and later. Faculty known only from search summaries; Johnson's focus on filtering is from a search summary, not an opened page."
+ },
+ {
+  "id": "university-of-alabama-in-huntsville",
+  "university": "University of Alabama in Huntsville",
+  "city": "Huntsville",
+  "state": "AL",
+  "program": "PhD Optical Science and Engineering (Dept of OSE)",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Atmospheric and Earth Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Junpeng Guo",
+    "lab": "Optical Science and Engineering (Nano and Micro Devices Center)",
+    "focus": "listed OSE faculty; specific spectral work not confirmed",
+    "url": "https://www.uah.edu/science/departments/optical-science-engineering/faculty-staff-2"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate Admissions test-score page: 'GRE or MAT score not required with a 3.0 GPA or higher'. The OSE page still lists a combined 300 GRE score, so sources conflict. TOEFL iBT subscores 18, IELTS 6.5 each.",
+  "deadline": "2027-01-16",
+  "deadline_note": "Graduate programs page (search summary): Jan 16 priority for assistantship consideration, fall; international general fall deadline Aug 1 per search. Year not confirmed.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$60",
+  "fit": 2,
+  "fit_reason": "OSE research page lists optical sensors, spectropolarimetry and nanophotonics but no hyperspectral or spectral imaging program.",
+  "admissions_url": "https://www.uah.edu/admissions/graduate/apply-for-admission/test-score-requirements",
+  "sources": [
+   "https://www.uah.edu/science/departments/optical-science-engineering/admission-requirements",
+   "https://www.uah.edu/admissions/graduate/apply-for-admission/test-score-requirements",
+   "https://www.uah.edu/science/departments/optical-science-engineering",
+   "https://www.uah.edu/science/departments/optical-science-engineering/research",
+   "https://www.uah.edu/science/departments/optical-science-engineering/faculty-staff-2"
+  ],
+  "notes": "Web search quota ran out here, so faculty research was not searched. Faculty page lists no research interests. Deadline and fee come from a search summary of uah.edu pages."
+ },
+ {
+  "id": "university-of-texas-at-dallas",
+  "university": "University of Texas at Dallas",
+  "city": "Richardson",
+  "state": "TX",
+  "program": "PhD Electrical Engineering (ECE Department, Erik Jonsson School)",
+  "alt_programs": [
+   "PhD Computer Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Marc Christensen",
+    "lab": "ECE (photonics and computational imaging)",
+    "focus": "photonics, integrated optical systems, computational imaging, next-generation sensing",
+    "url": "https://ece.utdallas.edu/people/tenure-system-faculty/christensen-marc-p/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "EE PhD fact sheet lists test score as required but 'Temporarily waived', with GRE 154V/156Q/4 AW advisable. Treated as Optional; confirm for Fall 2027. English test not listed on fact sheet.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Graduate Admissions: doctoral Fall priority Dec 15, extended to Feb 1, 2026 for that cycle; closes May 1. PhD programs may set own dates.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$75",
+  "fit": 3,
+  "fit_reason": "One confirmed faculty member (Christensen) in computational imaging and photonic sensing, no spectral-camera group found.",
+  "admissions_url": "https://graduate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-and-fees/",
+  "sources": [
+   "https://graduate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-and-fees/",
+   "https://academics.utdallas.edu/fact-sheets/ecs/phd-electrical-engineering/",
+   "https://ece.utdallas.edu/people/tenure-system-faculty/",
+   "https://ece.utdallas.edu/research/"
+  ],
+  "notes": "Search quota ran out so no faculty-specific spectral search. Christensen's spectral work unconfirmed. PhD requires a master's degree and graduate GPA 3.5 per fact sheet. Fee waiver only US citizens/PRs."
+ },
+ {
+  "id": "university-of-north-carolina-at-chapel-hill",
+  "university": "University of North Carolina at Chapel Hill",
+  "city": "Chapel Hill",
+  "state": "NC",
+  "program": "PhD Biomedical Engineering (Joint UNC/NC State Lampe Department)",
+  "alt_programs": [
+   "PhD Applied Physical Sciences (materials)",
+   "PhD Physics"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "Graduate School listing and department page: 'GRE not required'; scores from last 5 years may be sent. TOEFL, IELTS or Duolingo (not older than 2 years).",
+  "deadline": "2026-12-01",
+  "deadline_note": "Joint BME PhD (fall only): all materials by Dec 1, 2026; complete by Dec 19 for departmental funding; Graduate School fellowships Dec 15 recommended.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "Joint BME program shares faculty with NC State (Kudenov spectral lab), but no spectral imaging faculty at UNC itself was confirmed.",
+  "admissions_url": "https://gradschool.sites.unc.edu/biomedical-engineering/",
+  "sources": [
+   "https://gradschool.sites.unc.edu/biomedical-engineering/",
+   "https://bme.unc.edu/graduate/doctor-of-philosophy/"
+  ],
+  "notes": "Labs null: web search quota ran out and bme.unc.edu faculty pages returned 403. Fit 2 is provisional, not a finding that nothing exists. Fee not on pages read."
+ }
+]

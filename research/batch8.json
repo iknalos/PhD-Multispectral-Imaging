@@ -1,0 +1,232 @@
+[
+ {
+  "id": "kansas-state-university",
+  "university": "Kansas State University",
+  "city": "Manhattan",
+  "state": "KS",
+  "program": "Electrical Engineering PhD (ECE)",
+  "alt_programs": "Biological & Agricultural Engineering PhD",
+  "labs": [
+   {
+    "name": "Prof. Ajay Sharda",
+    "lab": "Biological & Agricultural Engineering",
+    "focus": "unmanned vehicles and thermal infrared imaging (not confirmed as multi/hyperspectral)",
+    "url": "https://bae.k-state.edu/about/people/faculty/sharda/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE FAQ: \"The GRE is not required for admission to our graduate programs.\" Scores encouraged if taken. (Graduate School lists GRE required only for Ag Econ, CS, Industrial Eng, Pathobiology doctoral programs.)",
+  "deadline": "2027-01-01",
+  "deadline_note": "ECE FAQ: international completed applications due January 1 for fall (August); ECE grad page says Jan. 8; Graduate School says Feb. 1. Used earliest.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$75",
+  "fit": 2,
+  "fit_reason": "No spectral-imaging faculty confirmed; only a BAE faculty member with thermal infrared UAV imaging and another listing multimodal sensing/computer vision for ag machinery.",
+  "admissions_url": "https://www.k-state.edu/grad/admissions/application-process/",
+  "sources": [
+   "https://www.k-state.edu/grad/admissions/application-process/",
+   "https://www.ece.k-state.edu/academics/graduate/admission/application-faq/index.html",
+   "https://www.ece.k-state.edu/graduate/",
+   "https://ece.k-state.edu/about/people/faculty/index.html",
+   "https://bae.k-state.edu/about/people/faculty/sharda/",
+   "https://bae.k-state.edu/about/people/faculty/cheppally/index.html"
+  ],
+  "notes": "ECE faculty profiles show no optics/imaging research (Warren: wearable sensors; Sobering: low-power electronics, optical detector biasing). Cheppally (BAE, computer vision/multimodal sensing for ag machinery) and USDA adjunct Floyd Dowell not verified for spectral work. Year not stated on deadline pages."
+ },
+ {
+  "id": "university-of-kentucky",
+  "university": "University of Kentucky",
+  "city": "Lexington",
+  "state": "KY",
+  "program": "Electrical Engineering PhD",
+  "alt_programs": "",
+  "labs": [],
+  "gre": "Required",
+  "gre_note": "Graduate School lists Electrical Engineering (MS, PhD) among programs requiring GRE; Engineering admissions page also says official GRE scores required.",
+  "deadline": "2027-04-15",
+  "deadline_note": "Graduate School: \"International Deadline - April 15, 2027 (Programs may have earlier deadlines)\". Department/funding deadline not confirmed.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 1,
+  "fit_reason": "No faculty working on spectral or imaging optics could be confirmed from the pages reached.",
+  "admissions_url": "https://gradschool.uky.edu/admissions",
+  "sources": [
+   "https://gradschool.uky.edu/apply",
+   "https://gradschool.uky.edu/admissions",
+   "https://engr.uky.edu/admissions/graduate-admissions",
+   "https://ece.engr.uky.edu/",
+   "https://engr.uky.edu/people?category=1"
+  ],
+  "notes": "ECE research areas: power, computer architecture, embedded, micro/nano devices, signal processing, ML, computational EM. No imaging faculty verified; faculty list was truncated. Fit 1 is provisional."
+ },
+ {
+  "id": "university-of-tennessee-knoxville",
+  "university": "University of Tennessee, Knoxville",
+  "city": "Knoxville",
+  "state": "TN",
+  "program": "Electrical Engineering PhD (EECS)",
+  "alt_programs": "Computer Engineering PhD",
+  "labs": [
+   {
+    "name": "Prof. Hairong Qi",
+    "lab": "EECS (AICIP)",
+    "focus": "advanced imaging, hyperspectral image analysis, computer vision, ML",
+    "url": "https://eecs.utk.edu/people/hairong-qi/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "EECS: \"We do not require the GRE for any of our degree programs.\"",
+  "deadline": "2027-04-15",
+  "deadline_note": "Graduate School: F/J international online submission April 15, file completion May 15; EECS: PhD apps typically processed by April 15 for fall. Department deadlines may supersede.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "One faculty member (Qi) lists hyperspectral image analysis; no dedicated spectral camera or optics group confirmed.",
+  "admissions_url": "https://eecs.utk.edu/graduate/graduate-admissions/",
+  "sources": [
+   "https://eecs.utk.edu/graduate/",
+   "https://eecs.utk.edu/graduate/graduate-admissions/",
+   "https://gradschool.utk.edu/future-students/office-of-graduate-admissions/applying-to-graduate-school/application-deadlines/",
+   "https://eecs.utk.edu/people/hairong-qi/",
+   "https://eecs.utk.edu/people/faculty/"
+  ],
+  "notes": "Fee not found (EECS offers no fee waivers). Years not stated on deadline pages. Qi profile did not mention multispectral; lab URL not verified."
+ },
+ {
+  "id": "university-of-south-florida",
+  "university": "University of South Florida",
+  "city": "Tampa",
+  "state": "FL",
+  "program": "Electrical Engineering PhD",
+  "alt_programs": "",
+  "labs": [],
+  "gre": "Required",
+  "gre_note": "EE admission page: PhD applicants must take the General GRE; EE passing scores Verbal 146, Quantitative 155.",
+  "deadline": null,
+  "deadline_note": "No deadline found on pages reached; Graduate Studies deadlines document not readable.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Faculty not reviewed (ECE faculty page 404).",
+  "admissions_url": "https://www.usf.edu/engineering/ece/graduate-programs/admission.aspx",
+  "sources": [
+   "https://www.usf.edu/engineering/ece/graduate-programs/admission.aspx",
+   "https://www.usf.edu/engineering/ece/graduate-programs/index.aspx",
+   "https://www.usf.edu/graduate-studies/student-academics/apply-to-grad-school.aspx"
+  ],
+  "notes": "Labs, deadline, fee, fit all unconfirmed."
+ },
+ {
+  "id": "worcester-polytechnic-institute",
+  "university": "Worcester Polytechnic Institute",
+  "city": "Worcester",
+  "state": "MA",
+  "program": "Electrical and Computer Engineering PhD",
+  "alt_programs": "",
+  "labs": [],
+  "gre": null,
+  "gre_note": "ECE PhD GRE policy not found; program list page truncated before the ECE PhD entry.",
+  "deadline": "2027-01-14",
+  "deadline_note": "Graduate admissions page: Fall 2027 priority date January 14 (funding consideration); latest August 6; rolling. Not PhD-specific.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$70",
+  "fit": null,
+  "fit_reason": "Faculty not reviewed beyond ECE page mentioning MRI/electromagnetic imaging.",
+  "admissions_url": "https://www.wpi.edu/admissions/graduate",
+  "sources": [
+   "https://www.wpi.edu/admissions/graduate",
+   "https://www.wpi.edu/admissions/graduate/application-requirements",
+   "https://www.wpi.edu/academics/study/electrical-computer-engineering-phd"
+  ],
+  "notes": "Fee $70 is the general graduate fee. Labs, fit unconfirmed."
+ },
+ {
+  "id": "syracuse-university",
+  "university": "Syracuse University",
+  "city": "Syracuse",
+  "state": "NY",
+  "program": "Electrical Engineering and Computer Science PhD",
+  "alt_programs": "",
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "EECS FAQ: submitting GRE is optional, encouraged, not required (stated on a master's-focused FAQ).",
+  "deadline": "2026-12-15",
+  "deadline_note": "College of Engineering and Computer Science: \"Dec. 15 - PhD Programs\"; year not stated. EECS FAQ says rolling, Fall before April 1 (master's).",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Faculty not reviewed; EECS research areas listed are AI, robotics/autonomous sensing, cyber, wireless/radar, semiconductors/quantum.",
+  "admissions_url": "https://ecs.syracuse.edu/academics/electrical-engineering-and-computer-science",
+  "sources": [
+   "https://ecs.syracuse.edu/academics/electrical-engineering-and-computer-science",
+   "https://www.syracuse.edu/admissions-aid/application-process/graduate/deadlines/"
+  ],
+  "notes": "Fee, labs, fit unconfirmed."
+ },
+ {
+  "id": "texas-tech-university",
+  "university": "Texas Tech University",
+  "city": "Lubbock",
+  "state": "TX",
+  "program": "Electrical Engineering PhD",
+  "alt_programs": "",
+  "labs": [
+   {
+    "name": "Prof. Hamed Sari-Sarraf",
+    "lab": "Applied Vision Lab",
+    "focus": "computer vision and ML for high-throughput phenotyping (spectral not confirmed)",
+    "url": "https://appliedvisionlab.owlstown.net/"
+   }
+  ],
+  "gre": null,
+  "gre_note": "Not found.",
+  "deadline": null,
+  "deadline_note": "Graduate School how-to-apply pages did not list Fall 2027 dates.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "ECE has computer vision and nanophotonics groups but no spectral imaging work confirmed on pages reached.",
+  "admissions_url": "https://www.ttu.edu/admissions/graduate/how-to-apply/",
+  "sources": [
+   "https://www.depts.ttu.edu/ece/",
+   "https://www.depts.ttu.edu/ece/research/research_topics/Computer_Vision_Image_Signal_Analysis.php",
+   "https://www.depts.ttu.edu/ece/research/research_topics/Nanophotonics_Nanotechnology.php",
+   "https://appliedvisionlab.owlstown.net/",
+   "https://www.ttu.edu/admissions/graduate/how-to-apply/"
+  ],
+  "notes": "Nanophotonics topic page mentions Raman spectroscopy, metamaterials, plasmonics (Jiang, Lin, Bernussi, He, Nguyen) but not assigned per person. GRE, deadline, fee not found."
+ },
+ {
+  "id": "boston-university",
+  "gre": null,
+  "gre_note": "BU Engineering deadlines page: GRE requirements vary by program; no ECE PhD policy found on pages reached.",
+  "deadline": "2026-12-15",
+  "deadline_note": "BU Engineering: PhD - December 15, 2026, all PhD credentials, international and domestic; PhD not offered for spring.",
+  "deadline_cycle": "Fall 2027",
+  "sources": [
+   "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/application-deadlines-requirements/"
+  ]
+ },
+ {
+  "id": "university-of-massachusetts-amherst",
+  "gre": null,
+  "gre_note": "Not found: UMass ECE/gradschool URLs tried returned 404 or lacked the info.",
+  "sources": []
+ },
+ {
+  "id": "university-of-massachusetts-lowell",
+  "deadline": null,
+  "deadline_note": "UML says most programs have rolling admissions; no ECE or Physics PhD date posted on pages reached.",
+  "sources": [
+   "https://www.uml.edu/graduate/admissions/requirements-deadlines.aspx"
+  ]
+ },
+ {
+  "id": "university-of-connecticut",
+  "deadline": null,
+  "deadline_note": "UConn Graduate School program listing gives no Fall deadline for Electrical Engineering PhD; contact program.",
+  "sources": [
+   "https://grad.uconn.edu/programs/"
+  ]
+ }
+]

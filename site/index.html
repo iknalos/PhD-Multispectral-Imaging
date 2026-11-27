@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhD Spectral Imaging</title>
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1b1f24; --muted: #5d6673; --line: #e2e5ea;
+  --accent: #3b5bdb; --accent-soft: #e7ecff;
+  --good: #1f7a4d; --good-soft: #e3f4ea; --warn: #9a5b00; --warn-soft: #fff1d6;
+  --bad: #b42318; --bad-soft: #fde7e5; --neutral-soft: #eef0f3;
+  --row-hover: #f3f5fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111418; --panel: #181c21; --ink: #e6e9ee; --muted: #9aa3ae; --line: #2a3038;
+    --accent: #8ea6ff; --accent-soft: #1f2a4d;
+    --good: #5fd39a; --good-soft: #153325; --warn: #f2b45a; --warn-soft: #3a2a10;
+    --bad: #ff8a80; --bad-soft: #3d1a17; --neutral-soft: #232930; --row-hover: #1e232a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111418; --panel: #181c21; --ink: #e6e9ee; --muted: #9aa3ae; --line: #2a3038;
+  --accent: #8ea6ff; --accent-soft: #1f2a4d;
+  --good: #5fd39a; --good-soft: #153325; --warn: #f2b45a; --warn-soft: #3a2a10;
+  --bad: #ff8a80; --bad-soft: #3d1a17; --neutral-soft: #232930; --row-hover: #1e232a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1500px; margin: 0 auto; padding: 20px 16px 60px; }
+.hrow { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: space-between; }
+header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: -0.01em; }
+header p { margin: 0; color: var(--muted); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; background: var(--panel); }
+.seg button { border: 0; border-radius: 0; background: transparent; padding: 7px 18px; font-weight: 600; color: var(--muted); }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button.on { background: var(--accent); color: var(--panel); }
+.tabs { display: flex; gap: 4px; margin-top: 14px; border-bottom: 1px solid var(--line); }
+.tabs button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent;
+  padding: 8px 14px; font-weight: 600; color: var(--muted); }
+.tabs button.on { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs .badge { margin-left: 4px; }
+.hidden { display: none !important; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 16px 0; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; cursor: pointer; }
+.stat:hover { border-color: var(--accent); }
+.stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 12.5px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+.controls input[type=search] { flex: 1 1 240px; min-width: 0; }
+input, select, button { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 7px; padding: 6px 9px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+.count { color: var(--muted); margin-left: auto; font-size: 13px; }
+.note { background: var(--accent-soft); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 0 0 10px; }
+.tablewrap { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 1300px; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { position: sticky; top: 0; background: var(--panel); font-size: 12px; text-transform: uppercase;
+  letter-spacing: .04em; color: var(--muted); cursor: pointer; user-select: none; white-space: nowrap; z-index: 1; }
+th.sorted { color: var(--ink); }
+th .arr { opacity: .7; }
+tbody tr.main:hover { background: var(--row-hover); }
+tbody tr.main { cursor: pointer; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.fee { white-space: normal; max-width: 110px; font-size: 13px; }
+td.uni { min-width: 190px; }
+td.prog { min-width: 220px; }
+td.otitle { min-width: 340px; max-width: 520px; }
+td.otitle small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.dl { min-width: 150px; }
+.uni b { display: block; }
+.uni small, .prog small { color: var(--muted); }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; white-space: nowrap; font-weight: 600; }
+.b-good { background: var(--good-soft); color: var(--good); }
+.b-warn { background: var(--warn-soft); color: var(--warn); }
+.b-bad { background: var(--bad-soft); color: var(--bad); }
+.b-neutral { background: var(--neutral-soft); color: var(--muted); }
+a.openlink { cursor: pointer; text-decoration: none; }
+a.openlink:hover { outline: 1px solid var(--good); }
+.dl small { display: block; color: var(--muted); }
+.terms { color: var(--muted); font-size: 12px; margin-top: 2px; }
+.fit { white-space: nowrap; letter-spacing: 1px; color: var(--accent); }
+.fit .off { color: var(--line); }
+.labs { color: var(--muted); font-size: 13px; max-width: 280px; }
+select.status, select.ostatus { padding: 4px 6px; font-size: 12.5px; }
+tr.detail td { background: var(--bg); }
+tr.detail .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; padding: 6px 2px; }
+tr.detail h4 { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+tr.detail ul { margin: 0; padding-left: 18px; }
+tr.detail p { margin: 0 0 6px; }
+tr.detail .profs, tr.detail .grid { max-width: calc(100vw - 64px); }
+tr.detail .profs { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 10px; margin: 4px 2px 14px; }
+.prof { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; background: var(--panel); }
+.prof .pname { font-weight: 600; }
+.prof .ptitle, .prof .pfocus { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.prof .plinks { margin-top: 6px; font-size: 12.5px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.prof .plinks span { color: var(--muted); }
+.prof ol { margin: 6px 0 0; padding-left: 18px; font-size: 12.5px; }
+.prof ol li { margin-bottom: 3px; }
+.prof .pv { color: var(--muted); }
+.rel { display: inline-block; font-size: 10.5px; padding: 0 6px; border-radius: 9px; margin-left: 6px; vertical-align: 1px; border: 1px solid currentColor; }
+.rel.core { color: #2e9d5b; } .rel.adjacent { color: var(--muted); }
+textarea { width: 100%; min-height: 60px; font: inherit; color: var(--ink); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 7px; padding: 6px; }
+.foot { color: var(--muted); font-size: 12.5px; margin-top: 14px; }
+.foot p { margin: 4px 0; }
+.foot table { min-width: 0; width: auto; margin-top: 6px; }
+.foot th { position: static; cursor: default; }
+.foot td, .foot th { padding: 4px 10px; }
+details.health summary { cursor: pointer; margin: 8px 0 4px; }
+.empty { padding: 30px; text-align: center; color: var(--muted); }
+@media (max-width: 700px) {
+  header h1 { font-size: 19px; }
+  .count { margin-left: 0; width: 100%; }
+  .seg button { padding: 7px 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hrow">
+      <div>
+        <h1>PhD Programs: Multispectral and Spectral Imaging</h1>
+        <p id="sub"></p>
+      </div>
+      <div class="seg" id="area" role="group" aria-label="Area">
+        <button data-a="All">All</button><button data-a="US">US</button><button data-a="Europe">Europe</button>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button data-v="programs">Programs</button>
+      <button data-v="openings">Openings <span class="badge b-bad hidden" id="newcount"></span></button>
+    </nav>
+  </header>
+
+  <section id="vPrograms">
+    <div class="stats" id="stats"></div>
+
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search university, professor, lab, topic, state, country...">
+      <select id="fGre" title="GRE policy">
+        <option value="">GRE: any</option>
+        <option value="nogre">GRE not needed</option>
+        <option value="Not considered">Not considered</option>
+        <option value="Optional">Optional</option>
+        <option value="Required">Required</option>
+      </select>
+      <select id="fFit" title="Research fit">
+        <option value="0">Fit: any</option>
+        <option value="5">Fit 5 only</option>
+        <option value="4">Fit 4+</option>
+        <option value="3">Fit 3+</option>
+      </select>
+      <select id="fDl" title="Deadline">
+        <option value="">Deadline: any</option>
+        <option value="open">Still open</option>
+        <option value="30">Next 30 days</option>
+        <option value="60">Next 60 days</option>
+        <option value="passed">Passed</option>
+      </select>
+      <select id="fRegion" title="Region or country"></select>
+      <select id="fStatus" title="My status">
+        <option value="">My status: any</option>
+        <option value="__any">Marked by me</option>
+      </select>
+      <button id="csv" title="Download the current view as CSV">Export CSV</button>
+      <button class="themebtn" title="Toggle light/dark">Theme</button>
+      <span class="count" id="count"></span>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead><tr id="head"></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+
+    <div class="foot" id="foot"></div>
+  </section>
+
+  <section id="vOpenings" class="hidden">
+    <div class="stats" id="ostats"></div>
+    <div class="note hidden" id="onote"></div>
+
+    <div class="controls">
+      <input type="search" id="oq" placeholder="Search position, university, keyword...">
+      <select id="oShow" title="Which openings">
+        <option value="open">Open now</option>
+        <option value="new">New since my last visit</option>
+        <option value="all">All, including closed</option>
+      </select>
+      <select id="oRel" title="Match strength">
+        <option value="">Match: any</option>
+        <option value="core">Core spectral-imaging only</option>
+      </select>
+      <select id="oCountry" title="Country"></select>
+      <select id="oStatus" title="My status">
+        <option value="">My status: any</option>
+        <option value="__any">Marked by me</option>
+      </select>
+      <button class="themebtn" title="Toggle light/dark">Theme</button>
+      <span class="count" id="ocount"></span>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead><tr id="ohead"></tr></thead>
+        <tbody id="obody"></tbody>
+      </table>
+    </div>
+
+    <div class="foot" id="ofoot"></div>
+  </section>
+</div>
+
+<script>
+// cache-busting so a page left open picks up the daily openings file on reload
+(function () { var t = Date.now(); document.write('<script src="data.js?t=' + t + '"><\/script><script src="openings.js?t=' + t + '"><\/script>'); })();
+</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = (window.UNIS || []).slice();
+  var META = window.META || {};
+  var OMETA = window.OPENINGS_META || null;
+  // storage keys: never rename the first two (they hold the user's saved status and notes)
+  var STATUS_KEY = "usphd_status_v1";
+  var NOTES_KEY = "usphd_notes_v1";
+  var OSTATUS_KEY = "usphd_openstatus_v1";
+  var SEEN_KEY = "usphd_seen_openings_v1";
+  var AREA_KEY = "usphd_area";
+  var STATUSES = ["", "Interested", "Emailed PI", "PI replied", "Applying", "Submitted", "Interview", "Admit", "Reject", "Skip"];
+  var OSTATUSES = ["", "Interested", "Emailed PI", "Applying", "Submitted", "Interview", "Offer", "Reject", "Not a fit"];
+
+  function load(key) { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } }
+  function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+  var status = load(STATUS_KEY), notes = load(NOTES_KEY), ostatus = load(OSTATUS_KEY), seen = load(SEEN_KEY);
+  var area = "All";
+  try { area = localStorage.getItem(AREA_KEY) || "All"; } catch (e) {}
+  try { var qa = new URLSearchParams(location.search).get("area"); if (qa) area = qa.charAt(0).toUpperCase() + qa.slice(1).toLowerCase(); } catch (e) {}
+  if (area === "Us") area = "US";
+  if (["All", "US", "Europe"].indexOf(area) < 0) area = "All";
+  var view = location.hash === "#openings" ? "openings" : "programs";
+
+  try { var t = localStorage.getItem("usphd_theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+
+  var REGION = {
+    Northeast: "CT ME MA NH RI VT NJ NY PA",
+    Midwest: "IL IN MI OH WI IA KS MN MO NE ND SD",
+    South: "DE DC FL GA MD NC SC VA WV AL KY MS TN AR LA OK TX",
+    West: "AZ CO ID MT NV NM UT WY AK CA HI OR WA"
+  };
+  function regionOf(st) { for (var r in REGION) if ((" " + REGION[r] + " ").indexOf(" " + st + " ") >= 0) return r; return ""; }
+
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var todayISO = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
+  function daysLeft(d) {
+    if (!d) return null;
+    var p = String(d).split("-"); var dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    return Math.round((dt - today) / 86400000);
+  }
+  function rankNum(r) {
+    if (r == null || r === "") return 99999;
+    var s = String(r).replace(/^=/, "");
+    if (/^NR/i.test(s)) return 99998;
+    var m = s.match(/\d+/); return m ? +m[0] : 99999;
+  }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function fmtDate(d) {
+    if (!d) return "";
+    var p = String(d).slice(0, 10).split("-"); var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1] - 1];
+    return m + " " + (+p[2]) + ", " + p[0];
+  }
+  function nname(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  function val(id) { return document.getElementById(id).value; }
+  function setVal(id, v) { document.getElementById(id).value = v; }
+  function inArea(x) { return area === "All" || x === area; }
+
+  var byId = {}, byName = {};
+  DATA.forEach(function (u) {
+    u.area = u.area || "US";
+    u.region = u.area === "US" ? regionOf(u.state) : (u.country || "");
+    u._dl = daysLeft(u.deadline);
+    u._qs = rankNum(u.qs);
+    u._dept = rankNum(u.dept_rank);
+    u._labtext = (u.labs || []).map(function (l) { return [l.name, l.lab, l.focus].join(" "); }).join(" ");
+    byId[u.id] = u; byName[nname(u.university)] = u.id;
+  });
+  // default order: fit desc, then QS asc; the "#" column keeps this order (numbered within the chosen area)
+  DATA.sort(function (a, b) { return (b.fit - a.fit) || (a._qs - b._qs) || a.university.localeCompare(b.university); });
+  var areaCount = {};
+  DATA.forEach(function (u, i) { u._idx = i + 1; areaCount[u.area] = (areaCount[u.area] || 0) + 1; u._ai = areaCount[u.area]; });
+  var EU_COUNTRIES = DATA.filter(function (u) { return u.area !== "US"; }).map(function (u) { return u.country; })
+    .filter(function (c, i, a) { return c && a.indexOf(c) === i; }).sort();
+
+  // ---- openings: results of the daily check plus positions found by hand during research
+  function tkey(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 40); }
+  var OPEN = (window.OPENINGS || []).map(function (o) { o.origin = "check"; return o; });
+  var haveUrl = {}, haveTitle = {};
+  OPEN.forEach(function (o) {
+    if (!o.uni_id && o.org && byName[nname(o.org)]) o.uni_id = byName[nname(o.org)];
+    if (o.url) haveUrl[o.url] = 1;
+    haveTitle[(o.uni_id || nname(o.org)) + "|" + tkey(o.title)] = 1;
+  });
+  // the same post found by hand and by the daily check often has a different title and link (job-board mirror)
+  var GENERIC = { candidate: 1, doctoral: 1, student: 1, students: 1, position: 1, positions: 1, scholarship: 1, research: 1, researcher: 1, with: 1, focus: 1, from: 1, within: 1 };
+  function words(s) { return nname(s).split(" ").filter(function (w) { return w.length > 3 && !GENERIC[w]; }); }
+  function similar(a, b) {
+    var A = words(a), B = {}, nb = 0;
+    words(b).forEach(function (w) { if (!B[w]) { B[w] = 1; nb++; } });
+    if (!A.length || !nb) return false;
+    var hit = A.filter(function (w, i) { return B[w] && A.indexOf(w) === i; }).length;
+    return hit / Math.min(A.length, nb) >= 0.6;
+  }
+  DATA.forEach(function (u) {
+    (u.open_positions || []).forEach(function (p, i) {
+      if ((p.url && haveUrl[p.url]) || haveTitle[u.id + "|" + tkey(p.title)]) return;
+      if (OPEN.some(function (o) { return o.origin === "check" && o.uni_id === u.id && similar(p.title, o.title); })) return;
+      OPEN.push({ id: "research-" + u.id + "-" + i, title: p.title, org: u.university, uni_id: u.id, country: u.country, url: p.url,
+        deadline: p.deadline, posted: null, first_seen: META.researched || null, active: true, relevance: "research",
+        matched: [], snippet: p.note || "", source: "Found during research", origin: "research" });
+    });
+  });
+  OPEN.forEach(function (o) {
+    var u = o.uni_id && byId[o.uni_id];
+    o._dl = daysLeft(o.deadline);
+    o._open = o.active !== false && (o._dl == null || o._dl >= 0);
+    o._uni = u ? u.university : (o.org || "");
+    o._country = o.country || (u && u.country) || "";
+    o._area = u ? u.area : (o._country && o._country !== "USA" ? "Europe" : "US");
+    o._new = o._open && !seen[o.id];
+  });
+  var openByUni = {};
+  OPEN.forEach(function (o) { if (o._open && o.uni_id) (openByUni[o.uni_id] = openByUni[o.uni_id] || []).push(o); });
+  // Nordic rows: with no published doctoral round, the earliest closing open position stands in for the deadline
+  DATA.forEach(function (u) {
+    if (u.area === "US" || (u.deadline && u._dl >= 0)) return;
+    var ds = (openByUni[u.id] || []).filter(function (o) { return o._dl != null; }).sort(function (a, b) { return a._dl - b._dl; });
+    if (ds.length) { u._posDeadline = ds[0].deadline; u._dl = ds[0]._dl; }
+  });
+
+  // ================= Programs view =================
+  var COLS = [
+    { key: "_idx", label: "#", num: true },
+    { key: "university", label: "University" },
+    { key: "_qs", label: "QS 2027", num: true },
+    { key: "_dept", label: "Dept rank (QS EE)", num: true },
+    { key: "program", label: "Best-fit program" },
+    { key: "gre", label: "GRE" },
+    { key: "_dl", label: "Deadline", num: true },
+    { key: "fee", label: "Fee" },
+    { key: "fit", label: "Fit", num: true },
+    { key: "_labtext", label: "Spectral / imaging faculty" },
+    { key: "_status", label: "My status" }
+  ];
+  var sortKey = "_idx", sortDir = 1, openId = null;
+
+  function greBadge(u) {
+    var g = u.gre;
+    if (u.area !== "US" && (!g || g === "Not considered")) return '<span class="badge b-good" title="Nordic universities do not use the GRE">Not used</span>';
+    if (g === "Not considered") return '<span class="badge b-good">Not considered</span>';
+    if (g === "Optional") return '<span class="badge b-good">Optional</span>';
+    if (g === "Required") return '<span class="badge b-bad">Required</span>';
+    return '<span class="badge b-neutral">Unverified</span>';
+  }
+  function openBadge(u) {
+    var n = (openByUni[u.id] || []).length;
+    return n ? ' <a class="openlink badge b-good" data-uni="' + esc(u.id) + '" title="Show these openings">' + n + " open now</a>" : "";
+  }
+  function dlBadge(d) {
+    var cls = d < 0 ? "b-neutral" : d <= 21 ? "b-bad" : d <= 45 ? "b-warn" : "b-good";
+    return '<span class="badge ' + cls + '">' + (d < 0 ? "passed" : d === 0 ? "today" : d + " days") + "</span>";
+  }
+  function dlCell(u) {
+    if (u.area !== "US") {
+      if (u._posDeadline)
+        return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u._posDeadline) + "</span> " + dlBadge(u._dl) + openBadge(u) + "<small>earliest open position closes</small></div>";
+      if (!u.deadline || u._dl < 0)
+        return '<div class="dl"><span class="badge b-neutral" title="' + esc(u.deadline_cycle || "") + '">Posted positions</span>' + openBadge(u) + "<small>no yearly deadline</small></div>";
+      return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u.deadline) + "</span> " + dlBadge(u._dl) + openBadge(u) +
+        '<small title="' + esc(u.deadline_cycle || "") + '">doctoral programme round</small></div>';
+    }
+    if (!u.deadline) return '<span class="badge b-neutral">' + esc(u.deadline_note ? "See note" : "Unverified") + "</span>";
+    var cyc = u.deadline_estimated ? '<small title="' + esc(u.deadline_cycle) + '">estimated from last cycle</small>'
+      : u.deadline_cycle && u.deadline_cycle !== "Fall 2027" ? '<small title="' + esc(u.deadline_cycle) + '">year not printed, verify</small>' : "";
+    return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u.deadline) + "</span> " + dlBadge(u._dl) + cyc + "</div>";
+  }
+  function fitDots(n) {
+    var s = ""; for (var i = 1; i <= 5; i++) s += i <= n ? "&#9679;" : '<span class="off">&#9679;</span>';
+    return '<span class="fit" title="Research fit ' + n + '/5">' + s + "</span>";
+  }
+
+  function filtered() {
+    var q = val("q").trim().toLowerCase();
+    var g = val("fGre"), f = +val("fFit"), dl = val("fDl"), rg = val("fRegion"), st = val("fStatus");
+    return DATA.filter(function (u) {
+      if (!inArea(u.area)) return false;
+      if (q) {
+        var hay = [u.university, u.city, u.state, u.country, u.program, u.alt_programs, u._labtext, u.fit_reason, u.notes, status[u.id] || "", notes[u.id] || ""].join(" ").toLowerCase();
+        if (q.split(/\s+/).some(function (w) { return hay.indexOf(w) < 0; })) return false;
+      }
+      if (g === "nogre" && u.gre === "Required") return false;
+      if (g === "nogre" && !u.gre && u.area === "US") return false;
+      if (g && g !== "nogre" && u.gre !== g) return false;
+      if (f && u.fit < f) return false;
+      if (dl === "open" && !(u._dl == null || u._dl >= 0)) return false;
+      if (dl === "passed" && !(u._dl != null && u._dl < 0)) return false;
+      if ((dl === "30" || dl === "60") && !(u._dl != null && u._dl >= 0 && u._dl <= +dl)) return false;
+      if (rg && u.region !== rg) return false;
+      if (st === "__any" && !status[u.id]) return false;
+      if (st && st !== "__any" && status[u.id] !== st) return false;
+      return true;
+    });
+  }
+
+  function sortRows(rows) {
+    return rows.sort(function (a, b) {
+      var x, y;
+      if (sortKey === "_status") { x = STATUSES.indexOf(status[a.id] || ""); y = STATUSES.indexOf(status[b.id] || ""); if (!x) x = 99; if (!y) y = 99; }
+      else { x = a[sortKey]; y = b[sortKey]; }
+      if (sortKey === "_dl") { if (x == null) x = 99999; if (y == null) y = 99999; if (x < 0) x += 100000; if (y < 0) y += 100000; }
+      if (typeof x === "string" || typeof y === "string") return String(x || "~").localeCompare(String(y || "~")) * sortDir;
+      return ((x == null ? 99999 : x) - (y == null ? 99999 : y)) * sortDir || a._idx - b._idx;
+    });
+  }
+
+  function headHtml(cols, key, dir) {
+    return cols.map(function (c) {
+      var on = c.key === key;
+      return '<th data-k="' + c.key + '" class="' + (on ? "sorted" : "") + '">' + c.label + (on ? ' <span class="arr">' + (dir > 0 ? "&#9650;" : "&#9660;") + "</span>" : "") + "</th>";
+    }).join("");
+  }
+
+  function selectHtml(cls, list, cur, id) {
+    return '<select class="' + cls + '" data-id="' + esc(id) + '">' + list.map(function (s) {
+      return "<option" + (cur === s || (!cur && !s) ? " selected" : "") + ' value="' + s + '">' + (s || "-") + "</option>";
+    }).join("") + "</select>";
+  }
+
+  function detailRow(u) {
+    var eu = u.area !== "US";
+    var A = function (url, text) { return url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + text + "</a>" : ""; };
+    var profs = (u.labs || []).map(function (l) {
+      var scholar = l.scholar_url ? A(l.scholar_url, "Google Scholar &#8599;")
+        : A("https://scholar.google.com/citations?view_op=search_authors&mauthors=" + encodeURIComponent(l.name + " " + u.university), "Find on Google Scholar &#8599;");
+      var links = [
+        l.lab_url ? A(l.lab_url, "Lab page &#8599;") : "",
+        l.profile_url && l.profile_url !== l.lab_url ? A(l.profile_url, "University profile &#8599;") : "",
+        scholar,
+        l.pubs_url ? A(l.pubs_url, "Publications list &#8599;") : "",
+        l.openalex_url ? A(l.openalex_url, "All papers, OpenAlex &#8599;") : "",
+        l.orcid ? A("https://orcid.org/" + String(l.orcid).replace(/^.*orcid\.org\//, ""), "ORCID &#8599;") : ""
+      ].filter(Boolean);
+      if (!l.lab_url && !l.profile_url && l.url) links.unshift(A(l.url, "Page &#8599;"));
+      var stats = l.works_count ? "<span>" + l.works_count + " works, " + (l.cited_by_count || 0).toLocaleString() + " citations</span>" : "";
+      var pubs = (l.recent || []).map(function (w) {
+        return "<li>" + A(w.url, esc(w.title)) + ' <span class="pv">' + esc([w.venue, w.year].filter(Boolean).join(", ")) + "</span></li>";
+      }).join("");
+      var pubsBlock = pubs ? "<ol>" + pubs + "</ol>"
+        : (l.pubs_checked ? '<div class="pfocus">No papers from 2022 on found in OpenAlex. Use the Scholar link.</div>' : "");
+      return '<div class="prof"><div class="pname">' + (l.url ? A(l.url, esc(l.name)) : esc(l.name)) +
+        (l.relevance ? '<span class="rel ' + esc(l.relevance) + '">' + esc(l.relevance) + "</span>" : "") + "</div>" +
+        (l.title ? '<div class="ptitle">' + esc(l.title) + "</div>" : "") +
+        '<div class="pfocus">' + esc([l.lab, l.focus].filter(Boolean).join(": ")) + "</div>" +
+        '<div class="plinks">' + links.join("") + stats + "</div>" +
+        (pubs ? '<div class="ptitle" style="margin-top:6px">Recent papers</div>' : "") + pubsBlock + "</div>";
+    }).join("") || "<p>None verified</p>";
+    var src = (u.sources || []).map(function (s) { return '<li><a href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(s.replace(/^https?:\/\//, "").slice(0, 90)) + "</a></li>"; }).join("");
+    var ops = openByUni[u.id] || [];
+    var euBlock = !eu ? "" :
+      "<h4>Pay and fees</h4><p>" + esc(u.salary || "Pay not stated on the pages checked") + (u.fee ? ". Fee: " + esc(u.fee) : "") + "</p>" +
+      "<h4>Open positions now</h4>" + (ops.length ? "<ul>" + ops.map(function (o) {
+        return "<li>" + (o.url ? '<a href="' + esc(o.url) + '" target="_blank" rel="noopener">' + esc(o.title) + "</a>" : esc(o.title)) + (o.deadline ? ", deadline " + fmtDate(o.deadline) : "") + "</li>";
+      }).join("") + "</ul>" : "<p>None found right now.</p>") +
+      (u.jobs_url ? '<p><a href="' + esc(u.jobs_url) + '" target="_blank" rel="noopener">Vacancies page' + (u.jobs_platform ? ", " + esc(u.jobs_platform) : "") + " &#8599;</a></p>" : "");
+    return '<tr class="detail"><td colspan="' + COLS.length + '">' +
+      "<h4 style='margin:6px 2px 4px'>Faculty to contact (" + (u.labs || []).length + ")</h4>" +
+      '<div class="profs">' + profs + "</div>" +
+      (u.faculty_note ? '<p style="margin:-6px 2px 12px;color:var(--muted);font-size:12.5px">' + esc(u.faculty_note) + "</p>" : "") +
+      '<div class="grid">' +
+      "<div>" + (u.alt_programs ? "<h4>Other programs</h4><p>" + esc(u.alt_programs) + "</p>" : "") +
+      "<h4" + (u.alt_programs ? " style='margin-top:10px'" : "") + ">Why this fit score</h4><p>" + esc(u.fit_reason || "") + "</p></div>" +
+      "<div>" + (eu
+        ? "<h4>How admission works</h4><p>" + esc(u.deadline_note || "") + (u.deadline_cycle ? " " + esc(u.deadline_cycle) + "." : "") + (u.deadline ? " Next round: " + fmtDate(u.deadline) + "." : "") + "</p>" +
+          "<h4>English / GRE</h4><p>" + esc(u.gre_note || "GRE not used") + "</p>"
+        : "<h4>GRE</h4><p>" + esc(u.gre || "Unverified") + (u.gre_note ? ": " + esc(u.gre_note) : "") + "</p>" +
+          "<h4>Deadline</h4><p>" + (u.deadline ? fmtDate(u.deadline) : "Unverified") + (u.deadline_cycle ? " (" + esc(u.deadline_cycle) + ")" : "") + (u.deadline_note ? ". " + esc(u.deadline_note) : "") + "</p>") +
+      euBlock +
+      "<h4>Rankings</h4><p>QS 2027: " + esc(u.qs || (u.type === "institute" ? "not ranked, research institute" : "n/a")) + (u.qs_note ? " (" + esc(u.qs_note) + ")" : "") + ". QS Electrical Engineering subject 2026: " + esc(u.dept_rank || "not found in the published top 550") + (u.usnews_ee ? ". US News grad EE 2026: " + esc(u.usnews_ee) : "") + "</p>" +
+      (u.notes ? "<h4>Notes</h4><p>" + esc(u.notes) + "</p>" : "") +
+      (u.admissions_url ? '<p><a href="' + esc(u.admissions_url) + '" target="_blank" rel="noopener">Admissions page &#8599;</a></p>' : "") + "</div>" +
+      "<div><h4>My notes</h4><textarea data-id=\"" + esc(u.id) + "\" placeholder=\"PI emails, portal login, recommender status...\">" + esc(notes[u.id] || "") + "</textarea>" +
+      "<h4 style='margin-top:10px'>Sources</h4><ul>" + src + "</ul></div>" +
+      "</div></td></tr>";
+  }
+
+  function render() {
+    document.getElementById("head").innerHTML = headHtml(COLS, sortKey, sortDir);
+    var rows = sortRows(filtered());
+    var total = DATA.filter(function (u) { return inArea(u.area); }).length;
+    document.getElementById("count").textContent = rows.length + " of " + total + " shown";
+    if (!rows.length) { document.getElementById("body").innerHTML = '<tr><td class="empty" colspan="' + COLS.length + '">No programs match these filters.</td></tr>'; return; }
+    document.getElementById("body").innerHTML = rows.map(function (u) {
+      var labs = (u.labs || []).map(function (l) { return esc(l.name.replace(/^Prof\.?\s*/i, "").replace(/^Dr\.?\s*/i, "")); }).join(", ");
+      var main = '<tr class="main" data-id="' + esc(u.id) + '">' +
+        '<td class="num">' + (area === "All" ? u._idx : u._ai) + "</td>" +
+        '<td class="uni"><b>' + esc(u.university) + "</b><small>" + esc([u.city, u.area === "US" ? u.state : u.country].filter(Boolean).join(", ")) + (u.type === "institute" ? " &middot; research institute" : "") + "</small></td>" +
+        '<td class="num">' + esc(u.qs || (u.type === "institute" ? "institute" : "n/a")) + "</td>" +
+        '<td class="num">' + (u.dept_rank ? esc(u.dept_rank) : '<span style="color:var(--muted)">-</span>') + "</td>" +
+        '<td class="prog">' + esc(u.program || "") + "</td>" +
+        "<td>" + greBadge(u) + "</td>" +
+        "<td>" + dlCell(u) + "</td>" +
+        (u.area === "US" ? '<td class="num fee">' + esc(u.fee || "") + "</td>"
+          : '<td class="num fee" title="' + esc((u.fee || "") + (u.salary ? " | Pay: " + u.salary : "")) + '">' +
+            (/no application fee/i.test(u.fee || "") ? "None" : "Not stated") + (u.salary ? '<div class="terms">salaried</div>' : "") + "</td>") +
+        "<td>" + fitDots(u.fit) + "</td>" +
+        '<td class="labs">' + labs + "</td>" +
+        "<td>" + selectHtml("status", STATUSES, status[u.id], u.id) + "</td></tr>";
+      return main + (openId === u.id ? detailRow(u) : "");
+    }).join("");
+  }
+
+  function statCards(boxId, cards, after) {
+    var box = document.getElementById(boxId);
+    box.innerHTML = cards.map(function (c, i) { return '<div class="stat" data-i="' + i + '"><b>' + c[0] + "</b><span>" + c[1] + "</span></div>"; }).join("");
+    Array.prototype.forEach.call(box.children, function (el) { el.onclick = function () { cards[+el.getAttribute("data-i")][2](); after(); }; });
+  }
+  function openInArea() { return OPEN.filter(function (o) { return inArea(o._area); }); }
+
+  function renderStats() {
+    var A = DATA.filter(function (u) { return inArea(u.area); });
+    var soon = A.filter(function (u) { return u._dl != null && u._dl >= 0 && u._dl <= 30; }).length;
+    var nogre = A.filter(function (u) { return u.gre === "Optional" || u.gre === "Not considered" || (u.area !== "US" && !u.gre); }).length;
+    var f5 = A.filter(function (u) { return u.fit === 5; }).length;
+    var mine = A.filter(function (u) { return status[u.id]; }).length;
+    var O = openInArea(), openN = O.filter(function (o) { return o._open; }).length, newN = O.filter(function (o) { return o._new; }).length;
+    var cards = [[A.length, area === "Europe" ? "Nordic universities and institutes" : area === "US" ? "US programs listed" : "programs listed, US and Nordic", function () { reset(); }],
+      [soon, "deadlines in next 30 days", function () { reset(); setVal("fDl", "30"); sortKey = "_dl"; sortDir = 1; }]];
+    if (area !== "Europe") cards.push([nogre, "no GRE needed", function () { reset(); setVal("fGre", "nogre"); }]);
+    cards.push([f5, "core spectral-imaging fit (5/5)", function () { reset(); setVal("fFit", "5"); }]);
+    if (area !== "US") cards.push([openN, "PhD openings now" + (newN ? ", " + newN + " new" : ""), function () { showView("openings"); }]);
+    cards.push([mine, "marked by me", function () { reset(); setVal("fStatus", "__any"); }]);
+    statCards("stats", cards, function () { if (view === "programs") render(); });
+  }
+  function reset() { ["q", "fGre", "fDl", "fRegion", "fStatus"].forEach(function (id) { setVal(id, ""); }); setVal("fFit", "0"); sortKey = "_idx"; sortDir = 1; }
+
+  // ================= Openings view =================
+  var OCOLS = [
+    { key: "title", label: "Position" },
+    { key: "_uni", label: "University" },
+    { key: "_country", label: "Country" },
+    { key: "_dl", label: "Deadline", num: true },
+    { key: "first_seen", label: "First seen" },
+    { key: "relevance", label: "Match" },
+    { key: "_ostatus", label: "My status" }
+  ];
+  var REL_RANK = { core: 0, research: 1, adjacent: 2 };
+  function rr(o) { var r = REL_RANK[o.relevance]; return r == null ? 3 : r; }
+  var oSortKey = "_default", oSortDir = 1;
+
+  function ofiltered() {
+    var q = val("oq").trim().toLowerCase(), show = val("oShow"), rel = val("oRel"), c = val("oCountry"), st = val("oStatus");
+    return OPEN.filter(function (o) {
+      if (!inArea(o._area)) return false;
+      if (show === "open" && !o._open) return false;
+      if (show === "new" && !o._new) return false;
+      if (rel === "core" && o.relevance !== "core") return false;
+      if (c && o._country !== c) return false;
+      if (st === "__any" && !ostatus[o.id]) return false;
+      if (st && st !== "__any" && ostatus[o.id] !== st) return false;
+      if (q) {
+        var hay = [o.title, o._uni, o.org, o._country, (o.matched || []).join(" "), o.snippet, o.source, ostatus[o.id] || ""].join(" ").toLowerCase();
+        if (q.split(/\s+/).some(function (w) { return hay.indexOf(w) < 0; })) return false;
+      }
+      return true;
+    });
+  }
+  function osort(rows) {
+    return rows.sort(function (a, b) {
+      var da = a._dl == null ? 99999 : a._dl, db = b._dl == null ? 99999 : b._dl;
+      if (oSortKey === "_default")
+        return (b._open - a._open) || (rr(a) - rr(b)) || (b._new - a._new) || (da - db) || String(a.title).localeCompare(String(b.title));
+      var x, y;
+      if (oSortKey === "_ostatus") { x = OSTATUSES.indexOf(ostatus[a.id] || ""); y = OSTATUSES.indexOf(ostatus[b.id] || ""); if (!x) x = 99; if (!y) y = 99; }
+      else if (oSortKey === "relevance") { x = rr(a); y = rr(b); }
+      else if (oSortKey === "_dl") { x = da < 0 ? da + 100000 : da; y = db < 0 ? db + 100000 : db; }
+      else { x = a[oSortKey]; y = b[oSortKey]; }
+      if (typeof x === "string" || typeof y === "string") return String(x || "~").localeCompare(String(y || "~")) * oSortDir;
+      return ((x == null ? 99999 : x) - (y == null ? 99999 : y)) * oSortDir;
+    });
+  }
+  function odl(o) {
+    if (o.active === false) return '<div class="dl"><span class="badge b-neutral">no longer listed</span>' + (o.deadline ? "<small>" + fmtDate(o.deadline) + "</small>" : "") + "</div>";
+    if (!o.deadline) return '<span class="badge b-neutral">not stated</span>';
+    var d = o._dl, cls = d < 0 ? "b-neutral" : d <= 7 ? "b-bad" : d <= 21 ? "b-warn" : "b-good";
+    return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(o.deadline) + '</span> <span class="badge ' + cls + '">' + (d < 0 ? "closed" : d === 0 ? "today" : d + " days") + "</span></div>";
+  }
+  function relBadge(o) {
+    var b = o.relevance === "core" ? '<span class="badge b-good">Core</span>'
+      : o.relevance === "research" ? '<span class="badge b-warn" title="Found by hand during the research pass, not by the daily check">Research</span>'
+      : '<span class="badge b-neutral">Adjacent</span>';
+    return b + ((o.matched || []).length ? '<div class="terms">' + esc(o.matched.slice(0, 5).join(", ")) + "</div>" : "");
+  }
+  function orender() {
+    document.getElementById("ohead").innerHTML = headHtml(OCOLS, oSortKey, oSortDir);
+    var note = document.getElementById("onote");
+    note.classList.toggle("hidden", area === "Europe");
+    note.innerHTML = area === "US"
+      ? "Openings are tracked for Nordic universities. US PhD admission runs through the yearly program application, so there are no posted positions to track; use the Programs tab."
+      : "Openings are tracked for Nordic universities, where a PhD is an advertised, salaried position. US programs are in the Programs tab.";
+    var rows = osort(ofiltered());
+    document.getElementById("ocount").textContent = rows.length + " shown";
+    if (!rows.length) {
+      document.getElementById("obody").innerHTML = '<tr><td class="empty" colspan="' + OCOLS.length + '">' +
+        (OPEN.length ? "No openings match these filters." : "No openings yet. The daily check writes them here after its first run.") + "</td></tr>";
+      return;
+    }
+    document.getElementById("obody").innerHTML = rows.map(function (o) {
+      var u = o.uni_id && byId[o.uni_id], sn = o.snippet || "";
+      return "<tr>" +
+        '<td class="otitle">' + (o._new ? '<span class="badge b-bad">NEW</span> ' : "") +
+          (o.url ? '<a href="' + esc(o.url) + '" target="_blank" rel="noopener">' + esc(o.title) + "</a>" : esc(o.title)) +
+          (sn ? "<small>" + esc(sn.slice(0, 240)) + (sn.length > 240 ? "..." : "") + "</small>" : "") + "</td>" +
+        '<td class="uni"><b>' + esc(o._uni) + "</b><small>" + (u ? "fit " + u.fit + "/5 in Programs" : "not in the Programs list") + "</small></td>" +
+        "<td>" + esc(o._country) + "</td>" +
+        "<td>" + odl(o) + "</td>" +
+        '<td class="num">' + esc(fmtDate(o.first_seen)) + (o.posted ? '<div class="terms">posted ' + esc(fmtDate(o.posted)) + "</div>" : "") + '<div class="terms">' + esc(o.source || "") + "</div></td>" +
+        "<td>" + relBadge(o) + "</td>" +
+        "<td>" + selectHtml("ostatus", OSTATUSES, ostatus[o.id], o.id) + "</td></tr>";
+    }).join("");
+  }
+  function renderOStats() {
+    var O = openInArea(), open = O.filter(function (o) { return o._open; });
+    var cards = [
+      [open.length, "open positions", function () { oreset(); }],
+      [O.filter(function (o) { return o._new; }).length, "new since my last visit", function () { oreset(); setVal("oShow", "new"); }],
+      [open.filter(function (o) { return o.relevance === "core"; }).length, "core spectral-imaging matches", function () { oreset(); setVal("oRel", "core"); }],
+      [open.filter(function (o) { return o._dl != null && o._dl <= 14; }).length, "closing within 14 days", function () { oreset(); oSortKey = "_dl"; oSortDir = 1; }],
+      [O.filter(function (o) { return ostatus[o.id]; }).length, "marked by me", function () { oreset(); setVal("oShow", "all"); setVal("oStatus", "__any"); }]
+    ];
+    statCards("ostats", cards, orender);
+  }
+  function oreset() { setVal("oq", ""); setVal("oShow", "open"); setVal("oRel", ""); setVal("oCountry", ""); setVal("oStatus", ""); oSortKey = "_default"; oSortDir = 1; }
+  function renderOFoot() {
+    var h = "";
+    if (!OMETA) h += "<p><b>The daily check has not run yet.</b> It runs <code>check_openings.py</code> every morning and writes the results here.</p>";
+    else {
+      var src = OMETA.sources || [], ok = src.filter(function (s) { return s.status === "ok"; }).length;
+      var bad = src.filter(function (s) { return s.status !== "ok"; }).map(function (s) { return esc(s.name); });
+      h += "<p><b>Last daily check:</b> " + esc(String(OMETA.checked || "").replace("T", " ").slice(0, 16)) + ". Sources working: " + ok + " of " + src.length +
+        (bad.length ? ". <b>Not working:</b> " + bad.join(", ") + ". Openings from those sources can be missed until they recover" : "") + ".</p>";
+      h += '<details class="health"><summary>Source health</summary><table><thead><tr><th>Source</th><th>Status</th><th>Listed</th><th>PhD</th><th>Matched</th><th>Note</th></tr></thead><tbody>' +
+        src.map(function (s) {
+          return "<tr><td>" + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a>" : esc(s.name)) + "</td><td>" +
+            '<span class="badge ' + (s.status === "ok" ? "b-good" : s.status === "error" ? "b-bad" : "b-warn") + '">' + esc(s.status) + "</span></td>" +
+            '<td class="num">' + esc(s.listed == null ? "" : s.listed) + '</td><td class="num">' + esc(s.phd == null ? "" : s.phd) + '</td><td class="num">' + esc(s.matched == null ? "" : s.matched) + "</td><td>" + esc(s.error || s.warning || "") + "</td></tr>";
+        }).join("") + "</tbody></table></details>";
+    }
+    h += "<p><b>NEW</b> marks openings you have not yet seen in this browser. <b>Core</b>: the posting mentions multispectral, hyperspectral or spectral imaging, spectral filters, metasurfaces, colour imaging or similar. <b>Adjacent</b>: computer vision, imaging optics, remote sensing or similar. <b>Research</b>: found by hand during the research pass. Always read the posting itself before applying.</p>";
+    document.getElementById("ofoot").innerHTML = h;
+  }
+
+  // ================= shared =================
+  function buildSelects() {
+    var sel = document.getElementById("fRegion"), cur = sel.value;
+    var us = "<option>Northeast</option><option>Midwest</option><option>South</option><option>West</option>";
+    var eu = EU_COUNTRIES.map(function (c) { return "<option>" + esc(c) + "</option>"; }).join("");
+    sel.innerHTML = '<option value="">' + (area === "Europe" ? "Country: all" : area === "US" ? "Region: all" : "Region / country: all") + "</option>" +
+      (area === "US" ? us : area === "Europe" ? eu : '<optgroup label="US">' + us + '</optgroup><optgroup label="Nordic">' + eu + "</optgroup>");
+    sel.value = cur; if (sel.value !== cur) sel.value = "";
+    var gre = document.getElementById("fGre");
+    gre.classList.toggle("hidden", area === "Europe");
+    if (area === "Europe") gre.value = "";
+    var oc = document.getElementById("oCountry"), ocur = oc.value;
+    oc.innerHTML = '<option value="">Country: all</option>' + eu;
+    oc.value = ocur; if (oc.value !== ocur) oc.value = "";
+  }
+  function setSub() {
+    var us = areaCount.US || 0, eu = areaCount.Europe || 0;
+    var parts = [];
+    if (area !== "Europe") parts.push("US: " + us + " programs, Fall 2027 entry");
+    if (area !== "US") parts.push("Nordic: " + eu + " universities and institutes");
+    parts.push("researched " + (META.researched || ""));
+    if (OMETA && area !== "US") parts.push("openings checked " + String(OMETA.checked || "").slice(0, 10));
+    document.getElementById("sub").textContent = parts.join(" · ");
+  }
+  function updateTabBadge() {
+    var n = openInArea().filter(function (o) { return o._new && !o._shown; }).length;
+    var b = document.getElementById("newcount");
+    b.textContent = n + " new"; b.classList.toggle("hidden", !n);
+  }
+  function markSeen() {
+    var changed = false;
+    OPEN.forEach(function (o) {
+      if (!inArea(o._area)) return;
+      o._shown = true;
+      if (o._open && !seen[o.id]) { seen[o.id] = todayISO; changed = true; }
+    });
+    if (changed) save(SEEN_KEY, seen);
+  }
+  function showView(v) {
+    view = v;
+    document.getElementById("vPrograms").classList.toggle("hidden", v !== "programs");
+    document.getElementById("vOpenings").classList.toggle("hidden", v !== "openings");
+    Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-v") === v); });
+    try { history.replaceState(null, "", v === "openings" ? "#openings" : "#programs"); } catch (e) {}
+    if (v === "openings") { renderOStats(); orender(); renderOFoot(); markSeen(); }
+    else { renderStats(); render(); }
+    updateTabBadge();
+  }
+  function setArea(a) {
+    area = a;
+    try { localStorage.setItem(AREA_KEY, a); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll("#area button"), function (b) { b.classList.toggle("on", b.getAttribute("data-a") === a); });
+    buildSelects(); setSub(); showView(view);
+  }
+
+  // status filter options
+  [["fStatus", STATUSES], ["oStatus", OSTATUSES]].forEach(function (p) {
+    var fs = document.getElementById(p[0]);
+    p[1].slice(1).forEach(function (s) { var o = document.createElement("option"); o.value = s; o.textContent = s; fs.appendChild(o); });
+  });
+
+  document.getElementById("area").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (b) setArea(b.getAttribute("data-a"));
+  });
+  document.getElementById("tabs").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (b) showView(b.getAttribute("data-v"));
+  });
+  window.addEventListener("hashchange", function () { var v = location.hash === "#openings" ? "openings" : "programs"; if (v !== view) showView(v); });
+
+  document.getElementById("head").addEventListener("click", function (e) {
+    var th = e.target.closest("th"); if (!th) return;
+    var k = th.getAttribute("data-k");
+    if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+    render();
+  });
+  document.getElementById("ohead").addEventListener("click", function (e) {
+    var th = e.target.closest("th"); if (!th) return;
+    var k = th.getAttribute("data-k");
+    if (k === oSortKey) oSortDir = -oSortDir; else { oSortKey = k; oSortDir = 1; }
+    orender();
+  });
+  document.getElementById("body").addEventListener("click", function (e) {
+    var ol = e.target.closest("a.openlink");
+    if (ol) { e.preventDefault(); var u = byId[ol.getAttribute("data-uni")]; oreset(); setVal("oq", u ? u.university : ""); showView("openings"); return; }
+    if (e.target.closest("select, textarea, a")) return;
+    var tr = e.target.closest("tr.main"); if (!tr) return;
+    var id = tr.getAttribute("data-id"); openId = openId === id ? null : id; render();
+  });
+  document.getElementById("body").addEventListener("change", function (e) {
+    if (e.target.matches("select.status")) {
+      var id = e.target.getAttribute("data-id");
+      if (e.target.value) status[id] = e.target.value; else delete status[id];
+      save(STATUS_KEY, status); renderStats();
+    }
+  });
+  document.getElementById("obody").addEventListener("change", function (e) {
+    if (e.target.matches("select.ostatus")) {
+      var id = e.target.getAttribute("data-id");
+      if (e.target.value) ostatus[id] = e.target.value; else delete ostatus[id];
+      save(OSTATUS_KEY, ostatus); renderOStats();
+    }
+  });
+  document.getElementById("body").addEventListener("input", function (e) {
+    if (e.target.matches("textarea")) { var id = e.target.getAttribute("data-id"); notes[id] = e.target.value; if (!notes[id]) delete notes[id]; save(NOTES_KEY, notes); }
+  });
+  ["q", "fGre", "fFit", "fDl", "fRegion", "fStatus"].forEach(function (id) {
+    document.getElementById(id).addEventListener(id === "q" ? "input" : "change", render);
+  });
+  ["oq", "oShow", "oRel", "oCountry", "oStatus"].forEach(function (id) {
+    document.getElementById(id).addEventListener(id === "oq" ? "input" : "change", orender);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".themebtn"), function (btn) {
+    btn.onclick = function () {
+      var cur = document.documentElement.getAttribute("data-theme");
+      var dark = cur ? cur === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var next = dark ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("usphd_theme", next); } catch (e) {}
+    };
+  });
+  document.getElementById("csv").onclick = function () {
+    var rows = sortRows(filtered());
+    var hdr = ["#", "Area", "University", "City", "State", "Country", "QS 2027", "Dept rank", "Program", "GRE", "GRE / English note", "Deadline", "Deadline cycle", "Deadline note", "Fee", "Pay", "Fit", "Faculty", "Faculty links (lab, Scholar)", "Open positions now", "My status", "My notes", "Admissions URL", "Vacancies URL"];
+    var q = function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var lines = [hdr.join(",")].concat(rows.map(function (u) {
+      return [area === "All" ? u._idx : u._ai, u.area, u.university, u.city, u.state, u.country, u.qs, u.dept_rank, u.program, u.gre, u.gre_note, u.deadline, u.deadline_cycle, u.deadline_note, u.fee, u.salary, u.fit,
+        (u.labs || []).map(function (l) { return l.name + " (" + (l.focus || "") + ")"; }).join("; "),
+        (u.labs || []).map(function (l) { return l.name + ": " + [l.lab_url || l.url, l.scholar_url].filter(Boolean).join(" "); }).join("; "),
+        (openByUni[u.id] || []).map(function (o) { return o.title + (o.deadline ? " [" + o.deadline + "]" : ""); }).join("; "),
+        status[u.id] || "", notes[u.id] || "", u.admissions_url, u.jobs_url].map(q).join(",");
+    }));
+    var blob = new Blob(["﻿" + lines.join("\r\n")], { type: "text/csv" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "phd_spectral_imaging.csv"; a.click();
+  };
+
+  document.getElementById("foot").innerHTML =
+    "<p><b>QS 2027</b>: QS World University Rankings 2027, released June 2026, world rank. <b>Dept rank</b>: " + esc(META.dept_rank_label || "") + "; a dash means the university is not in the published top 550. There is no QS or US News ranking for optics or imaging science, so the electrical engineering rank stands in for every program. It says nothing about the strength of a particular imaging lab, and the Fit score matters more for choosing a supervisor.</p>" +
+    "<p><b>Fit</b> is a judgment score for multispectral/spectral camera research: 5 = dedicated spectral imaging or spectral filter/metasurface camera group, 4 = strong computational imaging or optics with spectral work, 3 = one relevant faculty member or spectral work only inside remote sensing, agriculture or biomedicine, 2 = adjacent.</p>" +
+    "<p><b>US</b>: one yearly application per program, with GRE rules, fees and December deadlines. <b>Nordic</b>: a PhD is a salaried job. Positions are advertised one at a time, usually with no fee and no GRE; some Finnish universities also run doctoral programme rounds, shown as the deadline when published. Current Nordic positions are in the Openings tab, refreshed by a daily check.</p>" +
+    "<p>Rules and deadlines come from official pages (see Sources in each row). <b>Always re-check the official page before submitting</b>. Your status and notes are saved only in this browser.</p>";
+
+  setArea(area);
+})();
+</script>
+</body>
+</html>

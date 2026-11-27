@@ -1,0 +1,591 @@
+[
+ {
+  "id": "rochester-institute-of-technology",
+  "university": "Rochester Institute of Technology",
+  "city": "Rochester",
+  "state": "NY",
+  "program": "PhD Imaging Science (Chester F. Carlson Center for Imaging Science)",
+  "alt_programs": [
+   "PhD Color Science (Munsell Color Science Laboratory)",
+   "PhD Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. David Messinger",
+    "lab": "Digital Imaging and Remote Sensing (DIRS) Lab / Cultural Heritage Imaging Lab (MISHA multispectral)",
+    "focus": "hyperspectral/multispectral imaging, cultural heritage and remote sensing",
+    "url": "https://www.rit.edu/programs/imaging-science-phd"
+   },
+   {
+    "name": "Prof. Emmett Ientilucci",
+    "lab": "DIRS Lab",
+    "focus": "hyperspectral target detection, radiometric calibration, atmospheric compensation",
+    "url": "https://www.rit.edu/science/people/emmett-ientilucci"
+   },
+   {
+    "name": "Prof. Mark Fairchild",
+    "lab": "Munsell Color Science Laboratory",
+    "focus": "color appearance, multispectral imaging, color science",
+    "url": "https://www.rit.edu/science/directory/mdfpph-mark-fairchild"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "RIT program page: \"GRE optional but recommended\". No international-specific test rule beyond English test (TOEFL 100 / IELTS 7.5 listed).",
+  "deadline": "2027-01-15",
+  "deadline_note": "Page says \"January 15 standard deadline\" for Fall admission; year not printed on page, assumed to be the January 2027 date. No separate international or earlier funding date shown. Some other RIT pages say the Center needs documents by Jan 15 for financial assistance.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$65",
+  "fit": 5,
+  "fit_reason": "DIRS hyperspectral remote sensing, MISHA multispectral cultural heritage imaging and the Munsell Color Science Lab together cover spectral imaging, calibration and color science.",
+  "admissions_url": "https://www.rit.edu/programs/imaging-science-phd",
+  "sources": [
+   "https://www.rit.edu/programs/imaging-science-phd",
+   "https://www.rit.edu/admissions/graduate/applying-doctoral-program",
+   "https://www.rit.edu/science/people/emmett-ientilucci",
+   "https://www.rit.edu/science/directory/mdfpph-mark-fairchild",
+   "https://www.rit.edu/chipr/misha"
+  ],
+  "notes": "Fee $65 taken from RIT doctoral application page via search snippet (not fetched in full). Messinger confirmed as program contact (Xerox Professor in Imaging Science) on program page. Kerekes (DIRS) also appears in RIT directory but his profile page needed login so not listed."
+ },
+ {
+  "id": "university-of-rochester",
+  "university": "University of Rochester",
+  "city": "Rochester",
+  "state": "NY",
+  "program": "PhD Optics (The Institute of Optics)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering",
+   "PhD Brain and Cognitive Sciences (vision)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. James R. Fienup",
+    "lab": "Fienup Lab / Image Science",
+    "focus": "phase retrieval, image reconstruction, unconventional imaging",
+    "url": "https://www.hajim.rochester.edu/optics/people/faculty/index.html"
+   },
+   {
+    "name": "Prof. Michele Cotrufo",
+    "lab": "Cotrufo Group",
+    "focus": "optical metasurfaces and meta-optics",
+    "url": "https://www.hajim.rochester.edu/optics/people/faculty/index.html"
+   },
+   {
+    "name": "Prof. Jennifer D. T. Kruschwitz",
+    "lab": "Optical coatings and color",
+    "focus": "optical interference coatings (thin-film filters) and color",
+    "url": "https://www.hajim.rochester.edu/optics/people/faculty/index.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Official page: \"The GRE is not required for the PhD or MS program, however it is encouraged for the PhD program.\" English test (IELTS 7.2 / TOEFL iBT 105 / Duolingo accepted) for non-native speakers.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Institute of Optics page lists PhD applications due December 15, 2026 for a start on August 30, 2027. No earlier international or fellowship date shown.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$70",
+  "fit": 3,
+  "fit_reason": "Strong computational imaging, metasurface and thin-film filter faculty, but none lists hyperspectral or spectral camera work as a focus.",
+  "admissions_url": "http://www.hajim.rochester.edu/optics/graduate/apply.html",
+  "sources": [
+   "http://www.hajim.rochester.edu/optics/graduate/apply.html",
+   "https://www.hajim.rochester.edu/optics/people/faculty/index.html"
+  ],
+  "notes": "Faculty list from Institute of Optics site; spectral imaging per se not listed by any faculty. Also Jannick Rolland (metasurfaces, freeform optics) and Eileen Otte (metasurfaces, imaging) are listed. Kruschwitz is a good filter-coating contact given the Harvard cleanroom filter work."
+ },
+ {
+  "id": "university-of-arizona",
+  "university": "University of Arizona",
+  "city": "Tucson",
+  "state": "AZ",
+  "program": "PhD Optical Sciences (James C. Wyant College of Optical Sciences)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering",
+   "PhD Systems and Industrial Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Amit Ashok",
+    "lab": "Intelligent Imaging and Sensing Lab (I2SL)",
+    "focus": "computational and compressive imaging, task-based sensing",
+    "url": "https://wp.optics.arizona.edu/ashoka/people/"
+   },
+   {
+    "name": "Prof. Meredith Kupinski",
+    "lab": "Polarization Lab",
+    "focus": "polarimetric and spectro-polarimetric imaging system design",
+    "url": "https://optics.arizona.edu/our-college/full-directory/all-faculty/faculty"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Official page: \"General GRE scores are not required, but may be provided if desired\"; heading \"GRE NOT REQUIRED FOR PH.D. APPLICATIONS\". International: TOEFL 79 iBT / IELTS 7 minimum.",
+  "deadline": "2026-12-01",
+  "deadline_note": "Priority admission December 1 (select priority consideration, all materials in by then); standard deadline January 15 for domestic and international. Page does not print the year explicitly.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Large computational imaging, polarization and spectral instrument community in the Wyant College; spectral work is spread across groups rather than one dedicated lab.",
+  "admissions_url": "https://www.optics.arizona.edu/prospective-students/graduate-programs/phd-optical-sciences",
+  "sources": [
+   "https://www.optics.arizona.edu/prospective-students/graduate-programs/phd-optical-sciences",
+   "https://wp.optics.arizona.edu/ashoka/people/",
+   "https://optics.arizona.edu/our-college/full-directory/all-faculty/faculty",
+   "https://www.optics.arizona.edu/person/tomasz-tkaczyk"
+  ],
+  "notes": "Fee not stated on the page (only that fee waivers are not offered). Tomasz Tkaczyk (snapshot Image Mapping Spectrometer) is now listed as Adjunct Assistant Professor affiliated with Rice University, so NOT listed as a lab. Spectral specifics for Ashok and Kupinski not confirmed; check lab pages. ECE has a separate deadline not checked."
+ },
+ {
+  "id": "university-of-central-florida",
+  "university": "University of Central Florida",
+  "city": "Orlando",
+  "state": "FL",
+  "program": "PhD Optics and Photonics (CREOL, The College of Optics and Photonics)",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. C. Kyle Renshaw",
+    "lab": "Knight Vision Lab",
+    "focus": "infrared imaging, multispectral/hyperspectral sensing, metasurface lenses",
+    "url": "https://creol.ucf.edu/knight-vision-lab/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "CREOL page: \"GRE scores are not required for admission to the Optics PhD program.\" (not-required wording, so labelled Optional). English test applies to international applicants.",
+  "deadline": "2026-12-01",
+  "deadline_note": "UCF graduate catalog (2027 Doctoral table, read from flattened text) shows Fall international December 1 and domestic July 1; CREOL says fellowship consideration needs everything by January 15. Table was flattened so confirm column.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$31",
+  "fit": 3,
+  "fit_reason": "CREOL has one confirmed multispectral/hyperspectral lab (Knight Vision Lab, infrared focus) plus metasurface optics, but little visible-band spectral camera work found.",
+  "admissions_url": "https://graduate.ucf.edu/2027-application-deadlines-and-requirements-doctoral/",
+  "sources": [
+   "https://www.creol.ucf.edu/academics/graduate/",
+   "https://graduate.ucf.edu/2027-application-deadlines-and-requirements-doctoral/",
+   "https://creol.ucf.edu/knight-vision-lab/"
+  ],
+  "notes": "Pieter Kik group (nanophotonics, metasurface color pixels) exists but PI title not confirmed so not listed. Only one lab verified."
+ },
+ {
+  "id": "harvard-university",
+  "university": "Harvard University",
+  "city": "Cambridge",
+  "state": "MA",
+  "program": "PhD Applied Physics (SEAS via Harvard Griffin GSAS)",
+  "alt_programs": [
+   "PhD Engineering Sciences (Electrical Engineering)",
+   "PhD Computer Science (computer vision)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Federico Capasso",
+    "lab": "Capasso Group",
+    "focus": "metasurfaces and metalenses, polarization and spectral imaging",
+    "url": "https://capasso.seas.harvard.edu/"
+   },
+   {
+    "name": "Prof. Todd Zickler",
+    "lab": "Harvard Computer Vision Lab",
+    "focus": "computational imaging, hyperspectral and polarization vision",
+    "url": "https://vision.seas.harvard.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "SEAS page: \"General GRE and Subject GRE scores are optional for the upcoming admissions cycle.\" TOEFL/IELTS required for non-native English speakers (TOEFL code 3451).",
+  "deadline": "2026-12-15",
+  "deadline_note": "December 15, 2026, 5 p.m. ET; late applications not accepted. No separate international deadline.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$105",
+  "fit": 5,
+  "fit_reason": "Capasso and Zickler jointly build metasurface optics plus computation for hyperspectral and polarization imaging, and the applicant will already be at CNS.",
+  "admissions_url": "https://seas.harvard.edu/applied-physics/graduate-program/how-apply",
+  "sources": [
+   "https://seas.harvard.edu/applied-physics/graduate-program/how-apply",
+   "https://capasso.seas.harvard.edu/sites/g/files/omnuum6306/files/2025-07/FC-CV2025.pdf",
+   "https://vision.seas.harvard.edu/"
+  ],
+  "notes": "Capasso and Zickler confirmed via Harvard SEAS domains and 2025 CV and news; current-faculty status taken from those Harvard-hosted pages, not a department roster. A Capasso/Zickler paper 'Grayscale to Hyperspectral at Any Resolution Using a Phase-Only Lens' exists."
+ },
+ {
+  "id": "massachusetts-institute-of-technology",
+  "university": "Massachusetts Institute of Technology",
+  "city": "Cambridge",
+  "state": "MA",
+  "program": "PhD Electrical Engineering and Computer Science (EECS)",
+  "alt_programs": [
+   "PhD Media Arts and Sciences (Media Lab)",
+   "PhD Mechanical Engineering",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Ramesh Raskar",
+    "lab": "Camera Culture Group (Media Lab)",
+    "focus": "computational imaging and novel cameras",
+    "url": "https://www.media.mit.edu/people/raskar/overview/"
+   },
+   {
+    "name": "Prof. Juejun Hu",
+    "lab": "Hu Group (DMSE)",
+    "focus": "meta-optics, on-chip spectroscopy and sensing",
+    "url": "https://dmse.mit.edu/people/faculty/"
+   },
+   {
+    "name": "Prof. Tonio Buonassisi",
+    "lab": "Accelerated Materials Lab (Mechanical Engineering)",
+    "focus": "hyperspectral imaging for materials characterization",
+    "url": "https://tlo.mit.edu/industry-entrepreneurs/researchers/tonio-buonassisi"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "EECS FAQ: department does not use GRE scores in admissions regardless of citizenship (LGO excepted). English test needed: IELTS 7 / TOEFL iBT 100 / Duolingo 130.",
+  "deadline": "2026-12-01",
+  "deadline_note": "EECS lists December 1 as the deadline when the online system closes; letters and transcripts accepted until early January. The page text mentions 'September 2026' entry which looks like stale wording.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$90",
+  "fit": 4,
+  "fit_reason": "Strong computational imaging and meta-optics faculty with some spectral work, but no dedicated spectral camera group found.",
+  "admissions_url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/",
+  "sources": [
+   "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
+   "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/",
+   "https://www.media.mit.edu/people/raskar/overview/",
+   "https://dmse.mit.edu/people/faculty/",
+   "https://tlo.mit.edu/industry-entrepreneurs/researchers/tonio-buonassisi"
+  ],
+  "notes": "Raskar's current focus is shifting to AI agents; check his group for imaging openings. Hu and Buonassisi are not in EECS (DMSE and MechE) and apply via their own departments with separate deadlines."
+ },
+ {
+  "id": "boston-university",
+  "university": "Boston University",
+  "city": "Boston",
+  "state": "MA",
+  "program": "PhD Electrical Engineering (ECE, College of Engineering)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Photonics (Photonics Center affiliated)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Lei Tian",
+    "lab": "Computational Imaging Systems Lab",
+    "focus": "computational optical imaging and microscopy",
+    "url": "https://www.bu.edu/eng/profile/lei-tian/"
+   },
+   {
+    "name": "Prof. Ji-Xin Cheng",
+    "lab": "Cheng Lab",
+    "focus": "spectroscopic chemical imaging (stimulated Raman, hyperspectral)",
+    "url": "https://www.bu.edu/photonics/about/people/faculty/"
+   }
+  ],
+  "gre": null,
+  "gre_note": "BU Engineering page says \"GRE requirements vary by program\" and names only LEAP as requiring it; no ECE PhD-specific statement found. International applicants need TOEFL 90 or IELTS 7.0 (no Duolingo).",
+  "deadline": "2026-12-15",
+  "deadline_note": "December 15, 2026 for Fall 2027, all PhD credentials from domestic and international applicants.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$95",
+  "fit": 3,
+  "fit_reason": "Good computational imaging and spectroscopic imaging, mostly biomedical, with no dedicated spectral camera or filter group confirmed.",
+  "admissions_url": "https://www.bu.edu/eng/prospective-graduate/apply/how-to-apply/",
+  "sources": [
+   "https://www.bu.edu/eng/prospective-graduate/apply/how-to-apply/",
+   "https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-electrical-engineering/",
+   "https://www.bu.edu/eng/profile/lei-tian/",
+   "https://www.bu.edu/photonics/about/people/faculty/"
+  ],
+  "notes": "GRE null: not confirmed for ECE. Ji-Xin Cheng faculty status inferred from Photonics Center faculty listing page (not opened in full). Vivek Goyal and Janusz Konrad could not be confirmed."
+ },
+ {
+  "id": "tufts-university",
+  "university": "Tufts University",
+  "city": "Medford",
+  "state": "MA",
+  "program": "PhD Electrical and Computer Engineering (School of Engineering)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Dr. Shishir Paramathma Rao",
+    "lab": "ECE research faculty (hyperspectral and color imaging)",
+    "focus": "hyperspectral imaging and computer vision (Research Assistant Professor, not tenure track)",
+    "url": "https://engineering.tufts.edu/ece/people/faculty/shishir-paramathma-rao"
+   },
+   {
+    "name": "Prof. Sergio Fantini",
+    "lab": "Biomedical Optics / diffuse optical imaging",
+    "focus": "diffuse optical imaging and tissue oximetry (biomedical)",
+    "url": "https://engineering.tufts.edu/people/faculty?page=1"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Tufts ECE doctoral page: \"GRE General Test scores are not required.\" (Mechanical Engineering page says submitting is optional.) No international-specific test rule beyond English proficiency (TOEFL/IELTS/Duolingo) if applicable.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Page says \"Fall: December 15 (final)\" with no year printed; assumed to be the Fall 2027 cycle. No earlier international deadline shown.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$85",
+  "fit": 3,
+  "fit_reason": "Some hyperspectral and biomedical optical imaging at Tufts, but thin and not a dedicated spectral camera group.",
+  "admissions_url": "https://asegrad.tufts.edu/program/electrical-and-computer-engineering-doctorate",
+  "sources": [
+   "https://asegrad.tufts.edu/program/electrical-and-computer-engineering-doctorate",
+   "https://asegrad.tufts.edu/applying/application-deadlines",
+   "https://engineering.tufts.edu/ece/people/faculty/shishir-paramathma-rao",
+   "https://engineering.tufts.edu/people/faculty?page=1"
+  ],
+  "notes": "Fee $85 from Tufts asegrad site via search snippet (the program page does not give the amount). Rao page itself returned 403 on fetch; his title and interests come from a search snippet of the official page. Eric Miller (ECE) and Shuchin Aeron (ECE) have hyperspectral imaging algorithm history but were not confirmed as current, so are not listed. Amit Mohanty (ECE, nanophotonics, chip-scale imaging) appeared in a faculty listing but not confirmed."
+ },
+ {
+  "id": "northeastern-university",
+  "university": "Northeastern University",
+  "city": "Boston",
+  "state": "MA",
+  "program": "PhD Electrical Engineering (College of Engineering, ECE)",
+  "alt_programs": [
+   "PhD Mechanical Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Charles DiMarzio",
+    "lab": "Optical Science Laboratory",
+    "focus": "hyperspectral and multimodal optical imaging, diffuse optical tomography, remote sensing",
+    "url": "https://coe.northeastern.edu/people/dimarzio-charles/"
+   },
+   {
+    "name": "Prof. Yongmin Liu",
+    "lab": "Liu Group (metamaterials and metasurfaces)",
+    "focus": "metasurfaces and meta-optics for imaging and optical computing",
+    "url": "https://coe.northeastern.edu/people/liu-yongmin/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "College of Engineering page: \"Northeastern University is GRE test-optional and does not require applicants to submit standardized testing.\" English test: TOEFL 79 / IELTS 6.5 / Duolingo 105 unless waived.",
+  "deadline": "2026-12-01",
+  "deadline_note": "PhD Early Action deadline December 1 (final deadline June 1) for fall entry; page prints no year. Use the earlier early-action date for funding priority.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$100",
+  "fit": 3,
+  "fit_reason": "DiMarzio's lab does hyperspectral imaging and Liu does metasurfaces, but there is no dedicated spectral camera group.",
+  "admissions_url": "https://coe.northeastern.edu/academics-experiential-learning/graduate-school-of-engineering/graduate-admissions/",
+  "sources": [
+   "https://coe.northeastern.edu/academics-experiential-learning/graduate-school-of-engineering/graduate-admissions/",
+   "https://coe.northeastern.edu/people/dimarzio-charles/",
+   "https://coe.northeastern.edu/people/liu-yongmin/",
+   "https://phd.northeastern.edu/program/electrical-engineering/"
+  ],
+  "notes": "Fee waiver is not available to PhD applicants. DiMarzio page fetched OK; Liu page only seen in a search result. Vinay Ingle (ECE, hyperspectral signal processing) appeared in an old directory listing and is not confirmed as current, so not listed."
+ },
+ {
+  "id": "dartmouth-college",
+  "university": "Dartmouth College",
+  "city": "Hanover",
+  "state": "NH",
+  "program": "PhD Engineering Sciences (Thayer School of Engineering)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Physics and Astronomy"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Keith Paulsen",
+    "lab": "Paulsen Lab (Thayer, Center for Surgical Innovation)",
+    "focus": "hyperspectral fluorescence and reflectance imaging for surgical guidance",
+    "url": "https://engineering.dartmouth.edu/community/faculty/keith-paulsen"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Thayer page: \"GRE scores are optional for all Dartmouth Engineering graduate programs.\" English test recommended: IELTS 7.0, TOEFL iBT 100 (5 on new scale), Duolingo 135.",
+  "deadline": "2026-12-15",
+  "deadline_note": "PhD fall-term priority deadline December 15, rolling after; page prints no year (the portal listing reportedly shows December 15, 2026).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 3,
+  "fit_reason": "One confirmed faculty member with hyperspectral surgical-imaging patents; the rest of Thayer imaging is biomedical.",
+  "admissions_url": "https://engineering.dartmouth.edu/graduate-admissions/phd-admissions",
+  "sources": [
+   "https://engineering.dartmouth.edu/graduate-admissions/phd-admissions",
+   "https://engineering.dartmouth.edu/community/faculty/keith-paulsen"
+  ],
+  "notes": "Paulsen's page lists hyperspectral imaging only through two patents. Wojciech Jarosz (Dartmouth CS, DIY hyperspectral imaging via polarization-induced spectral filters) is a possible cross-department contact but was not confirmed on a Dartmouth page, so not listed. David Roberts is adjunct."
+ },
+ {
+  "id": "brown-university",
+  "university": "Brown University",
+  "city": "Providence",
+  "state": "RI",
+  "program": "PhD Engineering (School of Engineering)",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Jimmy Xu",
+    "lab": "Xu Lab (Engineering and Physics)",
+    "focus": "hyperspectral quantum imaging platform",
+    "url": "https://engineering.brown.edu/news/2024-10-04/toussaint-wins-2024-innovationbrown-showcase"
+   },
+   {
+    "name": "Prof. Domenico Pacifici",
+    "lab": "Pacifici Lab (Engineering and Physics)",
+    "focus": "plasmonics and nanophotonics, spectral optical devices",
+    "url": "https://vivo.brown.edu/docs/d/dpacific_cv.pdf?dt=264710101"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Brown Graduate School page for Engineering PhD: GRE General \"Recommended\", GRE Subject \"Not required\".",
+  "deadline": "2026-12-01",
+  "deadline_note": "Engineering PhD deadline December 1, 2026, which is the Fall 2027 entry deadline. No separate international deadline shown.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Hyperspectral quantum imaging (Xu) and nanophotonics (Pacifici) give a thinner but real match.",
+  "admissions_url": "https://graduateprograms.brown.edu/graduate-program/engineering-phd",
+  "sources": [
+   "https://graduateprograms.brown.edu/graduate-program/engineering-phd",
+   "https://engineering.brown.edu/news/2024-10-04/toussaint-wins-2024-innovationbrown-showcase",
+   "https://vivo.brown.edu/docs/d/dpacific_cv.pdf?dt=264710101"
+  ],
+  "notes": "Fee not on the Engineering program page (Brown Physics lists $75 but that is a different program). International English test rules not on the page. Pacifici status from a Brown VIVO CV and search snippet; Xu from the Brown Engineering news page."
+ },
+ {
+  "id": "yale-university",
+  "university": "Yale University",
+  "city": "New Haven",
+  "state": "CT",
+  "program": "PhD Applied Physics (Yale Engineering via GSAS)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Hui Cao",
+    "lab": "Cao Research Laboratory",
+    "focus": "chip-scale and fiber spectrometers, speckle-free laser imaging, photonics",
+    "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/hui-cao"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "GSAS 2026-27 testing page: Applied Physics and ECE both \"Optional\" (\"You may submit GRE General Test results if you wish\"). Most international applicants need TOEFL.",
+  "deadline": "2026-12-15",
+  "deadline_note": "GSAS program list shows December 15 for Applied Physics and ECE PhD; cycle year not printed on the list.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$105",
+  "fit": 3,
+  "fit_reason": "Hui Cao builds spectrometers and imaging illumination, but Yale has no dedicated spectral camera group found.",
+  "admissions_url": "https://gsas.yale.edu/admissions/phdmasters-application-process/standardized-testing-requirements",
+  "sources": [
+   "https://gsas.yale.edu/admissions/phdmasters-application-process/standardized-testing-requirements",
+   "https://gsas.yale.edu/programs-of-study",
+   "https://gsas.yale.edu/admissions/phdmasters-application-process/application-fees-fee-waivers",
+   "https://engineering.yale.edu/research-and-faculty/faculty-directory/hui-cao"
+  ],
+  "notes": "Fee $105 from the GSAS fees page via search snippet. Only one faculty member verified; search budget ran out before checking other Yale imaging faculty."
+ },
+ {
+  "id": "university-of-massachusetts-amherst",
+  "university": "University of Massachusetts Amherst",
+  "city": "Amherst",
+  "state": "MA",
+  "program": "PhD Electrical and Computer Engineering (Riccio College of Engineering)",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Computer Science (Manning CICS, vision)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Amir Arbabi",
+    "lab": "Arbabi Lab (ECE)",
+    "focus": "metasurfaces and meta-optics, partners with Myrias Optics",
+    "url": "https://www.umass.edu/engineering/about/directory/amir-arbabi"
+   }
+  ],
+  "gre": null,
+  "gre_note": "ECE application notes say \"GRE is waived for Spring 2026 and Fall 2026 applications\"; no Fall 2027 statement found.",
+  "deadline": "2026-01-15",
+  "deadline_note": "ECE page lists Fall application due January 15 (no year) and notes GRE waiver for Fall 2026, so it appears to be the previous cycle; Fall 2027 date presumably January 15, 2027 but not posted.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$90",
+  "fit": 3,
+  "fit_reason": "Arbabi's metasurface optics is directly relevant to spectral filters and flat optics, but no spectral imaging group confirmed.",
+  "admissions_url": "https://www.umass.edu/engineering/academics/ms-electrical-computer-engineering/application-notes",
+  "sources": [
+   "https://www.umass.edu/engineering/academics/ms-electrical-computer-engineering/application-notes",
+   "https://www.umass.edu/engineering/academics/phd-electrical-and-computer-engineering",
+   "https://www.umass.edu/engineering/about/directory/amir-arbabi",
+   "https://www.umass.edu/graduate/apply/how-apply"
+  ],
+  "notes": "Fee $90 is the Graduate School general fee from a search snippet. Arbabi's page does not itself mention imaging or spectral work (only a news headline on metasurfaces). Other UMass Amherst faculty not checked (search budget exhausted)."
+ },
+ {
+  "id": "university-of-massachusetts-lowell",
+  "university": "University of Massachusetts Lowell",
+  "city": "Lowell",
+  "state": "MA",
+  "program": "PhD Electrical Engineering (Francis College of Engineering)",
+  "alt_programs": [
+   "PhD Physics (Photonics Option)",
+   "PhD Applied Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Xuejun Lu",
+    "lab": "Optoelectronics and photonics group (ECE)",
+    "focus": "infrared photodetectors, focal plane arrays, optical antennas",
+    "url": "https://www.uml.edu/engineering/electrical-computer/faculty/"
+   },
+   {
+    "name": "Prof. Christopher Mendillo",
+    "lab": "Lowell Center for Space Science and Technology (ECE)",
+    "focus": "optical instrument design and wavefront control for imaging",
+    "url": "https://www.uml.edu/engineering/electrical-computer/faculty/"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "UML ECE PhD page: GRE required for PhD applicants (\"not required for master's programs\"). The user's international status adds no separate GRE rule found.",
+  "deadline": null,
+  "deadline_note": "No PhD deadline on the ECE page (only application windows Summer 2027 to Spring 2028). Physics page reportedly says January 15 for fall but that page text was not returned on fetch.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 2,
+  "fit_reason": "Infrared detector and optical-instrument faculty exist but no spectral imaging group was confirmed.",
+  "admissions_url": "https://www.uml.edu/engineering/electrical-computer/programs/graduate/phd-electrical-engineering.aspx",
+  "sources": [
+   "https://www.uml.edu/engineering/electrical-computer/programs/graduate/phd-electrical-engineering.aspx",
+   "https://www.uml.edu/engineering/electrical-computer/faculty/",
+   "https://www.uml.edu/Sciences/physics/Programs-of-Study/Graduate-Program.aspx"
+  ],
+  "notes": "Deadline null because not stated. Titles and interests for Lu and Mendillo come from the ECE faculty listing. Lowell Physics (photonics) faculty not researched."
+ },
+ {
+  "id": "university-of-connecticut",
+  "university": "University of Connecticut",
+  "city": "Storrs",
+  "state": "CT",
+  "program": "PhD Electrical Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Physics"
+  ],
+  "labs": [],
+  "gre": "Required",
+  "gre_note": "ECE FAQ: \"All applicants are required to submit test scores from the General Test of the GRE\" with waivers; \"For Fall 2026 and Spring 2027 applicants, the GRE requirement is waived.\" Fall 2027 not stated, so may be waived again. UConn Physics: \"GRE scores are not required for admission consideration for the Fall 2027 cycle.\"",
+  "deadline": null,
+  "deadline_note": "ECE FAQ gives no PhD deadline (points to Graduate School). Physics PhD: complete applications by January 10 for Fall 2027 cycle. International ECE decisions by April 15.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 2,
+  "fit_reason": "ECE lists an Electronics and Photonics area, but no spectral imaging faculty were verified.",
+  "admissions_url": "https://electrical-computer.engineering.uconn.edu/graduate/graduate-frequently-asked-questions/",
+  "sources": [
+   "https://electrical-computer.engineering.uconn.edu/graduate/graduate-frequently-asked-questions/",
+   "https://physics.uconn.edu/graduate-program/applications/",
+   "https://electrical-computer.engineering.uconn.edu/people/faculty/"
+  ],
+  "notes": "Faculty search not completed because the WebSearch budget ran out; labs left empty rather than guessed. Fee $75 from the Graduate School via search snippet; the ECE page gives no fee amount."
+ }
+]

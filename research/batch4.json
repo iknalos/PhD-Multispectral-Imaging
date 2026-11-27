@@ -1,0 +1,577 @@
+[
+ {
+  "id": "princeton-university",
+  "university": "Princeton University",
+  "city": "Princeton",
+  "state": "NJ",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Computer Science (Heide lab sits in CS)",
+   "PhD Mechanical and Aerospace Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Felix Heide",
+    "lab": "Princeton Computational Imaging Lab",
+    "focus": "computational imaging, end-to-end optics/camera design incl. metalenses",
+    "url": "https://light.princeton.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate School listing for ECE says GRE is optional / not required (read via search excerpt; direct fetch of gradschool.princeton.edu returned 403).",
+  "deadline": "2026-12-15",
+  "deadline_note": "Princeton Graduate School lists Dec 15, 11:59 pm Eastern for PhD enrolment beginning Fall 2027 (search excerpt of the official Graduate School ECE page). The ECE department apply page was blocked (403) and an older excerpt of it showed Dec 15, 2025.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$90",
+  "fit": 4,
+  "fit_reason": "Heide's lab does end-to-end computational camera and metalens design with broadband/spectral aspects, but Princeton has no dedicated spectral-camera group.",
+  "admissions_url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering",
+  "sources": [
+   "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering",
+   "https://ece.princeton.edu/academics/graduate/apply",
+   "https://www.cs.princeton.edu/people/profile/fheide",
+   "https://light.princeton.edu/"
+  ],
+  "notes": "Heide confirmed as Assistant Professor in CS (profile page). Fee: one search excerpt also showed $75 on older third-party pages; official Graduate School excerpt said $90. No international-specific GRE rule found."
+ },
+ {
+  "id": "columbia-university",
+  "university": "Columbia University",
+  "city": "New York",
+  "state": "NY",
+  "program": "PhD Computer Science (CAVE lab, Columbia Engineering)",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Applied Physics and Applied Mathematics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Shree K. Nayar",
+    "lab": "Columbia Imaging and Vision Laboratory (CAVE)",
+    "focus": "novel computational cameras, historically multispectral/hyperspectral imaging",
+    "url": "https://www.cs.columbia.edu/~nayar/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Columbia Engineering says GRE is not required for the 2027 admission cycle (Spring and Fall 2027); scores may still be submitted with no penalty. Read via search excerpt (direct fetch 403). English test required for non-English-country applicants.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Columbia Engineering requirements page lists Dec 15 for all doctoral programs (MS/PhD, PhD, EngScD). No earlier international-specific date found. Department-specific pages (CS, EE) not fetched.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$85",
+  "fit": 3,
+  "fit_reason": "Nayar's CAVE lab builds novel cameras and has classic multispectral/hyperspectral imaging papers, but the spectral thread is mostly older and only one faculty member was confirmed.",
+  "admissions_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
+  "sources": [
+   "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
+   "https://www.cs.columbia.edu/~nayar/",
+   "https://cave.cs.columbia.edu/"
+  ],
+  "notes": "Nanfang Yu (Applied Physics, metasurfaces) could not be confirmed because the APAM site returned 403; not listed. Fee from search excerpt of Columbia Engineering pages ($85 on EEE PhD page and general page); confirm on portal."
+ },
+ {
+  "id": "cornell-university",
+  "university": "Cornell University",
+  "city": "Ithaca",
+  "state": "NY",
+  "program": "PhD Electrical and Computer Engineering (Cornell Engineering)",
+  "alt_programs": [
+   "PhD Applied and Engineering Physics",
+   "PhD Computer Science",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Alyosha Molnar",
+    "lab": "Molnar Group",
+    "focus": "CMOS image sensors, angle-sensitive pixels, lensless/computational imaging",
+    "url": "https://ece.cornell.edu/faculty-directory/alyosha-christopher-molnar"
+   },
+   {
+    "name": "Prof. Gennady Shvets",
+    "lab": "Shvets Group",
+    "focus": "metasurfaces, incl. metasurface-based hyperspectral/IR imaging",
+    "url": "https://shvets.aep.cornell.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE PhD page: \"We do not require GRE scores.\" (Cornell MAE page says GRE not accepted for Fall 2026; ECE wording used here.)",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE PhD admission page: \"The application deadline for submission of all completed application materials is December 15, this is a hard deadline.\" Page gives no year; recurring date assumed for Fall 2027.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$105",
+  "fit": 4,
+  "fit_reason": "Molnar's image-sensor work plus Shvets' metasurface hyperspectral imaging give strong sensor/optics depth, though no dedicated spectral-camera lab.",
+  "admissions_url": "https://www.duffield.cornell.edu/ece/phd/phd-admission-requirements/",
+  "sources": [
+   "https://www.duffield.cornell.edu/ece/phd/phd-admission-requirements/",
+   "https://ece.cornell.edu/faculty-directory/alyosha-christopher-molnar",
+   "https://www.aep.cornell.edu/people/faculty",
+   "https://shvets.aep.cornell.edu/"
+  ],
+  "notes": "Fee $105 comes from other Cornell Graduate School program pages (search excerpts), not the ECE page; Graduate School site returned 403. Shvets hyperspectral link comes from a Cornell NanoScale Facility report excerpt."
+ },
+ {
+  "id": "university-of-pennsylvania",
+  "university": "University of Pennsylvania",
+  "city": "Philadelphia",
+  "state": "PA",
+  "program": "PhD Electrical and Systems Engineering (ESE, Penn Engineering)",
+  "alt_programs": [
+   "PhD Materials Science and Engineering",
+   "PhD Bioengineering",
+   "PhD Computer and Information Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Deep Jariwala",
+    "lab": "Device Research Group",
+    "focus": "2D/thin-film photodetectors, SWIR spectral and polarization sensing, nanophotonics",
+    "url": "https://directory.seas.upenn.edu/deep-jariwala/"
+   },
+   {
+    "name": "Prof. Nader Engheta",
+    "lab": "Engheta group (metamaterials)",
+    "focus": "metamaterials and optical metasurface devices",
+    "url": "https://directory.seas.upenn.edu/nader-engheta/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Penn Engineering FAQ: \"the GRE is optional for all of our graduate programs\".",
+  "deadline": "2026-12-15",
+  "deadline_note": "gradadm.seas.upenn.edu PhD page lists Dec 15, 2026 for the ESE PhD (home page: deadline moved from Dec 1 to Dec 15).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$95",
+  "fit": 3,
+  "fit_reason": "Jariwala and Engheta cover spectral photodetectors and metasurface optics but there is no dedicated multispectral imaging group.",
+  "admissions_url": "https://gradadm.seas.upenn.edu/phd/",
+  "sources": [
+   "https://gradadm.seas.upenn.edu/phd/",
+   "https://gradadm.seas.upenn.edu/faq/",
+   "https://directory.seas.upenn.edu/deep-jariwala/",
+   "https://directory.seas.upenn.edu/nader-engheta/"
+  ],
+  "notes": "Fee $95 is from the Penn Engineering FAQ (applies to its graduate programs). Lab names for Jariwala/Engheta are the groups' usual names, not re-verified; focus of Jariwala partly from SPIE paper excerpt."
+ },
+ {
+  "id": "carnegie-mellon-university",
+  "university": "Carnegie Mellon University",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Robotics (Robotics Institute)",
+   "PhD Computer Science (SCS)",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Aswin Sankaranarayanan",
+    "lab": "Image Science Lab",
+    "focus": "computational imaging; programmable spectral filter arrays, spatio-spectral imaging",
+    "url": "http://imagesci.ece.cmu.edu/"
+   },
+   {
+    "name": "Prof. Srinivasa Narasimhan",
+    "lab": "ILIM Lab (Illumination and Imaging)",
+    "focus": "light transport and novel illumination/imaging systems",
+    "url": "https://www.cs.cmu.edu/~ILIM/"
+   },
+   {
+    "name": "Prof. Ioannis Gkioulekas",
+    "lab": "CMU Computational Imaging group",
+    "focus": "computational imaging and light transport",
+    "url": "https://imaging.cs.cmu.edu/team/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE: \"For the Spring 2027 and Fall 2027 admission cycles, the GRE requirement will be optional.\" International applicants must submit DET, TOEFL or IELTS.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE deadlines page: Dec 1 PhD early review deadline, Dec 15 PhD submission deadline (no year printed). ECE admissions page says Fall admission: December 15. Early review (Dec 1) is optional, not international-specific.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 5,
+  "fit_reason": "Image Science Lab lists programmable spectral filter arrays, adaptive spatio-spectral imaging and spectral anomaly detection, backed by the wider CMU computational imaging faculty.",
+  "admissions_url": "https://www.ece.cmu.edu/admissions/index.html",
+  "sources": [
+   "https://www.ece.cmu.edu/admissions/index.html",
+   "https://www.ece.cmu.edu/admissions/graduate-faq.html",
+   "https://www.ece.cmu.edu/admissions/graduate-application-deadlines.html",
+   "http://imagesci.ece.cmu.edu/",
+   "https://users.ece.cmu.edu/~saswin/",
+   "https://www.ece.cmu.edu/directory/department/faculty/",
+   "https://imaging.cs.cmu.edu/team/",
+   "https://www.cs.cmu.edu/~ILIM/"
+  ],
+  "notes": "Fee: non-refundable $75, cannot be waived. Sankaranarayanan confirmed in ECE directory; Narasimhan and Gkioulekas appear on the imaging.cs.cmu.edu team page (RI/CS appointments)."
+ },
+ {
+  "id": "johns-hopkins-university",
+  "university": "Johns Hopkins University",
+  "city": "Baltimore",
+  "state": "MD",
+  "program": "PhD Electrical and Computer Engineering (Whiting School of Engineering)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "ECE page excerpt: GRE scores are optional; Whiting School does not require GRE General Test scores for master's and PhD. Direct fetch of engineering.jhu.edu returned 403 so this comes from a search excerpt.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE graduate admissions page excerpt: PhD, December 15, 2026, Fall 2027 admission. No earlier international date seen.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$25",
+  "fit": 3,
+  "fit_reason": "JHU ECE and CS have computer vision and optical imaging faculty, but I could not confirm any named spectral-imaging faculty page because engineering.jhu.edu blocks fetches.",
+  "admissions_url": "https://engineering.jhu.edu/ece/ece-admissions/graduate-admission-info/",
+  "sources": [
+   "https://engineering.jhu.edu/ece/ece-admissions/graduate-admission-info/"
+  ],
+  "notes": "labs left empty: no JHU faculty page could be fetched (403), so none confirmed. Fee $25 for PhD ($0 MSE) per search excerpt of ECE page, unusually low; verify on the portal. Candidates to check later: Vishal Patel, Mark Foster, Jin Kang (unverified)."
+ },
+ {
+  "id": "university-of-maryland-college-park",
+  "university": "University of Maryland, College Park",
+  "city": "College Park",
+  "state": "MD",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Bioengineering",
+   "PhD Geographical Sciences (remote sensing)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Christopher Metzler",
+    "lab": "UMD Intelligent Sensing Laboratory",
+    "focus": "computational imaging and sensing, ML for imaging",
+    "url": "https://www.cs.umd.edu/~metzler/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE admissions page: \"GRE scores (optional for fall 2027)\".",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE: December 15 is the preferred deadline for best consideration for financial aid/assistantships. Final deadline for international students is February 26; US citizens March 26 (years not printed).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$90",
+  "fit": 3,
+  "fit_reason": "Metzler (CS, courtesy ECE) leads computational imaging; no dedicated spectral-camera group was confirmed.",
+  "admissions_url": "https://ece.umd.edu/graduate/prospective-students/admissions",
+  "sources": [
+   "https://ece.umd.edu/graduate/prospective-students/admissions",
+   "https://gradschool.umd.edu/admissions/application-process/step-step-guide-applying",
+   "https://www.cs.umd.edu/~metzler/",
+   "https://ece.umd.edu/research/labs"
+  ],
+  "notes": "Fee $90 from Graduate School step-by-step page; ECE offers limited first-come fee waivers to PhD applicants. Metzler is CS faculty with courtesy ECE appointment, so applying via CS or ECE needs checking. Pamela Abshire (CMOS imaging) listed on labs page but not found in current ECE directory, so omitted."
+ },
+ {
+  "id": "university-of-delaware",
+  "university": "University of Delaware",
+  "city": "Newark",
+  "state": "DE",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Computer and Information Sciences",
+   "PhD Physics and Astronomy"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Gonzalo Arce",
+    "lab": "Arce research group (computational imaging)",
+    "focus": "computational and spectral imaging, signal processing",
+    "url": "https://www.ece.udel.edu/people/faculty/arce/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE: \"ECE does not require GRE scores. However, GRE scores will be considered if they are provided by the applicant.\"",
+  "deadline": "2027-02-01",
+  "deadline_note": "ECE PhD page: Fall applications received by August 1; Feb 1 is the deadline to be considered for departmental funding (use the earlier funding date). Pages print month/day only, no year.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Arce is a senior computational and spectral imaging researcher, but he is the only confirmed faculty member so no dedicated multi-group centre.",
+  "admissions_url": "https://www.ece.udel.edu/academics/graduate/",
+  "sources": [
+   "https://www.ece.udel.edu/academics/graduate/",
+   "https://www.ece.udel.edu/academics/graduate/phd/",
+   "https://www.ece.udel.edu/people/faculty/arce/"
+  ],
+  "notes": "Fee not found on reachable official pages (UD graduate pages timed out/404). Fit 4 given Arce's compressive spectral imaging record (from memory plus profile mention of spectral imaging); only one faculty. Deadline year not printed."
+ },
+ {
+  "id": "pennsylvania-state-university",
+  "university": "Pennsylvania State University",
+  "city": "University Park",
+  "state": "PA",
+  "program": "PhD Electrical Engineering (School of EECS)",
+  "alt_programs": [
+   "PhD Engineering Science and Mechanics",
+   "PhD Geography (remote sensing)",
+   "PhD Bioengineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Xingjie Ni",
+    "lab": "Ni group (nanophotonics and metasurfaces)",
+    "focus": "optical metasurfaces and nanophotonic devices",
+    "url": "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=ZXN10"
+   },
+   {
+    "name": "Prof. Zhiwen Liu",
+    "lab": "Liu group (optics)",
+    "focus": "optical materials, devices and systems, imaging optics",
+    "url": "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=ZZL1"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "EE apply page: \"GRE scores are optional for applications.\"",
+  "deadline": "2026-12-15",
+  "deadline_note": "EE apply page: fall applications and all documents by December 15; financial-aid consideration requires a complete file by January 5. Year not printed; international applicants considered for fall only.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$85",
+  "fit": 3,
+  "fit_reason": "Ni and Liu work on metasurfaces and optics that can feed spectral cameras, but no spectral-imaging system group was confirmed.",
+  "admissions_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx",
+  "sources": [
+   "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx",
+   "https://gradschool.psu.edu/admissions/prepare-to-apply",
+   "https://www.eecs.psu.edu/departments/ee-faculty-list.aspx",
+   "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=ZXN10",
+   "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=ZZL1"
+  ],
+  "notes": "Fee: Fox Graduate School lists $85 for international applicants ($65 US). Both faculty confirmed on the EE faculty list; their research focus text is general (area: Optical Materials, Devices, and Systems), lab names are generic."
+ },
+ {
+  "id": "university-of-pittsburgh",
+  "university": "University of Pittsburgh",
+  "city": "Pittsburgh",
+  "state": "PA",
+  "program": "PhD Electrical and Computer Engineering (Swanson School of Engineering)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Computational and Systems Biology"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Nathan Youngblood",
+    "lab": "Youngblood Photonics Lab",
+    "focus": "integrated photonics and optical information processing",
+    "url": "https://www.engineering.pitt.edu/departments/electrical-computer/people/faculty/nathan-youngblood/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Swanson School admissions page: \"GRE - Optional\".",
+  "deadline": "2026-12-15",
+  "deadline_note": "Swanson School deadlines page: ECE Fall 2027 Financial Consideration Deadline December 15, 2026; Fall 2027 if not seeking funding April 1, 2027.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "Only integrated photonics on the ECE faculty list; no spectral or computational imaging group found.",
+  "admissions_url": "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines/",
+  "sources": [
+   "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines/",
+   "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/graduate-admissions/",
+   "https://www.engineering.pitt.edu/departments/electrical-computer/people/faculty/",
+   "https://www.engineering.pitt.edu/departments/electrical-computer/research/research/"
+  ],
+  "notes": "Fee not found on reachable official pages. Bioengineering faculty not checked for biomedical spectral imaging."
+ },
+ {
+  "id": "rensselaer-polytechnic-institute",
+  "university": "Rensselaer Polytechnic Institute",
+  "city": "Troy",
+  "state": "NY",
+  "program": "PhD Electrical Engineering (ECSE Department)",
+  "alt_programs": [
+   "PhD Computer and Systems Engineering",
+   "PhD Physics",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Birsen Yazici",
+    "lab": "Computational Imaging research area, ECSE",
+    "focus": "computational imaging and inverse problems",
+    "url": "https://faculty.rpi.edu/birsen-yazici"
+   },
+   {
+    "name": "Prof. Rich Radke",
+    "lab": "Computer vision and image processing, ECSE",
+    "focus": "computer vision, video and image analysis",
+    "url": "https://ecse.rpi.edu/people"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate Admissions page: \"Optional for all other degree programs\" (GRE strongly recommended only for Computer Science and Cognitive Science). TOEFL 88 iBT, IELTS, Duolingo or PTE required for international applicants.",
+  "deadline": "2026-12-15",
+  "deadline_note": "RPI Graduate Admissions: Fall 2027 Doctoral Application Deadline December 15, 2026 (Master's March 1, 2027).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 2,
+  "fit_reason": "ECSE lists a Computational Imaging area (Yazici) and vision (Radke) but no spectral work was found.",
+  "admissions_url": "https://gradadmissions.rpi.edu/deadlines-and-requirements",
+  "sources": [
+   "https://gradadmissions.rpi.edu/deadlines-and-requirements",
+   "https://ecse.rpi.edu/research",
+   "https://ecse.rpi.edu/people",
+   "https://faculty.rpi.edu/birsen-yazici"
+  ],
+  "notes": "Radke and Yazici seen on ECSE people list. Yazici's focus (radar/tomography-style imaging) from memory, not page text."
+ },
+ {
+  "id": "stony-brook-university",
+  "university": "Stony Brook University",
+  "city": "Stony Brook",
+  "state": "NY",
+  "program": "PhD Electrical Engineering (Dept. of Electrical and Computer Engineering)",
+  "alt_programs": [
+   "PhD Computer Engineering",
+   "PhD Computer Science",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Dimitris Samaras",
+    "lab": "Computer Vision Lab (CS)",
+    "focus": "computer vision and graphics, physics-based vision",
+    "url": "https://www3.cs.stonybrook.edu/~samaras/"
+   },
+   {
+    "name": "Prof. Milutin Stanacevic",
+    "lab": "ECE integrated sensors research",
+    "focus": "integrated CMOS sensors and bio-inspired microsystems",
+    "url": "https://www.stonybrook.edu/electrical/faculty/faculty-directory.html"
+   }
+  ],
+  "gre": null,
+  "gre_note": "Could not confirm the ECE PhD GRE policy: the ECE page lists no GRE requirement and the Graduate School page only has an 'Official GRE Scores' heading with no policy text.",
+  "deadline": "2027-05-01",
+  "deadline_note": "Graduate School deadline table: Electrical Engineering PhD, Fall 2027, International deadline May 1, 2027; Domestic June 15, 2027. These are final dates; an earlier departmental funding deadline was not found, so funded applicants should apply by Dec-Jan and check with the department.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$100",
+  "fit": 2,
+  "fit_reason": "Computer vision (Samaras) and integrated sensors (Stanacevic) are adjacent but no spectral-imaging work was found.",
+  "admissions_url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates?tab=home",
+  "sources": [
+   "https://graduateadmissions.stonybrook.edu/portal/deadline_dates?tab=home",
+   "https://www.stonybrook.edu/commcms/grad/admissions/apply/graduate-programs.php",
+   "https://www.stonybrook.edu/electrical/academics/graduate/electrical-engineering-ms-phd.html",
+   "https://www.stonybrook.edu/electrical/faculty/faculty-directory.html",
+   "https://www3.cs.stonybrook.edu/~samaras/"
+  ],
+  "notes": "Fee $100 from Graduate School page. Stanacevic is on the ECE directory; his research focus is from memory, not page text. Samaras's lab name is CS Computer Vision Lab (generic)."
+ },
+ {
+  "id": "university-at-buffalo-suny",
+  "university": "University at Buffalo (SUNY)",
+  "city": "Buffalo",
+  "state": "NY",
+  "program": "PhD Electrical Engineering (Dept. of Electrical Engineering, SEAS)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Peter Q. Liu",
+    "lab": "Liu group (mid-IR/THz photonics)",
+    "focus": "mid-infrared and THz optoelectronics, chemical and biological sensing",
+    "url": "https://engineering.buffalo.edu/electrical-and-computer-engineering/faculty/faculty_directory.host.html/content/shared/engineering/ee/profiles/liu-peter.html"
+   },
+   {
+    "name": "Prof. Paras Prasad",
+    "lab": "Institute for Lasers, Photonics and Biophotonics",
+    "focus": "nanostructured photonic materials, biophotonics, metamaterials",
+    "url": "https://engineering.buffalo.edu/electrical-and-computer-engineering/faculty/faculty_directory.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE admissions page: \"GRE scores are optional for this program.\"",
+  "deadline": "2027-01-01",
+  "deadline_note": "ECE grad page: PhD full consideration for funding/fellowships, Fall admission January 1 (year not printed); rolling otherwise. International applicants have a final deadline of May 1 (MS listing).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$100",
+  "fit": 2,
+  "fit_reason": "ECE has mid-IR photonics sensing and biophotonics faculty but no spectral or computational imaging group.",
+  "admissions_url": "https://engineering.buffalo.edu/electrical-and-computer-engineering/grad.html",
+  "sources": [
+   "https://engineering.buffalo.edu/electrical-and-computer-engineering/grad.html",
+   "https://engineering.buffalo.edu/electrical-and-computer-engineering/grad/admissions1.html",
+   "https://engineering.buffalo.edu/electrical-and-computer-engineering/faculty/faculty_directory.html",
+   "https://engineering.buffalo.edu/electrical-and-computer-engineering/research/areas/electronics-photonics.html"
+  ],
+  "notes": "Fee: admissions page says $100 for Spring 2025 or later terms. Focus phrases taken from the ECE faculty directory research lines; matching of Prasad's line to his name is inferred from the directory (matching text lists nanostructured photonic materials, biophotonics, metamaterials). Qiaoqiang Gan not found in current ECE directory."
+ },
+ {
+  "id": "new-york-university-tandon",
+  "university": "New York University (Tandon)",
+  "city": "Brooklyn",
+  "state": "NY",
+  "program": "PhD Electrical and Computer Engineering (Tandon School of Engineering)",
+  "alt_programs": [
+   "PhD Computer Science and Engineering",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Yao Wang",
+    "lab": "Video Lab",
+    "focus": "video and image processing, machine learning for imaging",
+    "url": "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Tandon: \"All of our programs are GRE optional. The GRE is not required for admission to any graduate program at NYU Tandon.\"",
+  "deadline": "2026-12-01",
+  "deadline_note": "Tandon deadlines page: Fall deadline December 1 for all PhD applications (year not printed).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$90",
+  "fit": 2,
+  "fit_reason": "ECE research areas list no optics, photonics or spectral imaging group; only image/video processing and ML.",
+  "admissions_url": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
+  "sources": [
+   "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
+   "https://engineering.nyu.edu/admissions/graduate/apply/requirements",
+   "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/ece-research-areas",
+   "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/people"
+  ],
+  "notes": "Fee $90 non-refundable, waiver by email. Yao Wang confirmed on ECE people list; lab name and focus from memory. NYU Courant/Physics not checked."
+ },
+ {
+  "id": "rutgers-university-new-brunswick",
+  "university": "Rutgers University-New Brunswick",
+  "city": "Piscataway",
+  "state": "NJ",
+  "program": "PhD Electrical and Computer Engineering (School of Graduate Studies, ECE)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Computer Science",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Kristin Dana",
+    "lab": "Vision, Learning and Perception research (ECE)",
+    "focus": "computer vision, surface texture and appearance",
+    "url": "https://www.ece.rutgers.edu/kristin-dana"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate Studies ECE page: \"GRE is not required for the application to be considered complete. Applicants who have already appeared in GRE can submit an unofficial copy.\"",
+  "deadline": "2027-01-15",
+  "deadline_note": "Graduate Studies ECE page: rolling; Fall non-US applicants full consideration January 15, US applicants February 15 (year not printed).",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "ECE lists a Computer Vision area (Dana) but no spectral imaging group was found.",
+  "admissions_url": "https://grad.rutgers.edu/academics/programs/electrical-computer-engineering",
+  "sources": [
+   "https://grad.rutgers.edu/academics/programs/electrical-computer-engineering",
+   "https://www.ece.rutgers.edu/graduate-application-requirements",
+   "https://www.ece.rutgers.edu/research",
+   "https://www.ece.rutgers.edu/kristin-dana"
+  ],
+  "notes": "Application fee amount not found on reachable official pages (page says non-refundable fee only). Dana confirmed as ECE Professor (listed as affiliated faculty in Computer Vision area); lab name and focus from memory. Rutgers Remote Sensing and BME optical imaging faculty not checked."
+ }
+]

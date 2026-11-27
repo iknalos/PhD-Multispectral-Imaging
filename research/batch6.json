@@ -1,0 +1,506 @@
+[
+ {
+  "id": "university-of-new-mexico",
+  "university": "University of New Mexico",
+  "city": "Albuquerque",
+  "state": "NM",
+  "program": "PhD Optical Science and Engineering",
+  "alt_programs": [
+   "PhD Electrical Engineering",
+   "PhD Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Viktoriia Babicheva",
+    "lab": "Nanophotonics / metasurfaces (ECE)",
+    "focus": "metasurfaces and nanophotonics",
+    "url": "https://optics.unm.edu/people/index.html"
+   },
+   {
+    "name": "Prof. Ganesh Balakrishnan",
+    "lab": "CHTM (ECE)",
+    "focus": "photonic materials and devices, infrared detectors (per OSE listing; confirm focus)",
+    "url": "https://optics.unm.edu/people/index.html"
+   },
+   {
+    "name": "Prof. Keith Lidke",
+    "lab": "Lidke Lab (Physics)",
+    "focus": "optical imaging and microscopy",
+    "url": "https://optics.unm.edu/people/index.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "OSE apply page: 'scores are optional; they are not required for admission.' The Graduate School OSE page still says 'General GRE is required', so the two UNM pages conflict; confirm with the program. International applicants need TOEFL/IELTS unless exempt.",
+  "deadline": "2027-01-26",
+  "deadline_note": "Fall deadline for domestic applicants seeking TA/GA and ALL international applicants is Jan 26; domestic without assistantship May 1. Table does not separate PhD from MS and carries no year.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "OSE has nanophotonics/metasurface and imaging faculty but no dedicated spectral-camera group was confirmed.",
+  "admissions_url": "https://optics.unm.edu/apply.html",
+  "sources": [
+   "https://optics.unm.edu/apply.html",
+   "https://grad.unm.edu/graduate-programs/application-instructions/optical-science-engineering.html",
+   "https://optics.unm.edu/people/index.html"
+  ],
+  "notes": "Fee not stated on pages fetched (waiver available via OSE advisor). Faculty confirmed only as listed on OSE people page; focus phrases for Balakrishnan/Babicheva come from research-area menu, not individual pages."
+ },
+ {
+  "id": "montana-state-university",
+  "university": "Montana State University",
+  "city": "Bozeman",
+  "state": "MT",
+  "program": "PhD Electrical Engineering (Optics and Photonics focus, Optical Technology Center)",
+  "alt_programs": [
+   "PhD Physics (Optics & Photonics)",
+   "PhD Chemistry & Biochemistry"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Joseph Shaw",
+    "lab": "Optical Remote Sensing Lab / Optical Technology Center",
+    "focus": "optical remote sensing, radiometry, polarimetry, lidar; hyperspectral microcavity sensor project",
+    "url": "https://optics.montana.edu/faculty-staff.html"
+   },
+   {
+    "name": "Prof. Riley Logan",
+    "lab": "ECE optical remote sensing",
+    "focus": "optical remote sensing instruments for environmental monitoring",
+    "url": "https://optics.montana.edu/faculty-staff.html"
+   },
+   {
+    "name": "Prof. Kevin Repasky",
+    "lab": "ECE laser remote sensing",
+    "focus": "laser remote sensing",
+    "url": "https://optics.montana.edu/faculty-staff.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: 'As of Fall 2021, GRE scores are not required for admission consideration.'",
+  "deadline": "2027-01-15",
+  "deadline_note": "Jan 15 priority for funded assistantships (domestic and international); international regular fall deadline May 1 (handbook says May 15). Year not stated.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$70",
+  "fit": 3,
+  "fit_reason": "Strong optical remote-sensing/instrument group with hyperspectral sensor ties, but spectral imaging is only part of it.",
+  "admissions_url": "https://ece.montana.edu/grad/",
+  "sources": [
+   "https://optics.montana.edu/faculty-staff.html",
+   "https://ece.montana.edu/grad/",
+   "https://optics.montana.edu/Optics_photonics_PhD_options.html"
+  ],
+  "notes": "Fee $70 came from a search summary of the MSU graduate catalog (not directly fetched). Hyperspectral microcavity project mentioned in a state research report, not on faculty page."
+ },
+ {
+  "id": "colorado-state-university",
+  "university": "Colorado State University",
+  "city": "Fort Collins",
+  "state": "CO",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Atmospheric Science",
+   "PhD Bioengineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Jesse Wilson",
+    "lab": "Wilson Lab: Signal Processing and Nonlinear Microscopy",
+    "focus": "hyperspectral unmixing of pump-probe microscopy images",
+    "url": "https://www.engr.colostate.edu/ece/people/jesse-wilson/"
+   },
+   {
+    "name": "Prof. Randy Bartels",
+    "lab": "Bartels Research Group",
+    "focus": "ultrafast optics, computational imaging section",
+    "url": "https://www.engr.colostate.edu/laboratories/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE admissions page reportedly lists GRE as removed from requirements (found via search summary; page returned 403 on direct fetch).",
+  "deadline": null,
+  "deadline_note": "Rolling; ECE recommends March 1 for fall, no official deadline.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Biomedical microscopy groups with hyperspectral unmixing work, but no dedicated spectral camera group found.",
+  "admissions_url": "https://www.engr.colostate.edu/ece/graduates/admissions/",
+  "sources": [
+   "https://www.engr.colostate.edu/ece/people/jesse-wilson/",
+   "https://www.engr.colostate.edu/ece/graduates/admissions/",
+   "https://www.engr.colostate.edu/laboratories/"
+  ],
+  "notes": "CSU engr pages returned 403 to direct fetch, so faculty currency not directly confirmed beyond search results; fee not found."
+ },
+ {
+  "id": "mississippi-state-university",
+  "university": "Mississippi State University",
+  "city": "Starkville",
+  "state": "MS",
+  "program": "PhD Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Geosciences (remote sensing)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Qian (Jenny) Du",
+    "lab": "Remote sensing / image analysis",
+    "focus": "hyperspectral image exploitation and remote sensing",
+    "url": "https://www.ece.msstate.edu/?p=466"
+   },
+   {
+    "name": "Prof. James E. Fowler",
+    "lab": "ECE Department Head",
+    "focus": "hyperspectral image coding and analysis, computational imaging",
+    "url": "https://www.ece.msstate.edu/?p=473"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate School: GRE/GMAT no longer required (may matter for funding); departments may set own rules.",
+  "deadline": "2027-05-01",
+  "deadline_note": "Graduate School: May 1 for international Starkville applicants (Aug 1 domestic). Catalog suggests applying by Jan 1 for fall due to visa delays; ECE may set earlier dates. Deadlines page is old.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$80",
+  "fit": 4,
+  "fit_reason": "Two senior hyperspectral image analysis faculty, though the work is algorithmic rather than camera hardware.",
+  "admissions_url": "https://www.grad.msstate.edu/students/admissions/deadlines",
+  "sources": [
+   "https://www.ece.msstate.edu/?p=466",
+   "https://www.ece.msstate.edu/?p=473",
+   "https://www.ece.msstate.edu/?p=4072",
+   "https://www.grad.msstate.edu/students/admissions/deadlines",
+   "https://catalog.msstate.edu/graduate/admissions-information/application-process/"
+  ],
+  "notes": "Fee $80 international ($60 domestic) from search summary. Hyperspectral wording for Du from MSU news (memo.msstate.edu), her ECE page lists remote sensing only."
+ },
+ {
+  "id": "university-of-houston",
+  "university": "University of Houston",
+  "city": "Houston",
+  "state": "TX",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Saurabh Prasad",
+    "lab": "Machine Learning and Signal Processing Lab",
+    "focus": "hyperspectral/remote sensing machine learning",
+    "url": "https://www.ece.uh.edu/faculty/prasad"
+   },
+   {
+    "name": "Prof. Wei-Chuan Shih",
+    "lab": "Nanobiophotonics Lab",
+    "focus": "hyperspectral Raman/chemical imaging, plasmonics, nanofabrication",
+    "url": "https://www.ece.uh.edu/faculty/shih-wei-chuan"
+   },
+   {
+    "name": "Prof. Rohith Reddy",
+    "lab": "Reddy Laboratory",
+    "focus": "spectroscopic and mid-infrared imaging",
+    "url": "https://www.ece.uh.edu/faculty/reddy"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE: 'The GRE is optional (but recommend) for PhD students.' English: TOEFL 90 / IELTS 6.5 / Duolingo 115.",
+  "deadline": "2027-03-15",
+  "deadline_note": "Search summary of ECE admission page: fall priority March 15, regular May 15; that page is old and year unstated. Admission-guidelines page lists no deadlines.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Hyperspectral analysis, spectroscopic imaging and nanofabricated plasmonic sensor groups all within ECE.",
+  "admissions_url": "https://www.ece.uh.edu/graduate/admission-guidelines",
+  "sources": [
+   "https://www.ece.uh.edu/faculty",
+   "https://www.ece.uh.edu/graduate/admission-guidelines",
+   "https://www.ece.uh.edu/graduate/admission-procedures"
+  ],
+  "notes": "Deadline from search snippet of /graduate/admission-procedures (not fetched); fee not found."
+ },
+ {
+  "id": "lehigh-university",
+  "university": "Lehigh University",
+  "city": "Bethlehem",
+  "state": "PA",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Bioengineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Sushil Kumar",
+    "lab": "Terahertz photonics (ECE)",
+    "focus": "terahertz sources and detectors, imaging",
+    "url": "https://engineering.lehigh.edu/ece/faculty/889"
+   },
+   {
+    "name": "Prof. Ning Li",
+    "lab": "Photonic devices (ECE)",
+    "focus": "photonic devices",
+    "url": "https://engineering.lehigh.edu/ece/faculty/164428"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Rossin College: 'GRE is NOT required/considered for any of our graduate programs.'",
+  "deadline": "2026-12-15",
+  "deadline_note": "Dec 15 for PhD fall start and funding consideration; recommended international fall date June 1 (admission only).",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$50",
+  "fit": 2,
+  "fit_reason": "Photonics and THz detector groups but no spectral imaging faculty found.",
+  "admissions_url": "https://engineering.lehigh.edu/academics/graduate/admissions",
+  "sources": [
+   "https://engineering.lehigh.edu/academics/graduate/admissions",
+   "https://engineering.lehigh.edu/ece/research/electronics-and-photonics"
+  ],
+  "notes": "Dec 15 date is recurring; year not stated, so Dec 2026 assumed for Fall 2027. Research topics not tied to individual faculty on the source page."
+ },
+ {
+  "id": "drexel-university",
+  "university": "Drexel University",
+  "city": "Philadelphia",
+  "state": "PA",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Adam Fontecchio",
+    "lab": "NanoPhotonics+ Lab",
+    "focus": "electro-optics",
+    "url": "https://drexel.edu/engineering/about/faculty-staff/F/fontecchio-adam/"
+   },
+   {
+    "name": "Prof. Bahram Nabet",
+    "lab": "Nanophotonics and Plasmonics Lab",
+    "focus": "optoelectronic and plasmonic devices, photodetectors",
+    "url": "https://npl.ece.drexel.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Engineering guidelines list 'GRE (optional)' for doctoral applicants. English test required for non-native speakers.",
+  "deadline": "2027-06-01",
+  "deadline_note": "EE PhD fall only: international June 1, domestic Sept 1. No fee waivers.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$65",
+  "fit": 2,
+  "fit_reason": "Photonics and photodetector labs exist but no spectral or computational imaging group confirmed.",
+  "admissions_url": "https://drexel.edu/engineering/admissions/graduate/admission-guidelines/",
+  "sources": [
+   "https://drexel.edu/engineering/admissions/graduate/admission-guidelines/",
+   "https://drexel.edu/engineering/academics/departments/electrical-computer-engineering/department-research/faculty-research-guide/",
+   "https://npl.ece.drexel.edu/"
+  ],
+  "notes": "Fee $65 from search summary of EE program page. Hyperspectral drone is only a student senior design; Lifeng Zhou (light-based imaging) not confirmed in faculty guide."
+ },
+ {
+  "id": "stevens-institute-of-technology",
+  "university": "Stevens Institute of Technology",
+  "city": "Hoboken",
+  "state": "NJ",
+  "program": "PhD Physics",
+  "alt_programs": [
+   "PhD Electrical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Adam Overvig",
+    "lab": "Nanophotonics / metasurfaces (Physics)",
+    "focus": "metasurface imaging, holography, spectro-polarimetry",
+    "url": "https://www.stevens.edu/profile/aovervig"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "Physics PhD page lists GRE as required, reportedly for all applicants from Spring 2027; EE PhD lists GRE/GMAT optional.",
+  "deadline": "2026-01-15",
+  "deadline_note": "Only the Fall 2026 priority date (Jan 15, 2026) is posted.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$60",
+  "fit": 3,
+  "fit_reason": "One metasurface faculty member with spectral imaging patents; little else confirmed.",
+  "admissions_url": "https://www.stevens.edu/academics/graduate-study/phd-application-process",
+  "sources": [
+   "https://www.stevens.edu/profile/aovervig",
+   "https://www.stevens.edu/academics/graduate-study/phd-application-process",
+   "https://www.stevens.edu/program/physics-phd",
+   "https://www.stevens.edu/program/electrical-engineering-phd"
+  ],
+  "notes": "Admissions details from search summaries only. Overvig's spectral imaging papers predate Stevens (Columbia)."
+ },
+ {
+  "id": "new-jersey-institute-of-technology",
+  "university": "New Jersey Institute of Technology",
+  "city": "Newark",
+  "state": "NJ",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Applied Physics"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Xuan Liu",
+    "lab": "Electronic Imaging Center (ECE)",
+    "focus": "spectroscopy with subwavelength structures, OCT imaging",
+    "url": "https://news.njit.edu/two-njit-faculty-elected-national-academy-inventors-senior-members"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "ECE PhD page: GRE required (V>150, Q>160); central NJIT page says optional for NCE PhD. Conflict; confirm.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Central PhD page: Dec 15 for fall entry; year not stated.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$75",
+  "fit": 2,
+  "fit_reason": "Imaging and infrared sensor work exists but spectral/hyperspectral imaging was not confirmed.",
+  "admissions_url": "https://www.njit.edu/admissions/phd-programs",
+  "sources": [
+   "https://ece.njit.edu/phd-electrical-engineering",
+   "https://www.njit.edu/admissions/phd-programs",
+   "https://news.njit.edu/two-njit-faculty-elected-national-academy-inventors-senior-members"
+  ],
+  "notes": "All from search summaries, pages not fetched. Xuan Liu faculty status not confirmed on ECE site."
+ },
+ {
+  "id": "university-of-missouri",
+  "university": "University of Missouri",
+  "city": "Columbia",
+  "state": "MO",
+  "program": "PhD Electrical Engineering / Computer Science",
+  "alt_programs": [
+   "PhD Biological Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Derek T. Anderson",
+    "lab": "MINDFUL Lab",
+    "focus": "remote sensing, data fusion, image processing",
+    "url": "https://engineering.missouri.edu/faculty/derek-t-anderson/"
+   },
+   {
+    "name": "Prof. Kannappan Palaniappan",
+    "lab": "Computational Imaging and VisAnalysis Lab",
+    "focus": "computer vision, remote sensing, multispectral imagery",
+    "url": "https://engineering.missouri.edu/faculty/kannappan-palaniappan/"
+   }
+  ],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Remote-sensing and computational imaging faculty, but hyperspectral not explicitly listed.",
+  "admissions_url": "https://engineering.missouri.edu/175287874854897854-2/graduate-school-faqs/",
+  "sources": [
+   "https://engineering.missouri.edu/faculty/derek-t-anderson/",
+   "https://engineering.missouri.edu/faculty/kannappan-palaniappan/",
+   "https://engineering.missouri.edu/175287874854897854-2/graduate-school-faqs/"
+  ],
+  "notes": "GRE, deadline, fee null: engineering pages did not state them (see gradschool.missouri.edu). Web search budget ran out."
+ },
+ {
+  "id": "kansas-state-university",
+  "university": "Kansas State University",
+  "city": "Manhattan",
+  "state": "KS",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: session web search budget exhausted; direct fetches of faculty pages failed or lacked research info. All fields null."
+ },
+ {
+  "id": "university-of-kentucky",
+  "university": "University of Kentucky",
+  "city": "Lexington",
+  "state": "KY",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: session web search budget exhausted; direct fetches of faculty pages failed or lacked research info. All fields null."
+ },
+ {
+  "id": "university-of-tennessee-knoxville",
+  "university": "University of Tennessee, Knoxville",
+  "city": "Knoxville",
+  "state": "TN",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: session web search budget exhausted; direct fetches of faculty pages failed or lacked research info. All fields null."
+ },
+ {
+  "id": "university-of-south-florida",
+  "university": "University of South Florida",
+  "city": "Tampa",
+  "state": "FL",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: session web search budget exhausted; direct fetches of faculty pages failed or lacked research info. All fields null."
+ },
+ {
+  "id": "worcester-polytechnic-institute",
+  "university": "Worcester Polytechnic Institute",
+  "city": "Worcester",
+  "state": "MA",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: session web search budget exhausted; direct fetches of faculty pages failed or lacked research info. All fields null."
+ }
+]

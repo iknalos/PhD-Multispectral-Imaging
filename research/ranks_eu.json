@@ -1,0 +1,335 @@
+{
+ "Aalto University": {
+  "qs2027": "=126",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 3). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Helsinki": {
+  "qs2027": "=123",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 3). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Oulu": {
+  "qs2027": "=360",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 8). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Tampere University": {
+  "qs2027": "=436",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=9"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 9). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Turku": {
+  "qs2027": "=398",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=9"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 9). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Jyväskylä": {
+  "qs2027": "=521",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 11). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Eastern Finland": {
+  "qs2027": "=626",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=13"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 13). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "LUT University": {
+  "qs2027": "=390",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 8). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: Lappeenranta-Lahti University of Technology (LUT)."
+ },
+ "Åbo Akademi University": {
+  "qs2027": "=670",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=14"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 14). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: Abo Akademi University."
+ },
+ "KTH Royal Institute of Technology": {
+  "qs2027": "=82",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 2). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: KTH (Chinese-name table; slug kth-royal-institute-of-technology)."
+ },
+ "Lund University": {
+  "qs2027": "72",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 2). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Chalmers University of Technology": {
+  "qs2027": "=174",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 4). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Linköping University": {
+  "qs2027": "308",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 7). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Uppsala University": {
+  "qs2027": "=90",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 2). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Umeå University": {
+  "qs2027": "=438",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=9"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 9). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Stockholm University": {
+  "qs2027": "167",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 4). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Gothenburg": {
+  "qs2027": "225",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=5"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 5). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Swedish University of Agricultural Sciences": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ },
+ "Luleå University of Technology": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ },
+ "Mid Sweden University": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ },
+ "Halmstad University": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ },
+ "Karolinska Institutet": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages. QS does not include Karolinska in its overall ranking (medical-only institution; appears in subject rankings only), confirmed by web search of KI's own ranking page."
+ },
+ "Norwegian University of Science and Technology": {
+  "qs2027": "264",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 6). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: NTNU."
+ },
+ "University of Oslo": {
+  "qs2027": "=131",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 3). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Bergen": {
+  "qs2027": "=283",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 6). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "UiT The Arctic University of Norway": {
+  "qs2027": "=629",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=13"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 13). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Norwegian University of Life Sciences": {
+  "qs2027": "761-770",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 16). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of South-Eastern Norway": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ },
+ "University of Agder": {
+  "qs2027": "1001-1200",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=24"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 24). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Stavanger": {
+  "qs2027": "851-900",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=18"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 18). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Technical University of Denmark": {
+  "qs2027": "105",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 3). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Copenhagen": {
+  "qs2027": "=92",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 2). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Aarhus University": {
+  "qs2027": "=128",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 3). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "Aalborg University": {
+  "qs2027": "=329",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 7). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: Aalborg University (AAU)."
+ },
+ "University of Southern Denmark": {
+  "qs2027": "287",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 6). Table lists Chinese names, mapped to English by me; '=' means tied."
+ },
+ "University of Iceland": {
+  "qs2027": "=537",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (pages 1-31 all checked; rank text read from page, page 11). Table lists Chinese names, mapped to English by me; '=' means tied. QS/site name: Iceland University (Chinese name table)."
+ },
+ "Reykjavik University": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1 to https://xuanxiao.org/rankings/qs/world-university-rankings?page=31"
+  ],
+  "notes": "NR: not found in the QS 2027 overall table on xuanxiao.org after checking all 31 pages."
+ }
+}

@@ -1,0 +1,439 @@
+[
+ {
+  "id": "university-of-georgia",
+  "university": "University of Georgia",
+  "city": "Athens",
+  "state": "GA",
+  "program": "PhD Electrical and Computer Engineering (School of ECE, College of Engineering)",
+  "alt_programs": [
+   "PhD Engineering (Biological Engineering / Bio-sensing)",
+   "PhD Geography (remote sensing)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Thirimachos Bourlai",
+    "lab": "Multi-Spectral Imagery Lab (MILab)",
+    "focus": "multispectral imaging UV to LWIR with deep learning for face/eye analysis",
+    "url": "https://engineering.uga.edu/team_member/thirimachos-bourlai/"
+   },
+   {
+    "name": "Dr. Bosoon Park (adjunct, USDA-ARS)",
+    "lab": "Hyperspectral/multispectral food-safety imaging (USDA Russell Research Center)",
+    "focus": "hyperspectral and real-time multispectral imaging for food safety",
+    "url": "https://engineering.uga.edu/team_member/bosoon-park/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "College of Engineering has waived the GRE for Fall 2026, Spring 2027 and Fall 2027; scores may be submitted (UGA code 5813). No international-specific test rule found.",
+  "deadline": "2026-12-15",
+  "deadline_note": "College of Engineering Dec 15 deadline for full financial-support consideration; the Graduate School deadlines (April 15 international, July 1 domestic) are later and still considered. Page does not state the year.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$75",
+  "fit": 4,
+  "fit_reason": "MILab does multispectral imaging across UV-LWIR with ML and a USDA-linked hyperspectral food-imaging adjunct, but no dedicated spectral-filter or camera-hardware group.",
+  "admissions_url": "https://engineering.uga.edu/academics/graduate/",
+  "sources": [
+   "https://engineering.uga.edu/academics/graduate/",
+   "https://grad.uga.edu/admissions/application-fee/",
+   "https://engineering.uga.edu/team_member/thirimachos-bourlai/",
+   "https://engineering.uga.edu/team_member/bosoon-park/",
+   "http://engineering.uga.edu/research/facilities/cellularbioengineering"
+  ],
+  "notes": "Changying (Charlie) Li, the former UGA hyperspectral/phenomics PI, has moved to the University of Florida, so he is NOT listed. Fee $75 first application per Graduate School page dated July 2024. Bosoon Park is adjunct, not core faculty. Bourlai's work is biometrics-oriented."
+ },
+ {
+  "id": "auburn-university",
+  "university": "Auburn University",
+  "city": "Auburn",
+  "state": "AL",
+  "program": "PhD Biosystems Engineering (Samuel Ginn College of Engineering)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering",
+   "PhD Geosciences (remote sensing)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Tanzeel Rehman",
+    "lab": "Smart Systems (Biosystems Engineering)",
+    "focus": "hyperspectral imaging, AI and computer vision for horticulture",
+    "url": "https://www.eng.auburn.edu/bsen/people/rehmantanzeel-webpage/index.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Graduate School does not require GRE; Biosystems Engineering page says GRE optional and the waiver list says submission is encouraged but not required. Auburn GRE code 1005.",
+  "deadline": null,
+  "deadline_note": "No fixed Biosystems Engineering PhD deadline found; department advises applying 4-5 months before the start date and international applicants as early as possible.",
+  "deadline_cycle": null,
+  "fee": "$70",
+  "fit": 3,
+  "fit_reason": "Only one faculty member (Rehman) with hyperspectral work, in agriculture/horticulture, and no optics or sensor-hardware group found.",
+  "admissions_url": "https://agriculture.auburn.edu/students/academics/graduate-degrees/masters-phd-biosystems-engineering/",
+  "sources": [
+   "https://agriculture.auburn.edu/students/academics/graduate-degrees/masters-phd-biosystems-engineering/",
+   "https://graduate.auburn.edu/admissions/test-score-waivers.php",
+   "https://graduate.auburn.edu/admissions/apply.php",
+   "https://www.eng.auburn.edu/bsen/people/rehmantanzeel-webpage/index.html"
+  ],
+  "notes": "Fee $70 is the Graduate School international fee from a search summary of graduate.auburn.edu/admissions/apply.php; some department pages cite $75. Yin Bao (previous Auburn hyperspectral faculty) left for Delaware in 2023. Tanzeel Rehman page is an older-style personal page; verify he is still at Auburn."
+ },
+ {
+  "id": "louisiana-state-university",
+  "university": "Louisiana State University",
+  "city": "Baton Rouge",
+  "state": "LA",
+  "program": "PhD Mechanical Engineering (Mechanical and Industrial Engineering Dept, Gartia group)",
+  "alt_programs": [
+   "PhD Geography and Anthropology (TIGeRS remote sensing lab)",
+   "PhD Biological and Agricultural Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Manas Ranjan Gartia",
+    "lab": "Gartia Research Group",
+    "focus": "Raman, SHG and hyperspectral imaging tools for biomedical research",
+    "url": "https://faculty.lsu.edu/mgartia/"
+   },
+   {
+    "name": "Prof. Xuelian (Shelley) Meng",
+    "lab": "TIGeRS Lab (Technology Intensive Geospatial and Remote Sensing)",
+    "focus": "UAV multispectral/thermal remote sensing for plant health and wetlands",
+    "url": "https://faculty.lsu.edu/smeng/index.php"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ME application guidelines: \"Although GRE scores are not required, they will be considered in the review process and thus are highly encouraged.\" Older ME handbook says GRE required; the Graduate School waives GRE for international applicants per one page.",
+  "deadline": "2027-05-01",
+  "deadline_note": "May 1 is the Graduate School fall deadline for international applicants; ME defers to Graduate School dates. An older ME table listed April 1 and a department deadline is generally two weeks before the Graduate School's. Funding-priority dates not found.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$70",
+  "fit": 3,
+  "fit_reason": "Gartia lab does hyperspectral biomedical imaging and Meng runs UAV multispectral remote sensing, but there is no dedicated spectral-imaging-system or filter group.",
+  "admissions_url": "https://www.lsu.edu/graduateschool/admissions/apply.php",
+  "sources": [
+   "https://www.lsu.edu/graduateschool/admissions/apply.php",
+   "https://www.lsu.edu/eng/mie/graduate/me/application-guidelines.php",
+   "https://faculty.lsu.edu/mgartia/",
+   "https://faculty.lsu.edu/smeng/index.php"
+  ],
+  "notes": "Graduate School page has no year on its deadlines. International fee $70, domestic $50; international applicants not eligible for fee waivers."
+ },
+ {
+  "id": "florida-state-university",
+  "university": "Florida State University",
+  "city": "Tallahassee",
+  "state": "FL",
+  "program": "PhD Electrical Engineering (FAMU-FSU College of Engineering, ECE)",
+  "alt_programs": [
+   "PhD Biomedical Engineering (CBE)",
+   "PhD Scientific Computing"
+  ],
+  "labs": [],
+  "gre": "Required",
+  "gre_note": "ECE pages list minimum scores (151 Q / 145 V); PhD applicants can request a GRE waiver via an online form. College-wide master's waiver runs only through Fall 2026 and does not cover PhD.",
+  "deadline": "2027-01-15",
+  "deadline_note": "ECE says international applicants abroad are encouraged to apply by Jan 15 for Fall; ECE pages conflict on the final Fall deadline (May 1 vs July 1). I-20 deadline for those abroad is May 15.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$30",
+  "fit": 2,
+  "fit_reason": "No faculty doing hyperspectral, multispectral or image-sensor work was found at FAMU-FSU; only general optics/imaging-spectroscopy mentions.",
+  "admissions_url": "https://eng.famu.fsu.edu/ece/graduate/admission-requirements",
+  "sources": [
+   "https://eng.famu.fsu.edu/ece/graduate/admission-requirements",
+   "https://eng.famu.fsu.edu/ece/graduate/phd-electrical-engineering",
+   "https://bulletin.fsu.edu/matriculation/g-admissions"
+  ],
+  "notes": "Labs empty: could not confirm any current FSU faculty in spectral imaging (search tool gave no FSU hits; other FSU departments such as Geography, Physics, EOAS not checked). FSU fee $30 from university graduate admissions summary. ECE page details came from a search summary, not a direct fetch."
+ },
+ {
+  "id": "south-dakota-state-university",
+  "university": "South Dakota State University",
+  "city": "Brookings",
+  "state": "SD",
+  "program": "PhD Geospatial Science and Engineering, Remote Sensing specialization (GSCE)",
+  "alt_programs": [
+   "PhD Agricultural and Biosystems Engineering",
+   "PhD Electrical Engineering and Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Maitiniyazi Maimaitijiang",
+    "lab": "Geography and Geospatial Sciences remote sensing / plant phenotyping",
+    "focus": "multimodal remote sensing, hyperspectral plant stress and phenotyping",
+    "url": "https://www.sdstate.edu/directory/maitiniyazi-maimaitijiang"
+   },
+   {
+    "name": "Prof. Pappu Yadav",
+    "lab": "Precision Agriculture AI Engineering (Ag and Biosystems Eng)",
+    "focus": "multispectral, hyperspectral, thermal and fluorescence imaging with UAS",
+    "url": "https://www.sdstate.edu/directory/pappu-yadav"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "GSE PhD catalog lists the GRE as required; international page says GRE is required only if the program asks. GRE codes 6653 (SDSU), 2862 (Engineering).",
+  "deadline": "2026-12-15",
+  "deadline_note": "General SDSU Fall deadline Dec 15 (Spring Oct 15); some departments earlier. GSE catalog gives no program-specific date and the page is undated. A GSE faculty member must agree to advise before admission.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$40",
+  "fit": 3,
+  "fit_reason": "Hyperspectral and UAS remote sensing in agriculture (two faculty) within a remote-sensing PhD, but no optics or camera-hardware group.",
+  "admissions_url": "https://www.sdstate.edu/admissions/graduate-admissions/international-graduate-school-applicants",
+  "sources": [
+   "https://www.sdstate.edu/admissions/graduate-admissions/international-graduate-school-applicants",
+   "https://catalog.sdstate.edu/preview_program.php?catoid=56&poid=14046&returnto=11575",
+   "https://www.sdstate.edu/geospatial-sciences-center-excellence",
+   "https://www.sdstate.edu/directory/maitiniyazi-maimaitijiang",
+   "https://www.sdstate.edu/directory/pappu-yadav"
+  ],
+  "notes": "Dec 15 deadline came from a search summary of the SDSU graduate admissions page; year not stated. Fee $40 from international applicants page."
+ },
+ {
+  "id": "george-mason-university",
+  "university": "George Mason University",
+  "city": "Fairfax",
+  "state": "VA",
+  "program": "PhD Earth Systems and Geoinformation Sciences (Geography and Geoinformation Science)",
+  "alt_programs": [
+   "PhD Electrical and Computer Engineering",
+   "PhD Computational Sciences and Informatics"
+  ],
+  "labs": [
+   {
+    "name": "Dr. Ronald Resmini (adjunct, L3Harris)",
+    "lab": "Hyperspectral Imagery Analysis (GGS adjunct)",
+    "focus": "visible-to-infrared multi- and hyperspectral imagery analysis",
+    "url": "https://science.gmu.edu/directory/ronald-resmini"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Catalog: GRE not required for admission, but strongly encouraged for internal funding consideration.",
+  "deadline": null,
+  "deadline_note": "Mason deadlines page showed stale/inconsistent fall dates (priority March 15, funding Feb 15, standard March 15 across 2025-2026); no Fall 2027 date confirmed. International deadlines not confirmed.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Remote-sensing PhD with a hyperspectral analysis adjunct and several remote-sensing faculty (Qu, Sun, Di, Wessels), but no spectral camera or optics group.",
+  "admissions_url": "https://catalog.gmu.edu/colleges-schools/science/geography-geoinformation-science/earth-systems-geoinformation-sciences-phd/",
+  "sources": [
+   "https://science.gmu.edu/directory/ronald-resmini",
+   "https://science.gmu.edu/academics/departments-units/geography-geoinformation-science/faculty-and-staff",
+   "https://catalog.gmu.edu/colleges-schools/science/geography-geoinformation-science/earth-systems-geoinformation-sciences-phd/"
+  ],
+  "notes": "Resmini is adjunct (also at L3Harris), so he is unlikely to serve as primary advisor. Other GGS faculty listed as remote sensing (Qu, Sun, Wessels, Di) were not individually confirmed for hyperspectral work. No ECE faculty with spectral imaging found. GMU catalog page gave a connection error on direct fetch; GRE wording from search summary of the catalog."
+ },
+ {
+  "id": "syracuse-university",
+  "university": "Syracuse University",
+  "city": "Syracuse",
+  "state": "NY",
+  "program": "PhD Electrical Engineering (College of Engineering and Computer Science)",
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: no official faculty or admissions page could be retrieved.",
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ },
+ {
+  "id": "texas-tech-university",
+  "university": "Texas Tech University",
+  "city": "Lubbock",
+  "state": "TX",
+  "program": "PhD Electrical Engineering (Edward E. Whitacre Jr. College of Engineering)",
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: no official faculty or admissions page could be retrieved.",
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ },
+ {
+  "id": "utah-state-university",
+  "university": "Utah State University",
+  "city": "Logan",
+  "state": "UT",
+  "program": "PhD Electrical Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Physics (Space Dynamics Lab collaboration)"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Likely relevant given the Space Dynamics Laboratory, but no spectral-imaging faculty could be confirmed from an official page this pass.",
+  "admissions_url": "https://engineering.usu.edu/ece/people/faculty/index.php",
+  "sources": [
+   "https://engineering.usu.edu/ece/people/faculty/index.php"
+  ],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass. USU ECE faculty list retrieved (names only, e.g. Scott Budge, Charles Swenson, Hongjie Wang, Jacob Gunther) but research interests were not confirmed; Space Dynamics Lab link is from background knowledge, unverified."
+ },
+ {
+  "id": "university-of-arkansas",
+  "university": "University of Arkansas",
+  "city": "Fayetteville",
+  "state": "AR",
+  "program": "PhD Electrical Engineering",
+  "alt_programs": [
+   "PhD Biological Engineering"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: no official page could be retrieved.",
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ },
+ {
+  "id": "oklahoma-state-university",
+  "university": "Oklahoma State University",
+  "city": "Stillwater",
+  "state": "OK",
+  "program": "PhD Biosystems and Agricultural Engineering",
+  "alt_programs": [
+   "PhD Electrical Engineering"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: no official page could be retrieved.",
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ },
+ {
+  "id": "university-of-iowa",
+  "university": "University of Iowa",
+  "city": "Iowa City",
+  "state": "IA",
+  "program": "PhD Electrical and Computer Engineering (Biomedical Imaging research area)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Physics and Astronomy (imaging)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Fatima Toor",
+    "lab": "Toor Lab (Semiconductors, Photonics, and Quantum Systems)",
+    "focus": "photonics and laser engineering; spectral relevance not confirmed",
+    "url": "https://engineering.uiowa.edu/people/ece-people"
+   }
+  ],
+  "gre": null,
+  "gre_note": "ECE prospective-student page does not mention the GRE.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE priority date Dec 15 for complete applications (same for MS and PhD); US citizens rolling until July 15. No separate international deadline listed.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "ECE has medical-image-analysis labs (Beichel, Sonka, Christensen, Saha) and one photonics lab, but no spectral, multispectral or sensor group was identified.",
+  "admissions_url": "https://engineering.uiowa.edu/ece/ece-graduate-program-overview/prospective-ece-graduate-students",
+  "sources": [
+   "https://engineering.uiowa.edu/ece/ece-graduate-program-overview/prospective-ece-graduate-students",
+   "https://engineering.uiowa.edu/people/ece-people",
+   "https://engineering.uiowa.edu/ece",
+   "https://grad.admissions.uiowa.edu/apply"
+  ],
+  "notes": "Fee not stated on pages fetched. Toor's page was not opened, so her spectral-imaging relevance is unconfirmed. Mathews Jacob (computational imaging) no longer appears on the ECE list. Year of the Dec 15 date not stated."
+ },
+ {
+  "id": "florida-international-university",
+  "university": "Florida International University",
+  "city": "Miami",
+  "state": "FL",
+  "program": "PhD Electrical Engineering (ECE)",
+  "alt_programs": [
+   "PhD Computer Science (Knight Foundation School)",
+   "PhD Biomedical Engineering"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: gradschool.fiu.edu returned 403 and no search was available.",
+  "admissions_url": null,
+  "sources": [],
+  "notes": "NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ },
+ {
+  "id": "university-of-oklahoma",
+  "university": "University of Oklahoma",
+  "city": "Norman",
+  "state": "OK",
+  "program": "PhD Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Geography and Environmental Sustainability (remote sensing)",
+   "PhD Physics"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Graduate College apply page does not mention the GRE; check the program.",
+  "deadline": null,
+  "deadline_note": "Graduate College page says Summer/Fall 2027 application is open but gives no deadlines; program-level dates not found.",
+  "deadline_cycle": null,
+  "fee": "$100",
+  "fit": null,
+  "fit_reason": "Not assessed for faculty: none could be retrieved.",
+  "admissions_url": "http://www.ou.edu/gradcollege/apply",
+  "sources": [
+   "http://www.ou.edu/gradcollege/apply"
+  ],
+  "notes": "Fee: $50 domestic, $100 international (Norman and Tulsa campuses). Labs and fit not researched (search budget exhausted)."
+ },
+ {
+  "id": "wayne-state-university",
+  "university": "Wayne State University",
+  "city": "Detroit",
+  "state": "MI",
+  "program": "PhD Electrical Engineering (ECE)",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Computer Science"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed from an official page.",
+  "deadline": null,
+  "deadline_note": "Not confirmed from an official page.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": "Not assessed: faculty research pages could not be retrieved.",
+  "admissions_url": "https://engineering.wayne.edu/ece/",
+  "sources": [
+   "https://engineering.wayne.edu/ece/"
+  ],
+  "notes": "Picked Wayne State over Boston College by default only: Boston College has no engineering PhD, while Wayne State has ECE and BME PhDs. No comparison of spectral groups was possible. ECE home page says graduate application fees are waived through winter 2027 (see gradschool.wayne.edu/admissions, not confirmed); fee left null. NOT RESEARCHED: the shared web-search budget ran out during this batch and guessed official URLs returned 404/403. Needs a follow-up pass."
+ }
+]

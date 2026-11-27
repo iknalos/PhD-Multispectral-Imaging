@@ -1,0 +1,302 @@
+[
+ {
+  "id": "utah-state-university",
+  "university": "Utah State University",
+  "city": "Logan",
+  "state": "UT",
+  "program": "PhD in Electrical Engineering (ECE)",
+  "alt_programs": [
+   "PhD Electrical Engineering with Space Dynamics Lab collaboration"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Jacob Gunther",
+    "lab": "ECE signal/image processing",
+    "focus": "hyperspectral unmixing and sub-pixel target detection, image processing",
+    "url": "https://engineering.usu.edu/ece/people/faculty/gunther-jacob.php"
+   },
+   {
+    "name": "Prof. Charles Swenson",
+    "lab": "ECE space systems / small satellites",
+    "focus": "space-environment instrumentation, small satellites, UV imaging data (GUVI)",
+    "url": "https://engineering.usu.edu/ece/people/faculty/swenson-charles.php"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE FAQ: \"The Department of Electrical and Computer Engineering is temporarily suspending this requirement until further notice.\" Graduate School page does not mention GRE and defers to the program.",
+  "deadline": null,
+  "deadline_note": "No Fall 2027 PhD application deadline found on ECE or graduate school pages fetched (gradschool.usu.edu deadlines page only lists graduation dates). ECE PhD deadlines PDF link exists but is for degree milestones. Graduate school advises international students apply 12-16 weeks before the deadline.",
+  "deadline_cycle": null,
+  "fee": "$55",
+  "fit": 3,
+  "fit_reason": "Hyperspectral unmixing work in one ECE faculty member's output plus nearby Space Dynamics Lab remote-sensing ecosystem, but no dedicated spectral imaging-system group found.",
+  "admissions_url": "https://engineering.usu.edu/ece/students/graduate/faq.php",
+  "sources": [
+   "https://engineering.usu.edu/ece/students/graduate/faq.php",
+   "https://gradschool.usu.edu/admissions/policies.php",
+   "https://engineering.usu.edu/ece/people/faculty/gunther-jacob.php",
+   "https://engineering.usu.edu/ece/people/faculty/swenson-charles.php",
+   "https://www.sdl.usu.edu/careers/internships",
+   "https://www.sdl.usu.edu/careers/usu-students"
+  ],
+  "notes": "SDL citizenship: SDL internship and student pages fetched do not state a citizenship requirement; SDL is a DoD/national-security contractor (UARC) so many roles likely need US citizenship, UNCONFIRMED; ask info@sdl.usu.edu. Gunther's hyperspectral link is from his bio/publications, not a listed interest; Space Dynamics Lab affiliation not stated on his page. Fee $55 from gradschool policies page; no fee waivers."
+ },
+ {
+  "id": "university-of-arkansas",
+  "university": "University of Arkansas",
+  "city": "Fayetteville",
+  "state": "AR",
+  "program": "PhD in Electrical Engineering (EECS department)",
+  "alt_programs": [
+   "PhD Microelectronics-Photonics",
+   "PhD Computer Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Magda El-Shenawee",
+    "lab": "Terahertz Imaging and Spectroscopy Lab (Computational Electromagnetics Group)",
+    "focus": "pulsed THz spectroscopy and imaging, 0.06-3 THz, breast tumor margins",
+    "url": "https://terahertz.uark.edu/"
+   },
+   {
+    "name": "Prof. Junliang Dong",
+    "lab": "Intelligent Terahertz Laboratory (iTHz-Lab)",
+    "focus": "computational THz imaging, co-design of optics and algorithms, THz multispectral imaging",
+    "url": "https://jd-terahertz.netlify.app/"
+   },
+   {
+    "name": "Prof. Omar Manasreh",
+    "lab": "Optoelectronics Research Lab",
+    "focus": "infrared and long-wavelength infrared detectors, quantum structures",
+    "url": "https://optoelectronics.uark.edu/"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "EE graduate page: GRE required for PhD, \"Minimum score 302 (Quantitative + Verbal)\". Graduate School page says it \"does not require a standardized test score\" and programs may differ, so the department requirement governs.",
+  "deadline": "2027-02-01",
+  "deadline_note": "EE page: priority deadline Fall Feb 1, regular Fall Aug 1 (no year stated). Priority date used.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$75",
+  "fit": 3,
+  "fit_reason": "Terahertz imaging/spectroscopy and computational THz imaging groups plus IR detector work; spectral imaging is THz/IR rather than visible-NIR cameras.",
+  "admissions_url": "https://engineering.uark.edu/electrical-engineering-computer-science/graduate.php",
+  "sources": [
+   "https://engineering.uark.edu/electrical-engineering-computer-science/graduate.php",
+   "https://graduate-students.uark.edu/admissions/index.php",
+   "https://terahertz.uark.edu/",
+   "https://jd-terahertz.netlify.app/",
+   "https://optoelectronics.uark.edu/",
+   "https://engineering.uark.edu/electrical-engineering-computer-science/"
+  ],
+  "notes": "$75 international fee is quoted on the graduate school page as approved for 2023-24, may have changed. Hyperspectral imaging not mentioned by El-Shenawee lab page. Dong joined 2024."
+ },
+ {
+  "id": "oklahoma-state-university",
+  "university": "Oklahoma State University",
+  "city": "Stillwater",
+  "state": "OK",
+  "program": null,
+  "alt_programs": [],
+  "labs": [],
+  "gre": null,
+  "gre_note": null,
+  "deadline": null,
+  "deadline_note": "Could not verify: all okstate.edu hosts (gradcollege, ece, bae, ceat, catalog, www) returned HTTP 403 or connection refused to WebFetch.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": null,
+  "sources": [],
+  "notes": "UNVERIFIED. OSU official sites blocked automated fetch; program, labs, GRE, deadline, fee, fit all left null. Needs manual check or alternate access."
+ },
+ {
+  "id": "florida-international-university",
+  "university": "Florida International University",
+  "city": "Miami",
+  "state": "FL",
+  "program": "PhD in Electrical and Computer Engineering (Knight Foundation School / College of Engineering & Computing, ECE dept)",
+  "alt_programs": [],
+  "labs": [],
+  "gre": "Not considered",
+  "gre_note": "ECE PhD program page: \"GRE not required for admission.\" Graduate admission requirements listing: \"Not Required\".",
+  "deadline": "2026-12-15",
+  "deadline_note": "Admission requirements listing for ECE PhD: Fall priority December 15, regular January 15 (no year stated). General graduate-school table gives Fall doctoral Feb 15. Priority date used; year inferred from pattern.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$30",
+  "fit": null,
+  "fit_reason": null,
+  "admissions_url": "https://cec.fiu.edu/degrees-programs/graduate/phd-in-electrical-and-computer-engineering/index.html",
+  "sources": [
+   "https://cec.fiu.edu/degrees-programs/graduate/phd-in-electrical-and-computer-engineering/index.html",
+   "https://admissions.fiu.edu/how-to-apply/graduate-applicant/admission-requirements/index.html",
+   "https://admissions.fiu.edu/international/graduate-school/",
+   "https://admissions.fiu.edu/how-to-apply/graduate-applicant/steps-to-apply/index.html",
+   "https://cec.fiu.edu/research-industry/centers-labs/"
+  ],
+  "notes": "No spectral/optical imaging faculty confirmed: ECE faculty directory is JS-rendered and returned nothing; centers/labs page lists only RF Communications, Millimeter-Waves and Terahertz Lab (rfcom.fiu.edu, 403 on fetch) as possibly relevant; dept research areas listed (robotics, AI, quantum/chip design, nuclear, wireless, smart grid) have no imaging. Fit left null; likely 1-2. Deadlines for international not separate from domestic."
+ },
+ {
+  "id": "university-of-oklahoma",
+  "university": "University of Oklahoma",
+  "city": "Norman",
+  "state": "OK",
+  "program": "PhD in Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Physics (Center for Quantum Research and Technology)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Binbin Weng",
+    "lab": "ECE nanophotonics group",
+    "focus": "mid-infrared imaging and spectroscopy, plasmonic and metamaterial nanophotonics, thermal imaging and chemical sensing",
+    "url": "http://www.ou.edu/coe/ece/people/faculty/binbin-weng"
+   },
+   {
+    "name": "Prof. Yuye Ling",
+    "lab": "ECE (lab not named on page)",
+    "focus": "computational optical imaging, optical coherence tomography, optical system design",
+    "url": "http://www.ou.edu/coe/ece/people/faculty/yuye-ling"
+   },
+   {
+    "name": "Prof. Joseph Havlicek",
+    "lab": "ECE image analysis",
+    "focus": "AM-FM image models, image/video processing; past infrared receiver work at NRL",
+    "url": "http://www.ou.edu/coe/ece/people/faculty/joseph-p-havlicek"
+   }
+  ],
+  "gre": null,
+  "gre_note": "Graduate College bulletin: \"The Graduate College does not require the Graduate Record Examination (GRE) or other standardized tests.\" Many units do; no ECE PhD statement found, so not classified.",
+  "deadline": null,
+  "deadline_note": "Neither the Graduate College pages nor the ECE graduate page fetched state a PhD application deadline; bulletin says programs set own and international deadlines are earlier, listed on Graduate Admissions site (not retrieved).",
+  "deadline_cycle": null,
+  "fee": "$100",
+  "fit": 3,
+  "fit_reason": "Mid-infrared imaging/spectroscopy nanophotonics (Weng) and computational optical imaging (Ling) give relevant but not visible-NIR spectral camera work.",
+  "admissions_url": "http://www.ou.edu/gradcollege/apply",
+  "sources": [
+   "http://www.ou.edu/gradcollege/apply",
+   "https://www.ou.edu/gradcollege/forms-and-policies/graduate-college-bulletin",
+   "http://www.ou.edu/coe/ece/academics/graduate",
+   "https://www.ou.edu/coe/ece/people/faculty",
+   "http://www.ou.edu/coe/ece/people/faculty/binbin-weng",
+   "http://www.ou.edu/coe/ece/people/faculty/yuye-ling",
+   "http://www.ou.edu/coe/ece/people/faculty/joseph-p-havlicek"
+  ],
+  "notes": "Fee: $100 international, $50 domestic, no waivers (Graduate College). ECE-specific GRE and deadline unconfirmed; contact ecedev@ou.edu. Fit 3 could be 4 if Weng takes students on multispectral/IR imaging; spectral meaning is mid-IR."
+ },
+ {
+  "id": "wayne-state-university",
+  "university": "Wayne State University",
+  "city": "Detroit",
+  "state": "MI",
+  "program": "PhD in Electrical Engineering (ECE)",
+  "alt_programs": [
+   "PhD Computer Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Yang Zhao",
+    "lab": "ECE photonics/optics",
+    "focus": "photonic devices, optical sensing, nanoscale optics",
+    "url": "https://engineering.wayne.edu/profile/aa3606"
+   },
+   {
+    "name": "Prof. Xiaoyan Han",
+    "lab": "ECE infrared imaging / NDE",
+    "focus": "infrared imaging and nondestructive evaluation, sonic thermography",
+    "url": "https://engineering.wayne.edu/profile/ac2487"
+   },
+   {
+    "name": "Prof. Ivan Avrutsky",
+    "lab": "ECE photonics",
+    "focus": "micro/nano-scale photonics, integrated optics, optoelectronics",
+    "url": "https://engineering.wayne.edu/profile/ae4849"
+   }
+  ],
+  "gre": "Required",
+  "gre_note": "ECE PhD EE page: \"All applicants must submit Graduate Record Examination (GRE) scores.\" (MS programs do not require GRE.)",
+  "deadline": "2027-02-28",
+  "deadline_note": "ECE PhD page: \"complete an online application by February 28th\" for Fall admission and funding consideration; no year stated. Graduate School general international Fall deadline is May 1 but programs override.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$0 (waived)",
+  "fit": 3,
+  "fit_reason": "Infrared imaging (Han) plus photonics and optical sensing faculty, but no visible-NIR spectral camera or metasurface imaging group confirmed.",
+  "admissions_url": "https://engineering.wayne.edu/electrical-computer/academics/phd/electrical-engineering",
+  "sources": [
+   "https://engineering.wayne.edu/electrical-computer/academics/phd/electrical-engineering",
+   "https://engineering.wayne.edu/electrical-computer/admissions",
+   "https://engineering.wayne.edu/electrical-computer/research/faculty-expertise",
+   "https://engineering.wayne.edu/profile/aa3606",
+   "https://engineering.wayne.edu/profile/ac2487",
+   "https://engineering.wayne.edu/profile/ae4849",
+   "https://gradschool.wayne.edu/admissions/deadlines",
+   "https://engineering.wayne.edu/electrical-computer/",
+   "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/research/photonics-nanotechnology.html",
+   "https://www.bc.edu/content/bc-web/schools/morrissey/departments/physics/graduate/admissions.html"
+  ],
+  "notes": "Chosen over Boston College: BC Physics photonics group (Broido, Burch, Kempa, Ma, Naughton, Zhou, Herczynski) is condensed-matter/plasmonics/metamaterials with NO imaging or spectral-imaging work on its pages, and Willie Padilla is no longer listed there (BC fit would be 2; BC deadline Jan 2, GRE recommended not required, fee $75). Wayne fee: engineering page says graduate application fees waived through winter 2027; standard fee not confirmed. Applicants need MS GPA 3.6+ or undergrad GPA 3.5+ for direct PhD entry. No lab pages with spectral imaging; Han's lab is infrared thermography NDE."
+ },
+ {
+  "id": "university-of-michigan",
+  "gre": null,
+  "deadline": null,
+  "deadline_cycle": null,
+  "fee": null,
+  "deadline_note": "UNCONFIRMED: every umich.edu host tried (ece.engin.umich.edu, rackham.umich.edu, bulletin.engin.umich.edu, www.engin.umich.edu) returned HTTP 403 to WebFetch.",
+  "sources": [],
+  "notes": "Part B items for Michigan ECE PhD (deadline, fee, GRE re-confirmation) could not be verified; needs manual check."
+ },
+ {
+  "id": "university-of-missouri",
+  "gre": "Required",
+  "gre_note": "Graduate School program listing for PhD in Electrical and Computer Engineering: applicants must submit an \"Official GRE score report from Educational Testing Service.\" No waiver mentioned.",
+  "deadline": "2026-12-01",
+  "deadline_note": "Fall priority December 1 (for earlier financial assistance consideration), final deadline March 1; no year stated. Spring Oct 1.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$100",
+  "sources": [
+   "https://gradschool.missouri.edu/degreecategory/electrical-and-computer-engineering/",
+   "https://gradschool.missouri.edu/admissions/apply/application-fees/"
+  ],
+  "notes": "Fee: $100 for nonresident internationals ($75 domestic)."
+ },
+ {
+  "id": "auburn-university",
+  "deadline": "2026-12-15",
+  "deadline_note": "From ECE graduate page: Fall December 15 priority (admission and financial support), May 1 final date. Biosystems Engineering PhD deadline NOT found (BSEN page defers to department/bulletin; bulletin unreachable). Graduate School says international applicants submit at least 90 days before first day of class. Year not stated.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "sources": [
+   "https://eng.auburn.edu/ece/academics/graduate/index.html",
+   "https://eng.auburn.edu/bsen/academics/graduate.html",
+   "https://graduate.auburn.edu/admissions/admissions-faqs.php"
+  ],
+  "notes": "Deadline is ECE's, not Biosystems'. ECE says it accepts GRE at Home and complete applications with scores are preferred."
+ },
+ {
+  "id": "george-mason-university",
+  "deadline": "2027-02-15",
+  "deadline_note": "Earth Systems and GeoInformation Sciences PhD: Funding Deadline February 15, 2027; Priority and Standard Deadline March 15, 2027. Funding deadline used.",
+  "deadline_cycle": "Fall 2027",
+  "sources": [
+   "https://itsapps.gmu.edu/graduate-deadlines-and-requirements/Programs/Details/0u2Kb000000oMZrIAM"
+  ],
+  "notes": "Page did not state GRE or fee; ECE PhD deadlines not checked."
+ },
+ {
+  "id": "university-of-iowa",
+  "gre": null,
+  "gre_note": "Not stated on Graduate College admissions page, graduate-areas-of-study listing, ECE program page (grad.admissions.uiowa.edu/academics/electrical-computer-engineering-ms-or-phd), or ECE prospective-students page. Contact engr-ece-gradsupport@uiowa.edu.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE MS/PhD Fall priority Dec 15 (U.S. citizens rolling to July 15); year not stated.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$100",
+  "sources": [
+   "https://grad.admissions.uiowa.edu/academics/electrical-computer-engineering-ms-or-phd",
+   "https://engineering.uiowa.edu/ece/ece-graduate-program-overview/prospective-ece-graduate-students",
+   "https://grad.admissions.uiowa.edu/node/586"
+  ],
+  "notes": "Fee $60 domestic, $100 international. GRE unconfirmed."
+ }
+]

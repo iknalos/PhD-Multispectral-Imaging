@@ -1,0 +1,794 @@
+{
+ "carnegie-mellon-university": {
+  "university": "Carnegie Mellon University",
+  "id": "I74973139",
+  "matched": "Carnegie Mellon University",
+  "hint": "Pittsburgh, USA"
+ },
+ "university-of-illinois-urbana-champaign": {
+  "university": "University of Illinois Urbana-Champaign",
+  "id": "I157725225",
+  "matched": "University of Illinois Urbana-Champaign",
+  "hint": "Urbana, USA"
+ },
+ "vtt": {
+  "university": "VTT Technical Research Centre of Finland",
+  "id": "I87653560",
+  "matched": "VTT Technical Research Centre of Finland",
+  "hint": "Espoo, Finland"
+ },
+ "rice-university": {
+  "university": "Rice University",
+  "id": "I74775410",
+  "matched": "Rice University",
+  "hint": "Houston, USA"
+ },
+ "massachusetts-institute-of-technology": {
+  "university": "Massachusetts Institute of Technology",
+  "id": "I63966007",
+  "matched": "Massachusetts Institute of Technology",
+  "hint": "Cambridge, USA"
+ },
+ "university-of-wisconsin-madison": {
+  "university": "University of Wisconsin-Madison",
+  "id": "I135310074",
+  "matched": "University of Wisconsin–Madison",
+  "hint": "Madison, USA"
+ },
+ "cornell-university": {
+  "university": "Cornell University",
+  "id": "I205783295",
+  "matched": "Cornell University",
+  "hint": "Ithaca, USA"
+ },
+ "purdue-university": {
+  "university": "Purdue University",
+  "id": "I219193219",
+  "matched": "Purdue University West Lafayette",
+  "hint": "West Lafayette, USA"
+ },
+ "norwegian-university-of-science-and-technology": {
+  "university": "Norwegian University of Science and Technology",
+  "id": "I204778367",
+  "matched": "Norwegian University of Science and Technology",
+  "hint": "Trondheim, Norway"
+ },
+ "uc-berkeley": {
+  "university": "University of California, Berkeley",
+  "id": "I95457486",
+  "matched": "University of California, Berkeley",
+  "hint": "Berkeley, USA"
+ },
+ "technical-university-of-denmark": {
+  "university": "Technical University of Denmark",
+  "id": "I96673099",
+  "matched": "Technical University of Denmark",
+  "hint": "Kongens Lyngby, Denmark"
+ },
+ "stanford-university": {
+  "university": "Stanford University",
+  "id": "I97018004",
+  "matched": "Stanford University",
+  "hint": "Stanford, USA"
+ },
+ "california-institute-of-technology": {
+  "university": "California Institute of Technology",
+  "id": "I122411786",
+  "matched": "California Institute of Technology",
+  "hint": "Pasadena, USA"
+ },
+ "university-of-eastern-finland": {
+  "university": "University of Eastern Finland",
+  "id": "I175532246",
+  "matched": "University of Eastern Finland",
+  "hint": "Joensuu, Finland"
+ },
+ "university-of-michigan": {
+  "university": "University of Michigan",
+  "id": "I27837315",
+  "matched": "University of Michigan",
+  "hint": "Ann Arbor, USA"
+ },
+ "uc-davis": {
+  "university": "University of California, Davis",
+  "id": "I84218800",
+  "matched": "University of California, Davis",
+  "hint": "Davis, USA"
+ },
+ "university-of-delaware": {
+  "university": "University of Delaware",
+  "id": "I86501945",
+  "matched": "University of Delaware",
+  "hint": "Newark, USA"
+ },
+ "yale-university": {
+  "university": "Yale University",
+  "id": "I32971472",
+  "matched": "Yale University",
+  "hint": "New Haven, USA"
+ },
+ "university-of-washington": {
+  "university": "University of Washington (Seattle)",
+  "id": "I201448701",
+  "matched": "University of Washington",
+  "hint": "set by hand"
+ },
+ "university-of-arizona": {
+  "university": "University of Arizona",
+  "id": "I138006243",
+  "matched": "University of Arizona",
+  "hint": "Tucson, USA"
+ },
+ "tampere-university": {
+  "university": "Tampere University",
+  "id": "I166825849",
+  "matched": "Tampere University",
+  "hint": "Tampere, Finland"
+ },
+ "sintef": {
+  "university": "SINTEF",
+  "id": "I173888879",
+  "matched": "SINTEF",
+  "hint": "Trondheim, Norway"
+ },
+ "brown-university": {
+  "university": "Brown University",
+  "id": "I27804330",
+  "matched": "Brown University",
+  "hint": "Providence, USA"
+ },
+ "university-of-utah": {
+  "university": "University of Utah",
+  "id": "I223532165",
+  "matched": "University of Utah",
+  "hint": "Salt Lake City, USA"
+ },
+ "university-of-dayton": {
+  "university": "University of Dayton",
+  "id": "I127591826",
+  "matched": "University of Dayton",
+  "hint": "Dayton, USA"
+ },
+ "university-of-texas-at-austin": {
+  "university": "University of Texas at Austin",
+  "id": "I86519309",
+  "matched": "The University of Texas at Austin",
+  "hint": "Austin, USA"
+ },
+ "north-carolina-state-university": {
+  "university": "North Carolina State University",
+  "id": "I137902535",
+  "matched": "North Carolina State University",
+  "hint": "Raleigh, USA"
+ },
+ "princeton-university": {
+  "university": "Princeton University",
+  "id": "I20089843",
+  "matched": "Princeton University",
+  "hint": "Princeton, USA"
+ },
+ "aalto-university": {
+  "university": "Aalto University",
+  "id": "I9927081",
+  "matched": "Aalto University",
+  "hint": "Espoo, Finland"
+ },
+ "university-of-georgia": {
+  "university": "University of Georgia",
+  "id": "I165733156",
+  "matched": "University of Georgia",
+  "hint": "Athens, USA"
+ },
+ "university-of-south-eastern-norway": {
+  "university": "University of South-Eastern Norway",
+  "id": "I2801380234",
+  "matched": "University of South-Eastern Norway",
+  "hint": "Kongsberg, Norway"
+ },
+ "uc-san-diego": {
+  "university": "University of California, San Diego",
+  "id": "I36258959",
+  "matched": "University of California San Diego",
+  "hint": "San Diego, USA"
+ },
+ "washington-university-in-st-louis": {
+  "university": "Washington University in St. Louis",
+  "id": "I204465549",
+  "matched": "Washington University in St. Louis",
+  "hint": "St Louis, USA"
+ },
+ "uc-irvine": {
+  "university": "University of California, Irvine",
+  "id": "I204250578",
+  "matched": "University of California, Irvine",
+  "hint": "Irvine, USA"
+ },
+ "linkoping-university": {
+  "university": "Linköping University",
+  "id": "I102134673",
+  "matched": "Linköping University",
+  "hint": "Linköping, Sweden"
+ },
+ "colorado-state-university": {
+  "university": "Colorado State University",
+  "id": "I92446798",
+  "matched": "Colorado State University",
+  "hint": "Fort Collins, USA"
+ },
+ "university-of-oklahoma": {
+  "university": "University of Oklahoma",
+  "id": "I8692664",
+  "matched": "University of Oklahoma",
+  "hint": "Norman, USA"
+ },
+ "harvard-university": {
+  "university": "Harvard University",
+  "id": "I136199984",
+  "matched": "Harvard University",
+  "hint": "Cambridge, USA"
+ },
+ "university-of-jyvaskyla": {
+  "university": "University of Jyväskylä",
+  "id": "I94722563",
+  "matched": "University of Jyväskylä",
+  "hint": "Jyväskylä, Finland"
+ },
+ "uc-los-angeles": {
+  "university": "University of California, Los Angeles",
+  "id": "I161318765",
+  "matched": "University of California, Los Angeles",
+  "hint": "Los Angeles, USA"
+ },
+ "university-of-oslo": {
+  "university": "University of Oslo",
+  "id": "I184942183",
+  "matched": "University of Oslo",
+  "hint": "Oslo, Norway"
+ },
+ "university-of-houston": {
+  "university": "University of Houston",
+  "id": "I44461941",
+  "matched": "University of Houston",
+  "hint": "Houston, USA"
+ },
+ "university-of-pennsylvania": {
+  "university": "University of Pennsylvania",
+  "id": "I79576946",
+  "matched": "University of Pennsylvania",
+  "hint": "Philadelphia, USA"
+ },
+ "uppsala-university": {
+  "university": "Uppsala University",
+  "id": "I123387679",
+  "matched": "Uppsala University",
+  "hint": "Uppsala, Sweden"
+ },
+ "texas-am-university": {
+  "university": "Texas A&M University",
+  "id": "I91045830",
+  "matched": "Texas A&M University",
+  "hint": "College Station, USA"
+ },
+ "university-of-maryland-college-park": {
+  "university": "University of Maryland, College Park",
+  "id": "I66946132",
+  "matched": "University of Maryland, College Park",
+  "hint": "College Park, USA"
+ },
+ "university-of-colorado-boulder": {
+  "university": "University of Colorado Boulder",
+  "id": "I188538660",
+  "matched": "University of Colorado Boulder",
+  "hint": "Boulder, USA"
+ },
+ "stevens-institute-of-technology": {
+  "university": "Stevens Institute of Technology",
+  "id": "I108468826",
+  "matched": "Stevens Institute of Technology",
+  "hint": "Hoboken, USA"
+ },
+ "wayne-state-university": {
+  "university": "Wayne State University",
+  "id": "I185443292",
+  "matched": "Wayne State University",
+  "hint": "Detroit, USA"
+ },
+ "montana-state-university": {
+  "university": "Montana State University",
+  "id": "I23732399",
+  "matched": "Montana State University",
+  "hint": "Bozeman, USA"
+ },
+ "stockholm-university": {
+  "university": "Stockholm University",
+  "id": "I161593684",
+  "matched": "Stockholm University",
+  "hint": "Stockholm, Sweden"
+ },
+ "uc-riverside": {
+  "university": "University of California, Riverside",
+  "id": "I103635307",
+  "matched": "University of California, Riverside",
+  "hint": "Riverside, USA"
+ },
+ "university-of-iowa": {
+  "university": "University of Iowa",
+  "id": "I126307644",
+  "matched": "University of Iowa",
+  "hint": "Iowa City, USA"
+ },
+ "pennsylvania-state-university": {
+  "university": "Pennsylvania State University",
+  "id": "I130769515",
+  "matched": "Pennsylvania State University",
+  "hint": "State College, USA"
+ },
+ "uc-santa-barbara": {
+  "university": "University of California, Santa Barbara",
+  "id": "I154570441",
+  "matched": "University of California, Santa Barbara",
+  "hint": "Santa Barbara, USA"
+ },
+ "university-of-minnesota-twin-cities": {
+  "university": "University of Minnesota Twin Cities",
+  "id": "I130238516",
+  "matched": "University of Minnesota",
+  "hint": "set by hand"
+ },
+ "aalborg-university": {
+  "university": "Aalborg University",
+  "id": "I891191580",
+  "matched": "Aalborg University",
+  "hint": "Aalborg, Denmark"
+ },
+ "university-of-texas-at-dallas": {
+  "university": "University of Texas at Dallas",
+  "id": "I162577319",
+  "matched": "The University of Texas at Dallas",
+  "hint": "Richardson, USA"
+ },
+ "auburn-university": {
+  "university": "Auburn University",
+  "id": "I82497590",
+  "matched": "Auburn University",
+  "hint": "Auburn, USA"
+ },
+ "south-dakota-state-university": {
+  "university": "South Dakota State University",
+  "id": "I177156846",
+  "matched": "South Dakota State University",
+  "hint": "Brookings, USA"
+ },
+ "university-at-buffalo-suny": {
+  "university": "University at Buffalo (SUNY)",
+  "id": "I63190737",
+  "matched": "University at Buffalo, State University of New York",
+  "hint": "set by hand"
+ },
+ "uit-the-arctic-university-of-norway": {
+  "university": "UiT The Arctic University of Norway",
+  "id": "I78037679",
+  "matched": "UiT The Arctic University of Norway",
+  "hint": "Tromsø, Norway"
+ },
+ "university-of-alabama-in-huntsville": {
+  "university": "University of Alabama in Huntsville",
+  "id": "I82495205",
+  "matched": "University of Alabama in Huntsville",
+  "hint": "Huntsville, USA"
+ },
+ "rochester-institute-of-technology": {
+  "university": "Rochester Institute of Technology",
+  "id": "I155173764",
+  "matched": "Rochester Institute of Technology",
+  "hint": "Rochester, USA"
+ },
+ "duke-university": {
+  "university": "Duke University",
+  "id": "I170897317",
+  "matched": "Duke University",
+  "hint": "Durham, USA"
+ },
+ "university-of-florida": {
+  "university": "University of Florida",
+  "id": "I33213144",
+  "matched": "University of Florida",
+  "hint": "Gainesville, USA"
+ },
+ "mississippi-state-university": {
+  "university": "Mississippi State University",
+  "id": "I99041443",
+  "matched": "Mississippi State University",
+  "hint": "Starkville, USA"
+ },
+ "johns-hopkins-university": {
+  "university": "Johns Hopkins University",
+  "id": "I145311948",
+  "matched": "Johns Hopkins University",
+  "hint": "Baltimore, USA"
+ },
+ "university-of-copenhagen": {
+  "university": "University of Copenhagen",
+  "id": "I124055696",
+  "matched": "University of Copenhagen",
+  "hint": "Copenhagen, Denmark"
+ },
+ "chalmers-university-of-technology": {
+  "university": "Chalmers University of Technology",
+  "id": "I66862912",
+  "matched": "Chalmers University of Technology",
+  "hint": "Gothenburg, Sweden"
+ },
+ "university-of-massachusetts-amherst": {
+  "university": "University of Massachusetts Amherst",
+  "id": "I24603500",
+  "matched": "University of Massachusetts Amherst",
+  "hint": "Amherst Center, USA"
+ },
+ "tufts-university": {
+  "university": "Tufts University",
+  "id": "I121934306",
+  "matched": "Tufts University",
+  "hint": "Medford, USA"
+ },
+ "university-of-tennessee-knoxville": {
+  "university": "University of Tennessee, Knoxville",
+  "id": "I75027704",
+  "matched": "University of Tennessee at Knoxville",
+  "hint": "set by hand"
+ },
+ "louisiana-state-university": {
+  "university": "Louisiana State University",
+  "id": "I121820613",
+  "matched": "Louisiana State University",
+  "hint": "Baton Rouge, USA"
+ },
+ "swedish-university-of-agricultural-sciences": {
+  "university": "Swedish University of Agricultural Sciences",
+  "id": "I298625061",
+  "matched": "Swedish University of Agricultural Sciences",
+  "hint": "Uppsala, Sweden"
+ },
+ "university-of-pittsburgh": {
+  "university": "University of Pittsburgh",
+  "id": "I170201317",
+  "matched": "University of Pittsburgh",
+  "hint": "Pittsburgh, USA"
+ },
+ "lehigh-university": {
+  "university": "Lehigh University",
+  "id": "I186143895",
+  "matched": "Lehigh University",
+  "hint": "Bethlehem, USA"
+ },
+ "university-of-massachusetts-lowell": {
+  "university": "University of Massachusetts Lowell",
+  "id": "I133738476",
+  "matched": "University of Massachusetts Lowell",
+  "hint": "Lowell, USA"
+ },
+ "umea-university": {
+  "university": "Umeå University",
+  "id": "I90267481",
+  "matched": "Umeå University",
+  "hint": "Umeå, Sweden"
+ },
+ "lund-university": {
+  "university": "Lund University",
+  "id": "I187531555",
+  "matched": "Lund University",
+  "hint": "Lund, Sweden"
+ },
+ "university-of-southern-denmark": {
+  "university": "University of Southern Denmark",
+  "id": "I177969490",
+  "matched": "University of Southern Denmark",
+  "hint": "Odense, Denmark"
+ },
+ "fgi": {
+  "university": "Finnish Geospatial Research Institute",
+  "id": "I33876163",
+  "matched": "Finnish Geospatial Research Institute",
+  "hint": "Espoo, Finland"
+ },
+ "columbia-university": {
+  "university": "Columbia University",
+  "id": "I78577930",
+  "matched": "Columbia University",
+  "hint": "New York, USA"
+ },
+ "boston-university": {
+  "university": "Boston University",
+  "id": "I111088046",
+  "matched": "Boston University",
+  "hint": "Boston, USA"
+ },
+ "michigan-state-university": {
+  "university": "Michigan State University",
+  "id": "I87216513",
+  "matched": "Michigan State University",
+  "hint": "East Lansing, USA"
+ },
+ "vanderbilt-university": {
+  "university": "Vanderbilt University",
+  "id": "I200719446",
+  "matched": "Vanderbilt University",
+  "hint": "Nashville, USA"
+ },
+ "university-of-oulu": {
+  "university": "University of Oulu",
+  "id": "I98381234",
+  "matched": "University of Oulu",
+  "hint": "Oulu, Finland"
+ },
+ "university-of-missouri": {
+  "university": "University of Missouri",
+  "id": "I76835614",
+  "matched": "University of Missouri",
+  "hint": "Columbia, USA"
+ },
+ "clemson-university": {
+  "university": "Clemson University",
+  "id": "I8078737",
+  "matched": "Clemson University",
+  "hint": "Clemson, USA"
+ },
+ "washington-state-university": {
+  "university": "Washington State University",
+  "id": "I72951846",
+  "matched": "Washington State University",
+  "hint": "Pullman, USA"
+ },
+ "university-of-bergen": {
+  "university": "University of Bergen",
+  "id": "I4432739",
+  "matched": "University of Bergen",
+  "hint": "Bergen, Norway"
+ },
+ "university-of-connecticut": {
+  "university": "University of Connecticut",
+  "id": "I140172145",
+  "matched": "University of Connecticut",
+  "hint": "Storrs, USA"
+ },
+ "new-jersey-institute-of-technology": {
+  "university": "New Jersey Institute of Technology",
+  "id": "I118118575",
+  "matched": "New Jersey Institute of Technology",
+  "hint": "Newark, USA"
+ },
+ "mid-sweden-university": {
+  "university": "Mid Sweden University",
+  "id": "I56475706",
+  "matched": "Mid Sweden University",
+  "hint": "Sundsvall, Sweden"
+ },
+ "northwestern-university": {
+  "university": "Northwestern University",
+  "id": "I111979921",
+  "matched": "Northwestern University",
+  "hint": "Evanston, USA"
+ },
+ "aarhus-university": {
+  "university": "Aarhus University",
+  "id": "I204337017",
+  "matched": "Aarhus University",
+  "hint": "Aarhus, Denmark"
+ },
+ "the-ohio-state-university": {
+  "university": "The Ohio State University",
+  "id": "I52357470",
+  "matched": "The Ohio State University",
+  "hint": "Columbus, USA"
+ },
+ "university-of-virginia": {
+  "university": "University of Virginia",
+  "id": "I51556381",
+  "matched": "University of Virginia",
+  "hint": "Charlottesville, USA"
+ },
+ "virginia-tech": {
+  "university": "Virginia Tech",
+  "id": "I859038795",
+  "matched": "Virginia Tech",
+  "hint": "Blacksburg, USA"
+ },
+ "university-of-central-florida": {
+  "university": "University of Central Florida",
+  "id": "I106165777",
+  "matched": "University of Central Florida",
+  "hint": "Orlando, USA"
+ },
+ "george-mason-university": {
+  "university": "George Mason University",
+  "id": "I162714631",
+  "matched": "George Mason University",
+  "hint": "Fairfax, USA"
+ },
+ "new-york-university-tandon": {
+  "university": "New York University (Tandon)",
+  "id": "I57206974",
+  "matched": "New York University",
+  "hint": "set by hand"
+ },
+ "rutgers-university-new-brunswick": {
+  "university": "Rutgers University-New Brunswick",
+  "id": "I102322142",
+  "matched": "Rutgers, The State University of New Jersey",
+  "hint": "set by hand"
+ },
+ "stony-brook-university": {
+  "university": "Stony Brook University",
+  "id": "I59553526",
+  "matched": "Stony Brook University",
+  "hint": "Stony Brook, USA"
+ },
+ "texas-tech-university": {
+  "university": "Texas Tech University",
+  "id": "I12315562",
+  "matched": "Texas Tech University",
+  "hint": "Lubbock, USA"
+ },
+ "georgia-institute-of-technology": {
+  "university": "Georgia Institute of Technology",
+  "id": "I130701444",
+  "matched": "Georgia Institute of Technology",
+  "hint": "Atlanta, USA"
+ },
+ "university-of-gothenburg": {
+  "university": "University of Gothenburg",
+  "id": "I881427289",
+  "matched": "University of Gothenburg",
+  "hint": "Gothenburg, Sweden"
+ },
+ "dartmouth-college": {
+  "university": "Dartmouth College",
+  "id": "I107672454",
+  "matched": "Dartmouth College",
+  "hint": "Hanover, USA"
+ },
+ "northeastern-university": {
+  "university": "Northeastern University",
+  "id": "I12912129",
+  "matched": "Northeastern University",
+  "hint": "Boston, USA"
+ },
+ "norwegian-university-of-life-sciences": {
+  "university": "Norwegian University of Life Sciences",
+  "id": "I54108979",
+  "matched": "Norwegian University of Life Sciences",
+  "hint": "Ås, Norway"
+ },
+ "university-of-arkansas": {
+  "university": "University of Arkansas",
+  "id": "I78715868",
+  "matched": "University of Arkansas at Fayetteville",
+  "hint": "Fayetteville, USA"
+ },
+ "kth-royal-institute-of-technology": {
+  "university": "KTH Royal Institute of Technology",
+  "id": "I86987016",
+  "matched": "KTH Royal Institute of Technology",
+  "hint": "Stockholm, Sweden"
+ },
+ "case-western-reserve-university": {
+  "university": "Case Western Reserve University",
+  "id": "I58956616",
+  "matched": "Case Western Reserve University",
+  "hint": "Cleveland, USA"
+ },
+ "iowa-state-university": {
+  "university": "Iowa State University",
+  "id": "I173911158",
+  "matched": "Iowa State University",
+  "hint": "Ames, USA"
+ },
+ "drexel-university": {
+  "university": "Drexel University",
+  "id": "I72816309",
+  "matched": "Drexel University",
+  "hint": "Philadelphia, USA"
+ },
+ "university-of-southern-california": {
+  "university": "University of Southern California",
+  "id": "I1174212",
+  "matched": "University of Southern California",
+  "hint": "Los Angeles, USA"
+ },
+ "university-of-rochester": {
+  "university": "University of Rochester",
+  "id": "I5388228",
+  "matched": "University of Rochester",
+  "hint": "Rochester, USA"
+ },
+ "university-of-notre-dame": {
+  "university": "University of Notre Dame",
+  "id": "I107639228",
+  "matched": "University of Notre Dame",
+  "hint": "Notre Dame, USA"
+ },
+ "university-of-iceland": {
+  "university": "University of Iceland",
+  "id": "I165368041",
+  "matched": "University of Iceland",
+  "hint": "Reykjavik, Iceland"
+ },
+ "university-of-new-mexico": {
+  "university": "University of New Mexico",
+  "id": "I169521973",
+  "matched": "University of New Mexico",
+  "hint": "Albuquerque, USA"
+ },
+ "university-of-north-carolina-at-charlotte": {
+  "university": "University of North Carolina at Charlotte",
+  "id": "I102149020",
+  "matched": "University of North Carolina at Charlotte",
+  "hint": "Charlotte, USA"
+ },
+ "university-of-helsinki": {
+  "university": "University of Helsinki",
+  "id": "I133731052",
+  "matched": "University of Helsinki",
+  "hint": "Helsinki, Finland"
+ },
+ "university-of-illinois-chicago": {
+  "university": "University of Illinois Chicago",
+  "id": "I39422238",
+  "matched": "University of Illinois Chicago",
+  "hint": "Chicago, USA"
+ },
+ "university-of-nebraska-lincoln": {
+  "university": "University of Nebraska-Lincoln",
+  "id": "I114395901",
+  "matched": "University of Nebraska–Lincoln",
+  "hint": "Lincoln, USA"
+ },
+ "florida-state-university": {
+  "university": "Florida State University",
+  "id": "I103163165",
+  "matched": "Florida State University",
+  "hint": "Tallahassee, USA"
+ },
+ "utah-state-university": {
+  "university": "Utah State University",
+  "id": "I121980950",
+  "matched": "Utah State University",
+  "hint": "Logan, USA"
+ },
+ "lut-university": {
+  "university": "LUT University",
+  "id": "I63548447",
+  "matched": "Lappeenranta-Lahti University of Technology",
+  "hint": "Lappeenranta, Finland"
+ },
+ "rensselaer-polytechnic-institute": {
+  "university": "Rensselaer Polytechnic Institute",
+  "id": "I165799507",
+  "matched": "Rensselaer Polytechnic Institute",
+  "hint": "Troy, USA"
+ },
+ "kansas-state-university": {
+  "university": "Kansas State University",
+  "id": "I189590672",
+  "matched": "Kansas State University",
+  "hint": "Manhattan, USA"
+ },
+ "university-of-north-carolina-at-chapel-hill": {
+  "university": "University of North Carolina at Chapel Hill",
+  "id": "I114027177",
+  "matched": "University of North Carolina at Chapel Hill",
+  "hint": "Chapel Hill, USA"
+ },
+ "university-of-agder": {
+  "university": "University of Agder",
+  "id": "I200650556",
+  "matched": "University of Agder",
+  "hint": "Kristiansand, Norway"
+ },
+ "arizona-state-university": {
+  "university": "Arizona State University",
+  "id": "I55732556",
+  "matched": "Arizona State University",
+  "hint": "Tempe, USA"
+ }
+}

@@ -1,0 +1,558 @@
+[
+ {
+  "id": "stanford-university",
+  "university": "Stanford University",
+  "city": "Stanford",
+  "state": "CA",
+  "program": "PhD Electrical Engineering (EE Department)",
+  "alt_programs": [
+   "PhD Applied Physics",
+   "PhD Computer Science",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Gordon Wetzstein",
+    "lab": "Stanford Physical and Spatial Intelligence Lab (computationalimaging.org)",
+    "focus": "computational imaging and diffractive optics, incl. hyperspectral-depth and color-coded spectral imaging",
+    "url": "https://stanford.edu/~gordonwz/"
+   },
+   {
+    "name": "Prof. Jonathan Fan",
+    "lab": "Fan Lab",
+    "focus": "metasurface/photonic inverse design, nanofabrication, spectral imaging optics",
+    "url": "https://profiles.stanford.edu/jonathan-fan"
+   },
+   {
+    "name": "Prof. Mark Brongersma",
+    "lab": "Brongersma Group",
+    "focus": "nanophotonics and metasurfaces, multiwavelength imaging",
+    "url": "https://profiles.stanford.edu/mark-brongersma"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "EE page: \"The GRE exam is not required.\" Intl: TOEFL iBT 90 / IELTS 7 minimum; English Placement Test unless TOEFL 109 / IELTS 8.",
+  "deadline": "2026-12-01",
+  "deadline_note": "EE page: Deadline for Autumn 2027-2028 is December 01, 2026, 11:59PM PST. Optional Knight-Hennessy Scholars deadline is 2026-10-06 (already passed, separate application).",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$125",
+  "fit": 5,
+  "fit_reason": "Wetzstein, Fan and Brongersma run computational-imaging and metasurface optics groups with published spectral/hyperspectral camera work.",
+  "admissions_url": "https://ee.stanford.edu/admissions/phd",
+  "sources": [
+   "https://ee.stanford.edu/admissions/phd",
+   "https://ee.stanford.edu/admissions/required-materials",
+   "https://stanford.edu/~gordonwz/",
+   "https://profiles.stanford.edu/jonathan-fan",
+   "https://profiles.stanford.edu/mark-brongersma",
+   "https://gradadmissions.stanford.edu/apply/faq"
+  ],
+  "notes": "Fee $125 from Stanford graduate admissions search snippet (not verified on page text); Fan lab spectral focus inferred from his 2024 paper listing hyperspectral imaging as an application."
+ },
+ {
+  "id": "uc-berkeley",
+  "university": "University of California, Berkeley",
+  "city": "Berkeley",
+  "state": "CA",
+  "program": "PhD Electrical Engineering and Computer Sciences (EECS), EE track",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Applied Science and Technology",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Laura Waller",
+    "lab": "Computational Imaging Lab",
+    "focus": "computational microscopy and multi-dimensional imaging, co-design of optics and algorithms",
+    "url": "https://www.laurawaller.com/"
+   },
+   {
+    "name": "Prof. Boubacar Kante",
+    "lab": "Kante Group",
+    "focus": "metasurfaces and nanophotonics, hyperspectral interferometry preprint 2026",
+    "url": "https://eecs.berkeley.edu/people/faculty/boubacar-kante/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "\"Berkeley EECS no longer requires, nor accepts, GRE scores.\" Intl: TOEFL/IELTS needed if prior degree is from a non-English-speaking country (by November).",
+  "deadline": "2026-12-01",
+  "deadline_note": "EECS page: \"The deadline to apply is December 1, 2026, at 8:59 pm PST\" for research MS/PhD. No earlier international deadline stated.",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 4,
+  "fit_reason": "Waller computational imaging lab and Kante metasurface group give strong optics/imaging with some spectral work, but no dedicated spectral camera lab confirmed.",
+  "admissions_url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/",
+  "sources": [
+   "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/",
+   "https://www.laurawaller.com/",
+   "https://eecs.berkeley.edu/people/faculty/boubacar-kante/",
+   "https://grad.berkeley.edu/admissions/application-process/cost/"
+  ],
+  "notes": "Fee amount not found on official pages fetched. Waller and Kante faculty status not explicitly confirmed by title on pages fetched (pages are Berkeley-hosted and describe them as Prof.)."
+ },
+ {
+  "id": "california-institute-of-technology",
+  "university": "California Institute of Technology",
+  "city": "Pasadena",
+  "state": "CA",
+  "program": "PhD Electrical Engineering (EE option)",
+  "alt_programs": [
+   "PhD Applied Physics",
+   "PhD Medical Engineering",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Andrei Faraon",
+    "lab": "Faraon Group (Applied Physics and EE)",
+    "focus": "metasurface optics for multifunctional imaging, folded-metasurface hyperspectral imager",
+    "url": "https://faraon.caltech.edu/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "EE page: \"Students are encouraged to submit the Graduate Record Examination (GRE) scores\"; \"Students who are unable to take the GRE in their home country will not be at a disadvantage\". Caltech's own GRE tables conflict by year (Optional vs Recommended).",
+  "deadline": "2026-12-15",
+  "deadline_note": "EE page says completed applications are due between December 15 and January 15. Caltech 2024-25 deadline sheet lists December 15 for EE; the 2026-27 sheet PDF was not read. Year mapping of cycle label is uncertain.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": "$100",
+  "fit": 5,
+  "fit_reason": "Faraon group builds metasurface hyperspectral imagers and flat optics, and Caltech has cleanroom-centered nanofab culture matching the filter work.",
+  "admissions_url": "https://www.ee.caltech.edu/academics/grad",
+  "sources": [
+   "https://www.ee.caltech.edu/academics/grad",
+   "https://gradoffice.caltech.edu/admissions/applyonline",
+   "https://faraon.caltech.edu/",
+   "https://www.gradoffice.caltech.edu/documents/28935/Application_Deadlines_2024-25.pdf"
+  ],
+  "notes": "Deadline date is inferred from the prior-cycle sheet; verify on Graduate Studies Office deadline PDF for 2026-27."
+ },
+ {
+  "id": "uc-los-angeles",
+  "university": "University of California, Los Angeles",
+  "city": "Los Angeles",
+  "state": "CA",
+  "program": "PhD Electrical and Computer Engineering (ECE Department)",
+  "alt_programs": [
+   "PhD Bioengineering",
+   "PhD Computer Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Liang Gao",
+    "lab": "Intelligent Optics Laboratory (iOptics), Bioengineering",
+    "focus": "snapshot hyperspectral and multidimensional imaging, compressed ultrafast photography",
+    "url": "https://www.iopticslab.seas.ucla.edu/"
+   },
+   {
+    "name": "Prof. Aydogan Ozcan",
+    "lab": "Bio- and Nano-Photonics Laboratory",
+    "focus": "computational imaging, deep-learning optics, diffractive systems",
+    "url": "https://www.ee.ucla.edu/aydogan-ozcan/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE FAQ: \"The GRE will not be required for the 2027-2028 Admissions cycle\"; scores may be voluntarily submitted and get no extra weight. Intl: TOEFL 87 iBT or IELTS 7.0 minimum.",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE FAQ: applications due \"DECEMBER 15, 11:59 pm, Pacific Time\"; late letters accepted until January 1 5:00PM.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$155",
+  "fit": 4,
+  "fit_reason": "Gao's snapshot hyperspectral group and Ozcan's computational imaging lab, though Gao is in Bioengineering and Ozcan work is not mainly spectral.",
+  "admissions_url": "https://www.ee.ucla.edu/grad-admission-faq/",
+  "sources": [
+   "https://www.ee.ucla.edu/grad-admission-faq/",
+   "https://www.ee.ucla.edu/graduate-admissions-overview/",
+   "https://www.iopticslab.seas.ucla.edu/",
+   "https://www.bioeng.ucla.edu/faculty/liang-gao/",
+   "https://www.ee.ucla.edu/aydogan-ozcan/",
+   "https://grad.ucla.edu/admissions/faqs/"
+  ],
+  "notes": "Fee: $135 domestic / $155 international per UCLA department pages quoting Graduate Division (one SEIS page lists lower, outdated figures). Liang Gao page says associate professor Bioengineering."
+ },
+ {
+  "id": "uc-san-diego",
+  "university": "University of California, San Diego",
+  "city": "La Jolla",
+  "state": "CA",
+  "program": "PhD Electrical Engineering (Photonics / Applied Optics), ECE Department",
+  "alt_programs": [
+   "PhD Computer Science and Engineering",
+   "PhD Nanoengineering",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Nick Antipa",
+    "lab": "UCSD Computational Imaging Lab",
+    "focus": "co-designed optics and algorithms, single-shot high-dimensional capture, spectrum reconstruction",
+    "url": "https://computational-imaging.ucsd.edu/people"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: \"NEW! - GRE scores are not required for either M.S. or Ph.D. applications for Fall 2027.\"",
+  "deadline": "2026-12-16",
+  "deadline_note": "ECE page lists one PhD deadline, December 16, 2026 by 11:59pm California time, no separate international deadline.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$155",
+  "fit": 3,
+  "fit_reason": "One confirmed computational imaging faculty member with spectral reconstruction work; no dedicated spectral camera group found in ECE.",
+  "admissions_url": "https://ece.ucsd.edu/graduate/graduate-admissions",
+  "sources": [
+   "https://ece.ucsd.edu/graduate/graduate-admissions",
+   "https://computational-imaging.ucsd.edu/people",
+   "https://grad.ucsd.edu/admissions/requirements/application-fee-and-fee-waiver/"
+  ],
+  "notes": "Fee $135 domestic / $155 international per UCSD Graduate Division page (from search summary). Other ECE photonics faculty (Zhaowei Liu, Abdoulaye Ndao) listed under photonics but not confirmed for spectral imaging."
+ },
+ {
+  "id": "uc-santa-barbara",
+  "university": "University of California, Santa Barbara",
+  "city": "Santa Barbara",
+  "state": "CA",
+  "program": "PhD Electrical and Computer Engineering (Photonics)",
+  "alt_programs": [
+   "PhD Materials",
+   "PhD Computer Science",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Jon Schuller",
+    "lab": "Nanophotonics Research Group",
+    "focus": "metasurfaces, metamaterials, tunable filters and lenses, IR spectroscopy",
+    "url": "https://www.ece.ucsb.edu/people/faculty/jon-schuller"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE FAQ: \"ECE has eliminated the GRE requirement for admission.\" Intl: TOEFL iBT 80 (4.0 band for tests from 2026-01-21), IELTS 7, DET 120.",
+  "deadline": "2026-12-16",
+  "deadline_note": "ECE page: Fall 2027 (admission and financial support) December 16, 2026; no exceptions for later applications. PhD route on the page requires an existing master's degree (applicant has one).",
+  "deadline_cycle": "Fall 2027",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Schuller's metasurface and filter work is relevant but no dedicated spectral camera group was confirmed at UCSB.",
+  "admissions_url": "https://www.ece.ucsb.edu/grad/apply",
+  "sources": [
+   "https://www.ece.ucsb.edu/grad/apply",
+   "https://www.ece.ucsb.edu/grad/apply/faqs",
+   "https://www.ece.ucsb.edu/people/faculty/jon-schuller"
+  ],
+  "notes": "Fee not stated on department pages. UCSB spectral work in remote sensing (Geography) not verified."
+ },
+ {
+  "id": "uc-irvine",
+  "university": "University of California, Irvine",
+  "city": "Irvine",
+  "state": "CA",
+  "program": "PhD Electrical Engineering and Computer Science (EECS), Samueli School",
+  "alt_programs": [
+   "PhD Materials Science and Engineering",
+   "PhD Biomedical Engineering",
+   "PhD Physics (ChAMP optics)"
+  ],
+  "labs": [
+   {
+    "name": "Dr. Glenn Healey",
+    "lab": "Computer Vision Laboratory (CVL)",
+    "focus": "hyperspectral and multispectral image analysis, ALERTCalifornia sensors",
+    "url": "https://calit2.uci.edu/labs-at-a-glance/"
+   },
+   {
+    "name": "Prof. Fei Xia",
+    "lab": "Xia group (ChAMP optics)",
+    "focus": "computational optics, optical design with machine learning",
+    "url": "https://champ.uci.edu/areas-of-research/optics/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Search summary of EECS page: \"The GRE exam is not required and will not be reviewed for the Fall 2026 Admission cycle\"; Fall 2027 wording not seen. Mapped to Optional because current policy is unverified.",
+  "deadline": "2026-01-15",
+  "deadline_note": "Fall 2026 cycle: priority deadline January 15 5:00 p.m. PST, materials accepted until January 31. Fall 2027 not found; EECS pages fetched did not show admissions text.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 3,
+  "fit_reason": "Healey's CVL focuses on hyperspectral/multispectral analysis but is a Calit2 lab with uncertain current faculty status; optics groups are in ChAMP.",
+  "admissions_url": "https://engineering.uci.edu/dept/eecs/admissions/general-application-information",
+  "sources": [
+   "https://engineering.uci.edu/dept/eecs/admissions/general-application-information",
+   "https://engineering.uci.edu/dept/eecs/admissions/gre-score",
+   "https://calit2.uci.edu/labs-at-a-glance/",
+   "https://champ.uci.edu/areas-of-research/optics/"
+  ],
+  "notes": "Faculty status of Healey and Xia NOT confirmed on a UCI faculty page; GRE and deadline come from search summary of the Fall 2026 cycle, official page text not retrievable. Fee not found."
+ },
+ {
+  "id": "uc-davis",
+  "university": "University of California, Davis",
+  "city": "Davis",
+  "state": "CA",
+  "program": "PhD Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Biomedical Engineering",
+   "PhD Biological Systems Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Saif Islam",
+    "lab": "Islam Group (ECE)",
+    "focus": "photon-trapping silicon spectrometer-on-a-chip and hyperspectral reconstruction",
+    "url": "https://ece.ucdavis.edu/news/ai-driven-silicon-sensors-shrinking-lab-spectrometers-size-grain-sand"
+   },
+   {
+    "name": "Prof. Yi Xue",
+    "lab": "Computational Optics for Biomedical Imaging (COBI) Lab",
+    "focus": "co-designed optics and algorithms for biomedical imaging",
+    "url": "https://cobi.ucdavis.edu/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "ECE program states GRE is not required for PhD or MS (search summary; ECE page returned 403).",
+  "deadline": "2027-01-15",
+  "deadline_note": "grad.ucdavis.edu listing: General Jan 15, 2027; Space Available Jun 1, 2027 (page itself returned 403 on direct fetch, taken from search summary). UC Davis does not extend deadlines.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$155",
+  "fit": 4,
+  "fit_reason": "Islam's group builds spectral sensors for hyperspectral imaging and Xue runs a computational imaging lab, both in engineering.",
+  "admissions_url": "https://grad.ucdavis.edu/programs/geec",
+  "sources": [
+   "https://grad.ucdavis.edu/programs/geec",
+   "https://ece.ucdavis.edu/graduate-admissions",
+   "https://ece.ucdavis.edu/news/ai-driven-silicon-sensors-shrinking-lab-spectrometers-size-grain-sand",
+   "https://cobi.ucdavis.edu/"
+  ],
+  "notes": "UCD pages returned 403 so GRE/deadline/fee are from search summaries of official pages; fee $135 domestic / $155 international (general FAQ shows conflicting $120/$140). Verify directly."
+ },
+ {
+  "id": "uc-riverside",
+  "university": "University of California, Riverside",
+  "city": "Riverside",
+  "state": "CA",
+  "program": "PhD Electrical Engineering (Bourns College of Engineering)",
+  "alt_programs": [
+   "PhD Computer Science and Engineering",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. M. Salman Asif",
+    "lab": "Computational imaging group (ECE)",
+    "focus": "lensless/FlatCam computational imaging, compressive sensing",
+    "url": "https://intra.ece.ucr.edu/~sasif/bio.html"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Bourns engineering page lists GRE as Optional for Electrical Engineering, but the page also carries stale Fall'22 COVID wording.",
+  "deadline": "2027-01-05",
+  "deadline_note": "Bourns international page: January 5 priority for fellowship consideration (PhD), March 1 recommended, June 1 admission only. Year not stated on EE page; CS pages say Fall 2027 application opens Oct 1, 2026.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$140",
+  "fit": 2,
+  "fit_reason": "Asif does computational imaging and sensing but no spectral work was found at UCR.",
+  "admissions_url": "https://graduate.engr.ucr.edu/admissions/international",
+  "sources": [
+   "https://graduate.engr.ucr.edu/admissions/international",
+   "https://ece.ucr.edu/graduate-admissions",
+   "https://intra.ece.ucr.edu/~sasif/bio.html"
+  ],
+  "notes": "Fee $140 international per Bourns page; year of that page unclear. No UCR spectral imaging faculty found."
+ },
+ {
+  "id": "university-of-southern-california",
+  "university": "University of Southern California",
+  "city": "Los Angeles",
+  "state": "CA",
+  "program": "PhD Electrical and Computer Engineering (Ming Hsieh Dept, Viterbi)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Physics",
+   "PhD Chemical Engineering and Materials Science"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Wei Wu",
+    "lab": "Wu Group (nanofabrication, nanoimprint)",
+    "focus": "nanofabrication, optical meta-materials, surface-enhanced Raman sensors",
+    "url": "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Wu&fname=Wei"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "Viterbi PhD page: \"GRE Not Required (2027 Applications): All Viterbi School PhD programs except ASTE and ISE.\" Does not say scores are ignored.",
+  "deadline": "2026-12-15",
+  "deadline_note": "Viterbi: \"Fall 2027 deadline: December 15, 2026\" 11:59 PM Pacific. Optional ECE pre-application due 2026-11-20 (from search summary) may allow early decision.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$120",
+  "fit": 3,
+  "fit_reason": "Wu group has nanofab and optical meta-materials relevant to filters, but no spectral camera group was confirmed at USC.",
+  "admissions_url": "https://viterbigradadmission.usc.edu/doctoral/how-to-apply-phd/",
+  "sources": [
+   "https://viterbigradadmission.usc.edu/doctoral/how-to-apply-phd/",
+   "https://minghsiehece.usc.edu/directory/faculty/profile/?lname=Wu&fname=Wei",
+   "https://minghsiehece.usc.edu/phd-preapp/"
+  ],
+  "notes": "Only one faculty confirmed; search budget ran out before further USC lab checks (e.g., Khajavikhan, Haldar not checked)."
+ },
+ {
+  "id": "university-of-washington",
+  "university": "University of Washington (Seattle)",
+  "city": "Seattle",
+  "state": "WA",
+  "program": "PhD Electrical and Computer Engineering (ECE, Photonics)",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Computer Science and Engineering",
+   "PhD Bioengineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Arka Majumdar",
+    "lab": "Majumdar lab (NOISE / meta-optics; co-founder Tunoptix)",
+    "focus": "nanophotonic meta-optics for imaging and microscopy",
+    "url": "https://people.ece.uw.edu/majumdar_arka/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "ECE page: \"GRE scores are no longer required or accepted for admission to our MS or Ph.D. programs.\"",
+  "deadline": "2026-12-15",
+  "deadline_note": "ECE page: \"Applications must be completed by December 15\"; year not stated, Graduate School app opens October 1. Dec 2026 inferred.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$90",
+  "fit": 4,
+  "fit_reason": "Majumdar's meta-optics group is a strong metasurface-camera group, though the page fetched did not mention hyperspectral explicitly.",
+  "admissions_url": "https://www.ece.uw.edu/academics/grad/admissions/",
+  "sources": [
+   "https://www.ece.uw.edu/academics/grad/admissions/",
+   "https://www.ece.uw.edu/academics/grad/",
+   "https://people.ece.uw.edu/majumdar_arka/"
+  ],
+  "notes": "Year of the deadline not printed on page. Only one faculty confirmed; others not checked due to search limit."
+ },
+ {
+  "id": "oregon-state-university",
+  "university": "Oregon State University",
+  "city": "Corvallis",
+  "state": "OR",
+  "program": "PhD Electrical and Computer Engineering (School of EECS)",
+  "alt_programs": [
+   "PhD Computer Science",
+   "PhD Biological and Ecological Engineering"
+  ],
+  "labs": [],
+  "gre": null,
+  "gre_note": "Not confirmed: EECS and Graduate School pages fetched did not state GRE policy.",
+  "deadline": null,
+  "deadline_note": "Not confirmed. Graduate School says programs set their own deadlines; international applicants should apply 90+ days before term. EE PhD program page not found.",
+  "deadline_cycle": null,
+  "fee": null,
+  "fit": 1,
+  "fit_reason": "No optics, imaging or spectral faculty confirmed on the EECS directory pages that loaded; coverage was incomplete.",
+  "admissions_url": "https://gradadmissions.oregonstate.edu/preparing-graduate-school/deadlines",
+  "sources": [
+   "https://engineering.oregonstate.edu/EECS/About/Directory",
+   "https://gradadmissions.oregonstate.edu/preparing-graduate-school/deadlines",
+   "https://engineering.oregonstate.edu/about/directory/matthew-johnston"
+  ],
+  "notes": "Search budget exhausted and many OSU URLs 404/403. Fit 1 is provisional, not a finding that nothing exists. Matthew Johnston (biosensors, CMOS) is EECS faculty but not spectral."
+ },
+ {
+  "id": "university-of-utah",
+  "university": "University of Utah",
+  "city": "Salt Lake City",
+  "state": "UT",
+  "program": "PhD Electrical and Computer Engineering",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Computing (Kahlert School)"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Rajesh Menon",
+    "lab": "Laboratory for Optical Nanotechnologies",
+    "focus": "optics and nanotechnology, computational/diffractive imaging",
+    "url": "https://www.ece.utah.edu/faculty/"
+   },
+   {
+    "name": "Dr. Apratim Majumder",
+    "lab": "ECE (research assistant professor)",
+    "focus": "diffractive flat optics, holograms, hyperspectral imaging",
+    "url": "https://www.ece.utah.edu/faculty/"
+   }
+  ],
+  "gre": "Optional",
+  "gre_note": "ECE page: \"We are currently waiving the GRE is waived for all applicants with a prior STEM degree.\" Intl: TOEFL 80 / IELTS 6.5 / Duolingo 110 minimum.",
+  "deadline": "2026-12-01",
+  "deadline_note": "ECE page: Dec 1 Priority, Feb 1 Final for PhD; page says faculty review deadline is March 1 (inconsistent). Priority date used for funding.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$65",
+  "fit": 4,
+  "fit_reason": "Menon's optics group plus Majumder's hyperspectral diffractive optics work give two relevant labs in ECE.",
+  "admissions_url": "https://www.ece.utah.edu/grad-admissions/",
+  "sources": [
+   "https://www.ece.utah.edu/grad-admissions/",
+   "https://www.ece.utah.edu/faculty/"
+  ],
+  "notes": "Fee $55 domestic / $65 international. Majumder is a research assistant professor, not tenure-track. Faculty page lists staff without per-person profile URLs; Menon's spectral work not read from his own page."
+ },
+ {
+  "id": "arizona-state-university",
+  "university": "Arizona State University",
+  "city": "Tempe",
+  "state": "AZ",
+  "program": "PhD Electrical Engineering (School of ECEE, Fulton Schools)",
+  "alt_programs": [
+   "PhD Computer Engineering",
+   "PhD Materials Science and Engineering"
+  ],
+  "labs": [],
+  "gre": "Optional",
+  "gre_note": "Degree page: GRE General Test (Quant 156+) is required only if the master's degree is not from a US ABET-accredited institution; applicant's degrees are non-US so it may apply. Verify. ASU does not accept the at-home GRE.",
+  "deadline": "2026-12-31",
+  "deadline_note": "ECEE graduate page: Fall preferred deadline December 31, results by March 1, later applications still considered; year not stated and not PhD-specific.",
+  "deadline_cycle": "Fall 2026 date, 2027 not posted",
+  "fee": null,
+  "fit": 2,
+  "fit_reason": "No imaging or spectral faculty confirmed in the pages that loaded; provisional.",
+  "admissions_url": "https://ecee.engineering.asu.edu/graduate-programs/",
+  "sources": [
+   "https://ecee.engineering.asu.edu/graduate-programs/",
+   "https://degrees.asu.edu/masters-phd/major/ASU00/ESEEPHD/electrical-engineering-phd",
+   "https://faculty.engineering.asu.edu/directory/ecee/"
+  ],
+  "notes": "GRE could effectively be Required for this applicant if his master's degrees are not from a US ABET institution (per the quoted rule); labeled Optional as the base policy. Fee not found. Faculty list not confirmed."
+ },
+ {
+  "id": "university-of-colorado-boulder",
+  "university": "University of Colorado Boulder",
+  "city": "Boulder",
+  "state": "CO",
+  "program": "PhD Electrical Engineering (ECEE, Photonics and Quantum Engineering)",
+  "alt_programs": [
+   "PhD Physics",
+   "PhD Aerospace Engineering Sciences",
+   "PhD Mechanical Engineering"
+  ],
+  "labs": [
+   {
+    "name": "Prof. Rafael Piestun",
+    "lab": "Piestun lab (ECEE 115)",
+    "focus": "photonics and quantum engineering; computational optics",
+    "url": "https://www.colorado.edu/ecee/rafael-piestun"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "ECEE page: \"The GRE is not required for our application process\"; scores provide no benefit because GRE is not part of review.",
+  "deadline": "2026-12-10",
+  "deadline_note": "International applicants Dec 10 10pm MST; US citizens/PRs Dec 15. International date used because it is earlier. Page covers the 2026-2027 cycle without naming the year beside each date.",
+  "deadline_cycle": "Fall 2027",
+  "fee": "$80",
+  "fit": 3,
+  "fit_reason": "Piestun's photonics lab and the department's Imaging Science and Computational Imaging area are relevant, but no dedicated spectral group confirmed.",
+  "admissions_url": "https://www.colorado.edu/ecee/admissions/graduate-admissions",
+  "sources": [
+   "https://www.colorado.edu/ecee/admissions/graduate-admissions",
+   "https://www.colorado.edu/ecee/research/photonics-and-quantum-engineering",
+   "https://www.colorado.edu/ecee/rafael-piestun"
+  ],
+  "notes": "Fee $80 international / $60 domestic; no waivers for international. Piestun's computational optics focus is from memory (page only said Photonics and Quantum Engineering); other faculty not confirmed because faculty list failed to load."
+ }
+]

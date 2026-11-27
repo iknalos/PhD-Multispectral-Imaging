@@ -1,0 +1,383 @@
+[
+ {
+  "id": "kth-royal-institute-of-technology",
+  "fit": 2,
+  "fit_reason": "Verified pages show nanophotonics (Sychugov) and Earth observation (Ban) but no spectral imaging or filter group; one open applied-physics post builds an optical urine hormone sensor, which is optical sensing and not spectral imaging.",
+  "labs": [
+   {
+    "name": "Prof. Ilja Sychugov",
+    "lab": "Bio-Opto-Nano Physics, Applied Physics (KTH profile)",
+    "focus": "Nanophotonics and nanofabrication, optical properties of semiconductor nanostructures; profile does not mention imaging or metasurfaces",
+    "url": "https://www.kth.se/profile/ilyas/"
+   },
+   {
+    "name": "Prof. Yifang Ban",
+    "lab": "Division of Geoinformatics, Dept of Urban Planning and Environment",
+    "focus": "Earth observation and machine learning; sensors seen in her publications are mainly SAR plus Sentinel-2 multispectral (search-based, profile page not re-read)",
+    "url": "https://www.kth.se/profile/yifang?l=en"
+   }
+  ],
+  "gre_note": "KTH doctoral entry page: English proficiency equal to Swedish upper secondary English 6 (recognised test or qualifying prior studies); individual positions may add requirements",
+  "admissions_url": "https://www.kth.se/en/studies/phd/become-a-phd-student/entry-requirements-for-doctoral-studies-1.520175",
+  "jobs_url": "https://www.kth.se/lediga-jobb",
+  "jobs_platform": "KTH own job portal (kth.se/lediga-jobb)",
+  "salary": "Postings state monthly salary under KTH's agreement for doctoral salaries; no amount given",
+  "sources": [
+   "https://www.kth.se/lediga-jobb",
+   "https://www.kth.se/lediga-jobb/981104",
+   "https://www.kth.se/lediga-jobb/984498",
+   "https://www.kth.se/profile/ilyas/",
+   "https://www.kth.se/en/studies/phd/become-a-phd-student/entry-requirements-for-doctoral-studies-1.520175"
+  ],
+  "notes": "Verified 2026-11-11: doctoral list of 14 posts read in full; the only photonics-adjacent one is read above. The KTH biofeedback post (984498) is signal processing and cardiovascular sensing, no optics. Applied Physics department page URL tried returned 404, so group list not seen; Yifang Ban details are from the first pass. Open posts read and judged not a spectral-imaging fit on 2026-11-11: Doctoral student in hormone sensors between biophysics and biotechnology (Doktor (closes 2026-11-19)."
+ },
+ {
+  "id": "lund-university",
+  "fit": 4,
+  "fit_reason": "Kristensson (FRAME coded-light snapshot multispectral imaging), Brydegaard (hyperspectral lidar, ERC) and the clinical hyperspectral camera center give the strongest spectral and computational imaging cluster in Sweden; still no filter or metasurface fabrication group.",
+  "labs": [
+   {
+    "name": "Elias Kristensson",
+    "lab": "Combustion Physics, Dept of Physics (LTH); Lund Laser Centre",
+    "focus": "Associate senior lecturer per Lund staff directory (verified). Research description not on the directory page; FRAME snapshot multispectral imaging is from first-pass search summaries of Lund research records",
+    "url": "https://www.lunduniversity.lu.se/lucat/user/2cc3d7b8884c369f7a9edde0ff1b1593"
+   },
+   {
+    "name": "Assoc. Prof. Mikkel Brydegaard",
+    "lab": "Dept of Physics, Lund Laser Centre (team not named on page)",
+    "focus": "Verified on the Lund physics page: leads HyperSense (ERC and VR Consolidator grants), hyperspectral lidar prototypes with several hundred bands for insects and ecology",
+    "url": "https://www.fysik.lu.se/en/article/laser-technology-revolutionising-study-insect-ecology"
+   },
+   {
+    "name": "Lund University Clinical Center for Spectral and Acoustic Imaging",
+    "lab": "Dept of Clinical Sciences, Lund",
+    "focus": "Verified: hyperspectral camera 450-1700 nm (sO2 maps, tumour borders, reconstructive surgery) and a multispectral LED microscope 350-940 nm; pages name no researchers",
+    "url": "https://www.photoacoustics.lu.se/node/63"
+   }
+  ],
+  "gre_note": "Lund doctoral page: very good command of English; department may ask for TOEFL or IELTS. Admission needs 240 credits incl. 60 at master level",
+  "admissions_url": "https://www.lunduniversity.lu.se/admissions/doctoral-studies",
+  "jobs_url": "https://lu.varbi.com/en/",
+  "jobs_platform": "Varbi (lu.varbi.com)",
+  "salary": "No amount on the admissions page; paid employment, see each vacancy",
+  "sources": [
+   "https://lu.varbi.com/en/",
+   "https://lu.varbi.com/en/what:job/jobID:982662/",
+   "https://lu.varbi.com/en/what:job/jobID:984146/",
+   "https://www.lunduniversity.lu.se/admissions/doctoral-studies",
+   "https://www.photoacoustics.lu.se/node/63",
+   "https://www.photoacoustics.lu.se/node/64",
+   "https://www.fysik.lu.se/en/article/laser-technology-revolutionising-study-insect-ecology",
+   "https://www.lunduniversity.lu.se/lucat/user/2cc3d7b8884c369f7a9edde0ff1b1593"
+  ],
+  "notes": "Verified 2026-11-11: all 17 Lund doctoral posts read from the Varbi list; none is a spectral camera post. Colour vision and MGeo GIS posts opened and judged, both unrelated. Kristensson's FRAME work still rests on first-pass search summaries. Open posts read and judged not a spectral-imaging fit on 2026-11-11: Doctoral student in Biology (Invertebrate colour vision) (closes 2026-11-24); Doctoral student in GIS at MGeo (Autonomous GIS and Spatial Intelligence) (closes 2026-11-25)."
+ },
+ {
+  "id": "chalmers-university-of-technology",
+  "fit": 3,
+  "fit_reason": "Mikael Kall's group is a verified metasurface and e-beam fabrication group (matches the cleanroom training) but its page lists SERS, LSPR and tweezers, not spectral imaging; no spectral imaging group found.",
+  "labs": [
+   {
+    "name": "Prof. Mikael Kall",
+    "lab": "Kall group, Nano and Biophysics, Physics and Astronomy",
+    "focus": "Verified: nanoantennas and metasurfaces (noble metal, high-index dielectric), e-beam lithography; applications SERS, LSPR biosensing, optical tweezers. Page names only Kall, says nothing on spectral or imaging work",
+    "url": "https://www.chalmers.se/en/departments/physics-and-astronomy/research/nano-and-biophysics/kall-group/"
+   }
+  ],
+  "gre_note": "Chalmers doctoral page: minimum English B/6 (Swedish upper secondary); master's degree closely related to the subject",
+  "admissions_url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/",
+  "jobs_url": "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/",
+  "jobs_platform": "Not stated on page (HR support contact only)",
+  "salary": "Doctoral students receive a monthly salary; no amount on the page",
+  "open_positions": [],
+  "sources": [
+   "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/",
+   "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/",
+   "https://www.chalmers.se/en/departments/physics-and-astronomy/research/nano-and-biophysics/kall-group/",
+   "https://www.chalmers.se/en/departments/mc2/research/photonics/"
+  ],
+  "notes": "Verified 2026-11-11: English vacancies page lists only assistant professor posts, no doctoral posts. MC2 photonics page lists fiber communication, wide-bandgap optoelectronics and ultrafast photonics only, none spectral imaging. Chalmers microwave remote sensing (Patrick Eriksson) exists but is not optical imaging and was not opened."
+ },
+ {
+  "id": "linkoping-university",
+  "fit": 3,
+  "fit_reason": "CVL has computational imaging and hyperspectral publications (Ahlberg) and ran a 2026 PhD course on multi- and hyperspectral imaging; Magnus Jonsson works on nano-optics and metasurfaces in conductive polymers. Spectral work is a side topic, no camera or filter group.",
+  "labs": [
+   {
+    "name": "Computer Vision Laboratory (CVL), ISY",
+    "lab": "Research areas: computational imaging, medical imaging, detection, geometry, robot vision",
+    "focus": "Verified on CVL research page: hyperspectral papers by Jorgen Ahlberg (3D hyperspectral imaging 2016, thermal hyperspectral 2016); Amanda Berg examiner of the Multi- and Hyperspectral Imaging and Analysis PhD course (spring 2026; remote sensing, agriculture, environment, medical)",
+    "url": "https://isy.gitlab-pages.liu.se/cvl/phd-courses/MultiSpec26/"
+   },
+   {
+    "name": "Prof. Magnus Jonsson",
+    "lab": "Organic Photonics and Nanooptics, Laboratory of Organic Electronics (ITN, Norrkoping)",
+    "focus": "Verified: conducting polymer nanoantennas and optical metasurfaces (including metalenses). Imaging not mentioned on his page",
+    "url": "https://liu.se/en/employee/magjo02"
+   }
+  ],
+  "gre_note": "No English test threshold on the LiU doctoral page; subject syllabus or the job ad sets language requirements",
+  "admissions_url": "https://liu.se/en/research/doctoral-studies/apply-for-doctoral-studies",
+  "jobs_url": "https://liu.se/en/work-at-liu/vacancies",
+  "jobs_platform": "ReachMee (stated on LiU vacancies page)",
+  "salary": "Page says doctoral studentship with salary; no amount. IFM ad: locally negotiated salary progression",
+  "sources": [
+   "https://liu.se/en/work-at-liu/vacancies",
+   "https://liu.se/en/work-at-liu/vacancies/30185",
+   "https://liu.se/en/research/doctoral-studies/apply-for-doctoral-studies",
+   "https://cvl.isy.liu.se/en/research/",
+   "https://isy.gitlab-pages.liu.se/cvl/phd-courses/MultiSpec26/",
+   "https://liu.se/en/employee/magjo02"
+  ],
+  "notes": "Verified 2026-11-11: all 10 doctoral posts on the LiU list read by title; the IFM Applied Physics post opened and is X-ray detector materials. Drone motion planning and distributed inference posts at ISY are unrelated. The CVL hyperspectral publications are from 2016-2018 news items, so current activity is unverified. Open posts read and judged not a spectral-imaging fit on 2026-11-11: PhD student in Applied Physics (IFM-2026-00493), flexible X-ray detectors (closes 2026-11-30)."
+ },
+ {
+  "id": "uppsala-university",
+  "fit": 3,
+  "fit_reason": "Ekta Vats (Uppsala Vision, Language and Learning) lists multispectral imaging among her topics on her official staff page; still no spectral camera or filter group seen. Raised from 2 as one relevant faculty member.",
+  "labs": [
+   {
+    "name": "Assoc. senior lecturer Ekta Vats",
+    "lab": "Uppsala Vision, Language and Learning group, Division of Systems and Control, Dept of Information Technology",
+    "focus": "Verified staff page: ML for computer vision and language; keywords include multispectral imaging, OCR, VLMs. Extent of spectral work not shown",
+    "url": "https://www.uu.se/en/contact-and-organisation/staff?query=N17-834"
+   },
+   {
+    "name": "Centre for Image Analysis",
+    "lab": "Dept of IT",
+    "focus": "Image analysis for life sciences and medicine; centre page does not mention spectral imaging",
+    "url": "https://www.uu.se/en/centre/centre-for-image-analysis/"
+   }
+  ],
+  "gre_note": "Uppsala doctoral page: documented English proficiency required; details in each call for applications",
+  "admissions_url": "https://www.uu.se/en/department/education/study/doctoral-studies",
+  "jobs_url": "https://www.uu.se/en/about-uu/join-us/jobs",
+  "jobs_platform": "Varbi (uu.varbi.com)",
+  "salary": "Not on the admissions page",
+  "open_positions": [],
+  "sources": [
+   "https://www.uu.se/en/about-uu/join-us/jobs",
+   "https://www.uu.se/en/department/education/study/doctoral-studies",
+   "https://www.uu.se/en/contact-and-organisation/staff?query=N17-834",
+   "https://www.uu.se/en/centre/centre-for-image-analysis/"
+  ],
+  "notes": "Verified 2026-11-11: jobs page shows only 10 of 72 hits (one doctoral post, quantum program verification, 2026-11-15, not relevant). Angstrom nanotechnology and microsystems groups: searches found no spectral work, pages not opened. The admissions page read is the Faculty of Educational Sciences one (generic third-cycle text), so English wording may differ for science and technology."
+ },
+ {
+  "id": "umea-university",
+  "fit": 2,
+  "fit_reason": "Umeå has open nanophotonics PhDs (Maccaferri, metamaterials, ultrafast logic, not imaging) and a medical-physics postdoc working on hyperspectral image classification; no spectral camera or filter group.",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Nicolo Maccaferri",
+    "lab": "Dept of Physics, MSCA Doctoral Network SPARK",
+    "focus": "Verified in two postings: spatiotemporal metamaterials and light-matter states; not spectral imaging",
+    "url": "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-experimental-physics-with-focus-on-photonics-and-materials-science-applied-aspects_968936/"
+   },
+   {
+    "name": "Arash Saboori (postdoc)",
+    "lab": "Biomedical Engineering and Radiation Physics, Dept of Diagnostics and Intervention",
+    "focus": "Verified staff page: hyperspectral image analysis and deep-learning classification among interests; postdoc, not a supervisor",
+    "url": "https://www.umu.se/en/staff/arash-saboori/"
+   },
+   {
+    "name": "MOBIMA project",
+    "lab": "Archaeology",
+    "focus": "VIS and NIR hyperspectral imaging for archaeology (first pass; page about 8 years old)",
+    "url": "https://www.umu.se/en/research/projects/mobima--mobile-imaging-in-archaeology/"
+   }
+  ],
+  "gre_note": "Umeå physics postings: fluency in English mandatory (written and spoken)",
+  "jobs_url": "https://www.umu.se/en/work-with-us/open-positions/",
+  "jobs_platform": "Varbi (stated on the Umeå open positions page)",
+  "salary": "Physics postings: at least MSCA level, approximately 33 100 SEK gross per month",
+  "sources": [
+   "https://www.umu.se/en/work-with-us/open-positions/",
+   "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-experimental-physics-with-focus-on-photonics-and-materials-science-applied-aspects_968936/",
+   "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-experimental-physics-with-a-focus-on-photonics-and-materials-science-fundamental-aspects_968923/",
+   "https://www.umu.se/en/staff/arash-saboori/"
+  ],
+  "notes": "Verified 2026-11-11: six doctoral posts on the official Umeå list; two physics photonics posts read in full. Admissions URL not verified (faculty page returned 404). MSCA doctoral networks usually carry mobility rules, which the postings did not state. Open posts read and judged not a spectral-imaging fit on 2026-11-11: PhD position in Experimental Physics, photonics and materials science (applied a (closes 2026-11-30); PhD position in Experimental Physics, photonics and materials science (fundament (closes 2026-11-30)."
+ },
+ {
+  "id": "stockholm-university",
+  "fit": 2,
+  "fit_reason": "Marine remote sensing (Kratzer) and a researcher listing multispectral and hyperspectral remote sensing as interests (O'Kane); the group page states no members and no sensor type. Adjacent only. Raised from 1.",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Susanne Kratzer",
+    "lab": "Marine Remote Sensing Group (page states no members)",
+    "focus": "Verified: optical measurements in Baltic Sea and Lake Vanern plus satellite data, regional coastal-water algorithms; sensor types not specified",
+    "url": "https://www.su.se/english/research/research-groups/group-kratzer-the-marine-remote-sensing-group"
+   },
+   {
+    "name": "Sean O'Kane (researcher)",
+    "lab": "Dept of Ecology, Environment and Plant Sciences",
+    "focus": "Verified profile: ocean colour remote sensing; multispectral and hyperspectral remote sensing listed among interests",
+    "url": "https://www.su.se/english/profiles/s/seok7742"
+   }
+  ],
+  "jobs_url": "https://www.su.se/english/about-the-university/work-at-su/available-jobs",
+  "jobs_platform": "Varbi (su.varbi.com, stated on the su.se page)",
+  "open_positions": [],
+  "sources": [
+   "https://www.su.se/english/about-the-university/work-at-su/available-jobs",
+   "https://www.su.se/english/research/research-groups/group-kratzer-the-marine-remote-sensing-group",
+   "https://www.su.se/english/profiles/s/seok7742"
+  ],
+  "notes": "Verified 2026-11-11: su.se page says applications incl. doctoral go via Varbi; the Varbi search page did not render listings, so open doctoral posts were NOT checked. English requirement and admissions page not found."
+ },
+ {
+  "id": "university-of-gothenburg",
+  "fit": 3,
+  "fit_reason": "Hyperspectral EnMAP tundra work (Reese, first pass) and a new open post on Arctic remote sensing with drone and Sentinel-2 multispectral data; analysis of satellite and drone data, not camera or filter design.",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Heather Reese",
+    "lab": "Remote Sensing and GIS, Dept of Earth Sciences",
+    "focus": "First pass: funded 2024-2029 hyperspectral EnMAP tundra project; not re-verified on an official page",
+    "url": "https://jobbsafari.se/jobb/doctoral-student-in-natural-sciences-specializing-in-physical-geography-scsom-19753575"
+   },
+   {
+    "name": "Assoc. senior lecturer Jakob Assmann",
+    "lab": "Dept of Earth Sciences",
+    "focus": "Named supervisor of the open Arctic remote sensing PhD (via aggregator copy of the ad)",
+    "url": "https://www.applykite.com/positions/phd-in-natural-science-with-specialization-in-physical-geography-2de79xv58l"
+   }
+  ],
+  "gre_note": "Arctic remote sensing ad: very good spoken and written English; no test specified",
+  "jobs_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies",
+  "jobs_platform": "ReachMee (web103.reachmee.com, stated on the GU vacancies page)",
+  "open_positions": [
+   {
+    "title": "Doctoral student in Natural Science, Physical Geography: Remote Sensing of Arctic Landscape Change (PAR 2026/778)",
+    "url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK&rmpage=job&rmjob=41894",
+    "deadline": "2026-12-18",
+    "note": "Official GU list read for title and deadline; project text read on an aggregator copy. Drone observations, a decade of multispectral Sentinel-2 imagery, ML and AI for Arctic land cover; supervisor Jakob Assmann; hyperspectral not mentioned. Applied remote sensing, no instrument development; extra drone costs need external funding."
+   }
+  ],
+  "sources": [
+   "https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies",
+   "https://www.applykite.com/positions/phd-in-natural-science-with-specialization-in-physical-geography-2de79xv58l"
+  ],
+  "notes": "Verified 2026-11-11: official GU vacancies page lists 9 doctoral posts, one relevant. The post description comes from an aggregator, not the ReachMee page. jobs_url replaced with the official vacancies page. Salary and admissions page not found."
+ },
+ {
+  "id": "swedish-university-of-agricultural-sciences",
+  "fit": 3,
+  "fit_reason": "Official SLU news confirms a Division of Forest Remote Sensing drone system combining co-aligned VNIR 400-1000 nm, SWIR 1000-2500 nm and LiDAR for tree stress, led by Langning Huo; applied forest hyperspectral work, not camera or filter design.",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Langning Huo",
+    "lab": "Division of Forest Remote Sensing, Umeå (SLU Forest Damage Centre)",
+    "focus": "Verified in SLU news (Nov 2025): principal investigator of the hyperspectral drone project (VNIR plus SWIR plus LiDAR, heavy-lift drone); funded by Kempe Foundations, Formas, Carl Tryggers Foundation; team includes PhD student Luiz Henrique Elias Cosimo",
+    "url": "https://www.slu.se/en/news/2025/11/ny-hyperspektral-dronare-tar-overvakningen-av-tradens-stress-till-en-ny-niva/"
+   },
+   {
+    "name": "Division of Forest Remote Sensing",
+    "lab": "Dept of Forest Resource Management, Umeå (Eva Lindberg, Hakan Olsson per first pass)",
+    "focus": "Forest remote sensing, laser scanning, satellite and drone data (first pass, not re-read)",
+    "url": "https://www.slu.se/en/profilepages/l/eva-lindberg/"
+   }
+  ],
+  "open_positions": [],
+  "sources": [
+   "https://www.slu.se/en/news/2025/11/ny-hyperspektral-dronare-tar-overvakningen-av-tradens-stress-till-en-ny-niva/"
+  ],
+  "notes": "Verified 2026-11-11: Huo's role and the sensor package come from the SLU news page. SLU vacancies and Huo profile page URLs tried returned 404, so jobs_url, platform, open doctoral posts and admissions were NOT verified. A search found only an old postdoc ad."
+ },
+ {
+  "id": "lulea-university-of-technology",
+  "fit": 1,
+  "fit_reason": "Repeated searches found no current Lulea spectral imaging group; only a 2024 wood-science thesis using hyperspectral imaging.",
+  "labs": [],
+  "jobs_platform": "Not verified",
+  "open_positions": [],
+  "sources": [
+   "https://www.ltu.se/vacancies",
+   "https://www.ltu.se/en/about-the-university/work-with-us/job-vacancies"
+  ],
+  "notes": "Verified 2026-11-11: the two LTU vacancy pages that load show no postings and do not name a platform, so open doctoral posts were NOT checked. Space Campus Kiruna and geoscience groups not checked in depth."
+ },
+ {
+  "id": "mid-sweden-university",
+  "fit": 4,
+  "fit_reason": "Benny Thornberg (Electronic Design, STC) supervised a verified thesis on hyperspectral imaging for in-situ classification, including line-scan camera dynamic range and calibration; builds spectral imaging systems and processing, no filter fabrication. No doctoral post in this area is open now.",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Benny Thornberg",
+    "lab": "Electronic Design, Sensible Things that Communicate (STC)",
+    "focus": "Verified on STC news page: supervisor of a 2024 Electronics thesis on hyperspectral imaging for in-situ classification (PTFE calibration, dynamic range of line-scan cameras, humidity effects, CNN classification of polymers); group name not stated",
+    "url": "https://www.miun.se/en/Research/research-centers/stc/news-from-stc-research-center-eng/News-archive/2024-1/saad---new-phd-in-electronics/"
+   },
+   {
+    "name": "Prof. Marten Sjostrom",
+    "lab": "Realistic 3D research group",
+    "focus": "Light field and plenoptic capture and coding; not spectral",
+    "url": "https://www.miun.se/en/martensjostrom"
+   }
+  ],
+  "jobs_url": "https://www.miun.se/en/work-at-the-university/career/jobs/",
+  "jobs_platform": "Varbi (miun.varbi.com, linked from the vacancies page)",
+  "open_positions": [],
+  "sources": [
+   "https://www.miun.se/en/work-at-the-university/career/jobs/",
+   "https://www.miun.se/en/Research/research-centers/stc/news-from-stc-research-center-eng/News-archive/2024-1/saad---new-phd-in-electronics/"
+  ],
+  "notes": "Verified 2026-11-11: only two doctoral posts open (industrial applied AI with Permobil, deadline 2026-11-20; psychology, 2026-11-22), neither read in detail and neither spectral. Earlier posts (medical sensor fusion, closed 2026-01-06) are closed. Salary and admissions page not found."
+ },
+ {
+  "id": "halmstad-university",
+  "fit": 1,
+  "fit_reason": "A second search found only biometrics and visual intelligence at Halmstad, nothing spectral.",
+  "labs": [],
+  "open_positions": [],
+  "sources": [
+   "https://www.hh.se/english/information-english/news/research-news-archive/2018-06-27-professors-portrait-the-researcher-who-wants-to-teach-machines-to-see.html"
+  ],
+  "notes": "Verified 2026-11-11: no spectral researcher found; Halmstad vacancies page URL tried returned 404, so jobs platform and open posts NOT verified."
+ },
+ {
+  "id": "karolinska-institutet",
+  "fit": 1,
+  "fit_reason": "A second search found no KI spectral imaging group; the closest medical hyperspectral work found is at Lund.",
+  "labs": [],
+  "open_positions": [],
+  "sources": [
+   "https://ki.se/en/research/research-infrastructure-and-environments/core-facilities-for-research/imaging-and-x-ray-core-facilities"
+  ],
+  "notes": "Verified 2026-11-11 only that searches on ki.se returned no hyperspectral group (some individual authors appear in search results but were not opened). KI vacancies page URLs tried returned 404, so jobs platform and open posts NOT verified."
+ },
+ {
+  "id": "university-of-oulu",
+  "fit": 3,
+  "fit_reason": "The OPEM Biophotonics Group (Aliaksandr Bykau) develops polarization sensing and hyperspectral imaging for biomedicine and food, with hyperspectral skin imaging projects; that is one relevant group, though biomedical and not camera or filter hardware. Raised from 2.",
+  "labs": [
+   {
+    "name": "Dr.Sc. Aliaksandr Bykau (Adj. Assoc. Prof.)",
+    "lab": "Biophotonics Group, Optoelectronics and Measurement Techniques (OPEM) Unit, Faculty of ITEE",
+    "focus": "Verified on his Oulu page: leads the group since 2019; polarization sensing, hyperspectral imaging and optical tweezers for biomedicine, diagnostics, pharmacy, food. Project names (HyperCloud, MultiTrack, HyperStokes) come from a search summary of the unit project page, which returned 403",
+    "url": "https://www.oulu.fi/en/researchers/aliaksandr-bykau"
+   },
+   {
+    "name": "Center for Machine Vision and Signal Analysis (CMVS)",
+    "lab": "Machine Vision Group",
+    "focus": "First pass: affective computing, biometrics, biosignals; staff page 403, spectral imaging not listed",
+    "url": "https://www.oulu.fi/cmvs/"
+   }
+  ],
+  "gre_note": "UniOGS: English shown by IELTS Academic 6.5 (5.5 per section), TOEFL iBT 92 (20 writing), PTE 62, English-taught degree from a listed country, etc.",
+  "admissions_url": "https://www.oulu.fi/en/research/graduate-school/how-apply-doctoral-education",
+  "deadline_note": "Study-right applications go via Studyinfo (search UniOGS); committee meets monthly and applications must be in 14 days before a meeting. Funded posts are advertised individually.",
+  "jobs_url": "https://oulunyliopisto.varbi.com/en/",
+  "jobs_platform": "Varbi (oulunyliopisto.varbi.com)",
+  "salary": "Not stated on the admissions page; first-pass figure of EUR 2,600-2,900 per month is from an aggregator and is unverified",
+  "open_positions": [],
+  "sources": [
+   "https://oulunyliopisto.varbi.com/en/",
+   "https://www.oulu.fi/en/research/graduate-school/how-apply-doctoral-education",
+   "https://www.oulu.fi/en/researchers/aliaksandr-bykau"
+  ],
+  "notes": "Verified 2026-11-11: the Oulu Varbi list shows four doctoral posts (space physics, anthropology, educational technology, ecology and genetics), none spectral. Forest multimodal sensing project not found at Oulu in search. OPEM projects page and CMVS staff page returned 403."
+ }
+]

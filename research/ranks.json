@@ -1,0 +1,963 @@
+{
+ "Rochester Institute of Technology": {
+  "qs2027": "951-1000",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=20"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Rochester": {
+  "qs2027": "251",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Arizona": {
+  "qs2027": "313",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Central Florida": {
+  "qs2027": "731-740",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Harvard University": {
+  "qs2027": "5",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Massachusetts Institute of Technology": {
+  "qs2027": "1",
+  "qs2026": null,
+  "usnews_ee": "=1",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1",
+   "https://news.lavx.hu/article/mit-engineering-and-business-programs-dominate-u-s-news-rankings-for-2026-27"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "Boston University": {
+  "qs2027": "95",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Tufts University": {
+  "qs2027": "=338",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Northeastern University": {
+  "qs2027": "=385",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Dartmouth College": {
+  "qs2027": "=270",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Brown University": {
+  "qs2027": "67",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Yale University": {
+  "qs2027": "=16",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Massachusetts Amherst": {
+  "qs2027": "260",
+  "qs2026": null,
+  "usnews_ee": "45",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6",
+   "user-provided (task statement; also shorelight/search snippet)"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "University of Connecticut": {
+  "qs2027": "=463",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=10"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Stanford University": {
+  "qs2027": "=2",
+  "qs2026": null,
+  "usnews_ee": "=1",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1",
+   "https://news.lavx.hu/article/mit-engineering-and-business-programs-dominate-u-s-news-rankings-for-2026-27"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "University of California, Berkeley": {
+  "qs2027": "=20",
+  "qs2026": null,
+  "usnews_ee": "=1",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1",
+   "https://cdss.berkeley.edu/news/uc-berkeley-computer-and-electrical-engineering-computer-science-statistics-graduate-programs"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "California Institute of Technology": {
+  "qs2027": "7",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, Los Angeles": {
+  "qs2027": "49",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, San Diego": {
+  "qs2027": "=82",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, Santa Barbara": {
+  "qs2027": "173",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, Irvine": {
+  "qs2027": "=252",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, Davis": {
+  "qs2027": "137",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of California, Riverside": {
+  "qs2027": "=398",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Southern California": {
+  "qs2027": "153",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Washington": {
+  "qs2027": "94",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Oregon State University": {
+  "qs2027": "711-720",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Utah": {
+  "qs2027": "=533",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Arizona State University": {
+  "qs2027": "172",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Colorado Boulder": {
+  "qs2027": "=320",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Illinois Urbana-Champaign": {
+  "qs2027": "75",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Purdue University": {
+  "qs2027": "=100",
+  "qs2026": null,
+  "usnews_ee": "8",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3",
+   "https://engineering.purdue.edu/ECE/News/2026/purdue-ece-graduate-programs-rank-among-nations-top-10-in-us-news-2026"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "University of Michigan": {
+  "qs2027": "51",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Northwestern University": {
+  "qs2027": "=45",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Wisconsin-Madison": {
+  "qs2027": "=131",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Minnesota Twin Cities": {
+  "qs2027": "=255",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "The Ohio State University": {
+  "qs2027": "=201",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=5"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Washington University in St. Louis": {
+  "qs2027": "=162",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Notre Dame": {
+  "qs2027": "=300",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Michigan State University": {
+  "qs2027": "182",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Iowa State University": {
+  "qs2027": "=540",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Nebraska-Lincoln": {
+  "qs2027": "801-850",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=17"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Case Western Reserve University": {
+  "qs2027": "=326",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Illinois Chicago": {
+  "qs2027": "=370",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Princeton University": {
+  "qs2027": "27",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Columbia University": {
+  "qs2027": "=43",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Cornell University": {
+  "qs2027": "=16",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Pennsylvania": {
+  "qs2027": "15",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Carnegie Mellon University": {
+  "qs2027": "56",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Johns Hopkins University": {
+  "qs2027": "=20",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Maryland, College Park": {
+  "qs2027": "=252",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Delaware": {
+  "qs2027": "=575",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=12"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Pennsylvania State University": {
+  "qs2027": "=92",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Pittsburgh": {
+  "qs2027": "=279",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Rensselaer Polytechnic Institute": {
+  "qs2027": "=581",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=12"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Stony Brook University": {
+  "qs2027": "=468",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=10"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University at Buffalo": {
+  "qs2027": "=416",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=9"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "New York University": {
+  "qs2027": "59",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Rutgers University-New Brunswick": {
+  "qs2027": "=314",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Rice University": {
+  "qs2027": "122",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Duke University": {
+  "qs2027": "71",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Georgia Institute of Technology": {
+  "qs2027": "=142",
+  "qs2026": null,
+  "usnews_ee": "7",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=3",
+   "https://ece.gatech.edu/news/2026/04/ece-among-top-graduate-programs-2026-rankings"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "University of Texas at Austin": {
+  "qs2027": "73",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=2"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Texas A&M University": {
+  "qs2027": "169",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Florida": {
+  "qs2027": "=228",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=5"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of North Carolina at Charlotte": {
+  "qs2027": "1201-1400",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=28"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "North Carolina State University": {
+  "qs2027": "=320",
+  "qs2026": null,
+  "usnews_ee": "31",
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=7",
+   "user-provided (task statement)"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE from the cited page."
+ },
+ "Virginia Tech": {
+  "qs2027": "366",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=8"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Virginia": {
+  "qs2027": "268",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Vanderbilt University": {
+  "qs2027": "265",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=6"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Clemson University": {
+  "qs2027": "951-1000",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=20"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Texas at Dallas": {
+  "qs2027": "=686",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=14"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of North Carolina at Chapel Hill": {
+  "qs2027": "=158",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=4"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of New Mexico": {
+  "qs2027": "771-780",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Colorado State University": {
+  "qs2027": "=540",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Mississippi State University": {
+  "qs2027": "1001-1200",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=22"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Houston": {
+  "qs2027": "=551",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=12"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Lehigh University": {
+  "qs2027": "=670",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=14"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Drexel University": {
+  "qs2027": "771-780",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Stevens Institute of Technology": {
+  "qs2027": "=675",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=14"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "New Jersey Institute of Technology": {
+  "qs2027": "741-750",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Missouri": {
+  "qs2027": "721-730",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Kansas State University": {
+  "qs2027": "1001-1200",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=22"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Kentucky": {
+  "qs2027": "901-950",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=19"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Tennessee, Knoxville": {
+  "qs2027": "701-710",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of South Florida": {
+  "qs2027": "761-770",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Worcester Polytechnic Institute": {
+  "qs2027": "901-950",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=19"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Georgia": {
+  "qs2027": "536",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Auburn University": {
+  "qs2027": "851-900",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=18"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Louisiana State University": {
+  "qs2027": "901-950",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=19"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Florida State University": {
+  "qs2027": "=546",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "George Mason University": {
+  "qs2027": "1001-1200",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=21"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Syracuse University": {
+  "qs2027": "731-740",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=15"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Texas Tech University": {
+  "qs2027": "761-770",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Utah State University": {
+  "qs2027": "1201-1400",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=28"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Arkansas": {
+  "qs2027": "1201-1400",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=28"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Oklahoma State University": {
+  "qs2027": "901-950",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=19"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Iowa": {
+  "qs2027": "=597",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=12"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Florida International University": {
+  "qs2027": "=659",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=14"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Oklahoma": {
+  "qs2027": "771-780",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=16"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Boston College": {
+  "qs2027": "=549",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=11"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Wayne State University": {
+  "qs2027": "801-850",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=18"
+  ],
+  "notes": "QS 2027 from xuanxiao.org full table (page text extracted). US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Massachusetts Lowell": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1.. 31 (all pages scanned)"
+  ],
+  "notes": "Not found in any of the 31 pages of the xuanxiao.org QS 2027 list (1,504 entries); NR inferred from absence, page text was machine-summarized. US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Dayton": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1.. 31 (all pages scanned)"
+  ],
+  "notes": "Not found in any of the 31 pages of the xuanxiao.org QS 2027 list (1,504 entries); NR inferred from absence, page text was machine-summarized. US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "University of Alabama in Huntsville": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1.. 31 (all pages scanned)"
+  ],
+  "notes": "Not found in any of the 31 pages of the xuanxiao.org QS 2027 list (1,504 entries); NR inferred from absence, page text was machine-summarized. US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "Montana State University": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1.. 31 (all pages scanned)"
+  ],
+  "notes": "Not found in any of the 31 pages of the xuanxiao.org QS 2027 list (1,504 entries); NR inferred from absence, page text was machine-summarized. US News EE grad rank not found (usnews.com timed out; no full list located)."
+ },
+ "South Dakota State University": {
+  "qs2027": "NR",
+  "qs2026": null,
+  "usnews_ee": null,
+  "sources": [
+   "https://xuanxiao.org/rankings/qs/world-university-rankings?page=1.. 31 (all pages scanned)"
+  ],
+  "notes": "Not found in any of the 31 pages of the xuanxiao.org QS 2027 list (1,504 entries); NR inferred from absence, page text was machine-summarized. US News EE grad rank not found (usnews.com timed out; no full list located)."
+ }
+}

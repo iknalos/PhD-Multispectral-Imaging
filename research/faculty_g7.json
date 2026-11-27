@@ -1,0 +1,806 @@
+{
+ "university-of-wisconsin-madison": {
+  "university": "University of Wisconsin-Madison",
+  "faculty": [
+   {
+    "name": "Zongfu Yu",
+    "title": "Grainger Professor, Electrical and Computer Engineering",
+    "lab": "Photonics Lab",
+    "focus": "Hyperspectral imaging, on-chip spectral sensors and nanophotonic visual sensors for machines",
+    "relevance": "core",
+    "lab_url": "https://photonics.engr.wisc.edu/",
+    "profile_url": "https://engineering.wisc.edu/directory/profile/zongfu-yu/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Mikhail Kats",
+    "title": "Professor, Electrical and Computer Engineering",
+    "lab": "Kats Group",
+    "focus": "Optical and thermal photonics, metasurfaces, infrared and spectral sensing",
+    "relevance": "core",
+    "lab_url": "https://katsgroup.ece.wisc.edu/",
+    "profile_url": "https://engineering.wisc.edu/directory/profile/mikhail-kats",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": "https://katsgroup.ece.wisc.edu/publications"
+   },
+   {
+    "name": "Mohit Gupta",
+    "title": "Associate Professor, Electrical and Computer Engineering (courtesy Computer Sciences)",
+    "lab": null,
+    "focus": "Computational imaging, single-photon cameras, 3D imaging and computer vision",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://directory.engr.wisc.edu/ece/Faculty/Gupta_Mohit",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Andreas Velten",
+    "title": "Associate Professor, Biostatistics and Medical Informatics; Electrical and Computer Engineering",
+    "lab": "Computational Optics Group",
+    "focus": "Computational optics, time-resolved and non-line-of-sight imaging",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://directory.engr.wisc.edu/ece/Faculty/Velten_Andreas",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Yu on leave 2025-26 but still faculty. No Scholar IDs confirmed. Gupta/Velten lab URLs not verified."
+ },
+ "cornell-university": {
+  "university": "Cornell University",
+  "faculty": [
+   {
+    "name": "Kristina Monakhova",
+    "title": "Assistant Professor, Computer Science",
+    "lab": "Computational Imaging Lab @ Cornell",
+    "focus": "Computational imaging, joint optics and algorithm design, physics-informed machine learning",
+    "relevance": "core",
+    "lab_url": "https://monakhova.github.io/",
+    "profile_url": "https://www.cs.cornell.edu/people/kristina-monakhova",
+    "scholar_url": "https://scholar.google.com/citations?user=X71o1ykAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Francesco Monticone",
+    "title": "Associate Professor, Electrical and Computer Engineering",
+    "lab": "Monticone Group",
+    "focus": "Metasurfaces, nonlocal flat optics, theoretical nanophotonics and electromagnetics",
+    "relevance": "core",
+    "lab_url": "https://monticone.ece.cornell.edu/",
+    "profile_url": "https://www.engineering.cornell.edu/people/francesco-monticone",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Alyosha Molnar",
+    "title": "Professor, Electrical and Computer Engineering",
+    "lab": "Molnar Group",
+    "focus": "CMOS image sensors, angle-sensitive pixels, lensless computational imaging",
+    "relevance": "core",
+    "lab_url": "https://molnargroup.ece.cornell.edu/",
+    "profile_url": "https://ece.cornell.edu/faculty-directory/alyosha-christopher-molnar",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Gennady Shvets",
+    "title": "Professor, Applied and Engineering Physics",
+    "lab": "Shvets Group",
+    "focus": "Plasmonic metasurfaces and nanophotonics for infrared sensing and spectroscopy",
+    "relevance": "core",
+    "lab_url": "https://shvets.aep.cornell.edu/",
+    "profile_url": "https://www.duffield.cornell.edu/people/gennady-shvets/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Only Monakhova Scholar link seen (via mirror page). Molnar title not rechecked."
+ },
+ "purdue-university": {
+  "university": "Purdue University",
+  "faculty": [
+   {
+    "name": "Stanley Chan",
+    "title": "Professor, Electrical and Computer Engineering",
+    "lab": "Intelligent Imaging Lab (i2Lab)",
+    "focus": "Computational imaging, meta-optics cameras, image restoration, imaging in low light",
+    "relevance": "core",
+    "lab_url": "https://engineering.purdue.edu/ChanGroup/",
+    "profile_url": "https://engineering.purdue.edu/ChanGroup/index.html",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Zubin Jacob",
+    "title": "Elmore Professor, Electrical and Computer Engineering",
+    "lab": "Jacob Group",
+    "focus": "Meta-optical thermal imaging with spectral and polarization information, quantum photonics",
+    "relevance": "core",
+    "lab_url": "https://electrodynamics.org",
+    "profile_url": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=125866",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Young L. Kim",
+    "title": "Professor, Biomedical Engineering",
+    "lab": null,
+    "focus": "Smartphone hyperspectral imaging recovered from ordinary photos for health applications",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://engineering.purdue.edu/BME/People/ptProfile?resource_id=34622",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Jian Jin",
+    "title": "Associate Professor, Agricultural and Biological Engineering",
+    "lab": "ABE Plant Sensor Lab (LeafSpec)",
+    "focus": "Hyperspectral leaf imaging and plant stress and nitrogen phenotyping",
+    "relevance": "core",
+    "lab_url": "https://engineering.purdue.edu/ABEPlantSensorLab/",
+    "profile_url": "https://engineering.purdue.edu/ABEPlantSensorLab/people",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "No Scholar IDs seen. Chan profile_url is lab page; Jin profile_url is lab people page; Jin rank varies by source; Kim title varies."
+ },
+ "tampere-university": {
+  "university": "Tampere University",
+  "faculty": [
+   {
+    "name": "Sergey Kruk",
+    "title": "Assistant Professor, Physics (Photonics)",
+    "lab": "MetaPhotonics group",
+    "focus": "Metasurfaces for flat lenses, holograms, nonlinear and nanoscale light control",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://projects.tuni.fi/futurechips/supervisors/sergey-kruk/",
+    "scholar_url": null,
+    "orcid": "0000-0003-0624-4033",
+    "pubs_url": "https://researchportal.tuni.fi/en/persons/sergey-kruk/"
+   },
+   {
+    "name": "Karen Egiazarian",
+    "title": "Professor, Signal Processing",
+    "lab": "Computational Imaging Group",
+    "focus": "Computational imaging, image denoising, compressed sensing, phase and wavefield imaging",
+    "relevance": "core",
+    "lab_url": "https://webpages.tuni.fi/imaging/",
+    "profile_url": "https://webpages.tuni.fi/imaging/",
+    "scholar_url": "https://scholar.google.com/citations?user=PzvGG50AAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Alessandro Foi",
+    "title": "Professor, Signal Processing",
+    "lab": "Imaging Research Platform / Signal Processing",
+    "focus": "Image noise modelling, denoising, restoration and reconstruction for cameras",
+    "relevance": "core",
+    "lab_url": "https://webpages.tuni.fi/foi/",
+    "profile_url": "https://tuni.fi/fi/ihmiset/alessandro-foi",
+    "scholar_url": "https://scholar.google.com/citations?user=zBmF3ZAAAAAJ",
+    "orcid": "0000-0001-8228-3187",
+    "pubs_url": "https://webpages.tuni.fi/foi/publications.html"
+   },
+   {
+    "name": "Atanas Gotchev",
+    "title": "Professor, Signal Processing",
+    "lab": "3D Media Group / CIVIT",
+    "focus": "Light-field imaging, 3D visual capture and immersive imaging systems",
+    "relevance": "adjacent",
+    "lab_url": "https://research.tuni.fi/3dmedia/",
+    "profile_url": "https://www.tuni.fi/en/atanas-gotchev",
+    "scholar_url": "https://scholar.google.com/citations?user=quqBZjUAAAAJ",
+    "orcid": "0000-0003-2320-1000",
+    "pubs_url": null
+   }
+  ],
+  "notes": "Caglayan dropped: moved to TU/e (Aug 2024). Kruk joined recently (2026 per earlier note), page lists him at Tampere. No spectral-imaging specialist found; Egiazarian profile_url is the group page (official tuni profile not fetched). Kruk has no Scholar link."
+ },
+ "sintef": {
+  "university": "SINTEF",
+  "faculty": [
+   {
+    "name": "Marion O. Farrell",
+    "title": "Research Manager, SINTEF Digital, Smart Sensors and Microsystems",
+    "lab": "Applied Optics Research Group",
+    "focus": "Optical measurement systems, spectroscopy and multispectral imaging for industrial inspection",
+    "relevance": "core",
+    "lab_url": "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/",
+    "profile_url": "https://www.sintef.no/en/all-employees/employee/marion.ofarrell/",
+    "scholar_url": null,
+    "orcid": "0000-0002-3286-1281",
+    "pubs_url": null
+   },
+   {
+    "name": "Grégory Bouquet",
+    "title": "Senior Research Scientist, SINTEF Digital, Smart Sensors and Microsystems",
+    "lab": "Applied Optics Research Group",
+    "focus": "Spectral and range-gated imaging, MEMS optics, spectroscopy and computational microscopy",
+    "relevance": "core",
+    "lab_url": "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/",
+    "profile_url": "https://www.sintef.no/en/all-employees/employee/gregory.bouquet/",
+    "scholar_url": null,
+    "orcid": "0000-0002-3175-3502",
+    "pubs_url": null
+   },
+   {
+    "name": "Jens T. Thielemann",
+    "title": "Senior Research Scientist, SINTEF Digital, Smart Sensors and Microsystems",
+    "lab": "Applied Optics Research Group",
+    "focus": "Optical 3D cameras, lidar and time-of-flight imaging, computer vision for harsh scenes",
+    "relevance": "adjacent",
+    "lab_url": "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/",
+    "profile_url": "https://www.sintef.no/en/all-employees/employee/jens.t.thielemann/",
+    "scholar_url": null,
+    "orcid": "0000-0003-4019-173X",
+    "pubs_url": null
+   },
+   {
+    "name": "Karl Henrik Haugholt",
+    "title": "Senior Research Scientist, SINTEF Digital, Smart Sensors and Microsystems",
+    "lab": "Applied Optics Research Group",
+    "focus": "Optical instrumentation, range-gated and flash lidar imaging, underwater 3D imaging",
+    "relevance": "adjacent",
+    "lab_url": "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/",
+    "profile_url": "https://www.sintef.no/en/all-employees/employee/karl.h.haugholt/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "SINTEF is not a university; no Scholar links listed on staff pages. Only 2 core people (hyperspectral focus not stated explicitly on staff pages). Farrell is Research Manager, not a senior scientist title."
+ },
+ "brown-university": {
+  "university": "Brown University",
+  "faculty": [
+   {
+    "name": "Jimmy Xu",
+    "title": "Charles C. Tillinghast Jr. University Professor of Engineering and Physics",
+    "lab": "Laboratory for Emerging Technologies",
+    "focus": "Hyperspectral quantum imaging platform, nanophotonics and metamaterials",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://engineering.brown.edu/people/jimmy-xu",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Domenico Pacifici",
+    "title": "Associate Professor of Engineering and Physics",
+    "lab": "Pacifici Lab",
+    "focus": "Plasmonic and nanophotonic devices, spectral filters and optical sensing",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://engineering.brown.edu/people/domenico-pacifici",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "James Tompkin",
+    "title": "Associate Professor, Computer Science",
+    "lab": "Brown Visual Computing",
+    "focus": "Computational photography, computer vision and 3D reconstruction from cameras",
+    "relevance": "core",
+    "lab_url": "https://visual.cs.brown.edu/",
+    "profile_url": "https://visual.cs.brown.edu/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Kimani Toussaint",
+    "title": "Thomas J. Watson Sr. Professor of Science; Senior Associate Dean for Research",
+    "lab": "PROBE Lab",
+    "focus": "Optical imaging with polarization and nanophotonic structures, computational microscopy",
+    "relevance": "adjacent",
+    "lab_url": "https://sites.brown.edu/probelab/",
+    "profile_url": "https://engineering.brown.edu/people/kimani-toussaint",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "No Scholar IDs found. Tompkin profile_url is lab page (CS directory page not fetched). Xu focus from earlier pass (hyperspectral quantum imaging), not re-verified; Xu title from engineering directory. Brown has few core spectral imaging faculty."
+ },
+ "georgia-institute-of-technology": {
+  "university": "Georgia Institute of Technology",
+  "faculty": [
+   {
+    "name": "Saibal Mukhopadhyay",
+    "title": "Joseph M. Pettit Professor, School of Electrical and Computer Engineering",
+    "lab": "CogniSense (Center on Cognitive Multispectral Sensors)",
+    "focus": "Director of a center building low-power multispectral sensors and sensing electronics",
+    "relevance": "core",
+    "lab_url": "https://sites.gatech.edu/cognisensecenter/",
+    "profile_url": "https://ece.gatech.edu/directory/saibal-mukhopadhyay",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Justin Romberg",
+    "title": "Professor, School of Electrical and Computer Engineering",
+    "lab": null,
+    "focus": "Computational imaging, signal processing and sparse recovery; leads CogniSense feature-extraction theme",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://ece.gatech.edu/directory/justin-romberg",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Ali Adibi",
+    "title": "Professor, School of Electrical and Computer Engineering",
+    "lab": "Photonics Research Group",
+    "focus": "Reconfigurable phase-change metasurfaces, nanophotonic sensing and imaging devices",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://ece.gatech.edu/directory/ali-adibi",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Haonan Lin",
+    "title": "Assistant Professor, Coulter Department of Biomedical Engineering",
+    "lab": "Computational Chemical Imaging Lab",
+    "focus": "Computational vibrational chemical imaging and hyperspectral image reconstruction",
+    "relevance": "adjacent",
+    "lab_url": "https://www.gtlinlab.com/",
+    "profile_url": "https://bme.gatech.edu/node/1947",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "ece.gatech.edu pages could not be fetched (certificate rejected), so Mukhopadhyay/Romberg/Adibi profile URLs follow the site pattern and were not opened; their roles are from search results and the CogniSense team page. No Scholar IDs. Web search budget ran out after this university."
+ },
+ "university-of-gothenburg": {
+  "university": "University of Gothenburg",
+  "faculty": [
+   {
+    "name": "Heather Reese",
+    "title": "Senior Lecturer and Deputy Head, Department of Earth Sciences",
+    "lab": "Remote Sensing and GIS, Earth Sciences",
+    "focus": "Arctic remote sensing with satellite optical data, LiDAR, drones and thermal imaging",
+    "relevance": "adjacent",
+    "lab_url": "https://heathermreese.com",
+    "profile_url": "https://www.gu.se/en/about/find-staff/heatherreese",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Jakob Assmann",
+    "title": "Associate Senior Lecturer, Department of Earth Sciences",
+    "lab": null,
+    "focus": "Arctic tundra change using field data, spatial ecology and remote sensing",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://www.gu.se/en/about/find-staff/jakobassmann",
+    "scholar_url": "https://scholar.google.com/citations?user=pO9J3AEAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Giovanni Volpe",
+    "title": "Professor, Department of Physics",
+    "lab": "Soft Matter Lab",
+    "focus": "Deep learning for microscopy, optical tweezers, nanophotonic sensing and active matter",
+    "relevance": "adjacent",
+    "lab_url": "http://softmatterlab.org/",
+    "profile_url": "https://www.gu.se/en/about/find-staff/giovannivolpe",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Dag Hanstorp",
+    "title": "Professor, Department of Physics",
+    "lab": null,
+    "focus": "Laser spectroscopy of negative ions, optically levitated droplets, laser physics",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://www.gu.se/en/about/find-staff/daghanstorp",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "No core spectral-imaging faculty found at Gothenburg. Reese and Assmann hold lecturer ranks (senior lecturer / associate senior lecturer), not professor; Reese page mentions Sentinel-2/Landsat/LiDAR, hyperspectral EnMAP project only from earlier pass. Hanstorp is a weak fit. Web search budget ran out."
+ },
+ "dartmouth-college": {
+  "university": "Dartmouth College",
+  "faculty": [
+   {
+    "name": "Eric Fossum",
+    "title": "John H. Krehbiel Sr. Professor for Emerging Technologies, Thayer School of Engineering",
+    "lab": null,
+    "focus": "CMOS and Quanta Image Sensors, photon-counting and low-light imaging",
+    "relevance": "core",
+    "lab_url": "http://ericfossum.com/",
+    "profile_url": "https://engineering.dartmouth.edu/community/faculty/eric-fossum",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Keith Paulsen",
+    "title": "MacLean Professor of Engineering, Thayer School of Engineering",
+    "lab": "Paulsen Lab (Dartmouth Medical Physics and Imaging Labs)",
+    "focus": "Optical, fluorescence and near-infrared medical imaging for surgical guidance",
+    "relevance": "adjacent",
+    "lab_url": "https://sites.dartmouth.edu/mpi/",
+    "profile_url": "https://engineering.dartmouth.edu/community/faculty/keith-paulsen",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Scott Davis",
+    "title": "Associate Professor of Engineering, Thayer School of Engineering",
+    "lab": "Dartmouth Medical Physics and Imaging Labs",
+    "focus": "Fluorescence and near-infrared optical molecular imaging systems and algorithms for cancer",
+    "relevance": "adjacent",
+    "lab_url": "https://sites.dartmouth.edu/mpi/",
+    "profile_url": "https://engineering.dartmouth.edu/community/faculty/scott-davis",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Jifeng Liu",
+    "title": "Professor of Engineering, Thayer School of Engineering",
+    "lab": "Liu Research Group",
+    "focus": "Infrared and UV photodetectors, nanophotonics and optoelectronic materials",
+    "relevance": "adjacent",
+    "lab_url": "https://sites.dartmouth.edu/liu-research-group/",
+    "profile_url": "https://engineering.dartmouth.edu/community/faculty/jifeng-liu",
+    "scholar_url": "https://scholar.google.com/citations?user=6jvPkzUAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Only one core person (Fossum, image sensors). Paulsen page does not mention hyperspectral imaging explicitly (earlier pass did), so marked adjacent. Fossum, Davis, Liu profile URLs opened and confirmed."
+ },
+ "northeastern-university": {
+  "university": "Northeastern University",
+  "faculty": [
+   {
+    "name": "Charles DiMarzio",
+    "title": "Associate Professor, Electrical and Computer Engineering",
+    "lab": "Optical Science Laboratory",
+    "focus": "Hyperspectral and multimodal optical imaging, microscopy, diffuse optical tomography, remote sensing",
+    "relevance": "core",
+    "lab_url": "https://ece.northeastern.edu/groups/osl/index.html",
+    "profile_url": "https://coe.northeastern.edu/people/dimarzio-charles/",
+    "scholar_url": "https://scholar.google.com/citations?user=7GaX_AgAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Yongmin Liu",
+    "title": "Professor, Mechanical and Industrial Engineering and Electrical and Computer Engineering",
+    "lab": "Yongmin Liu Research Group",
+    "focus": "Metasurfaces, plasmonics and nano-optics for super-resolution imaging and sensing",
+    "relevance": "core",
+    "lab_url": "https://ymllab.sites.northeastern.edu/",
+    "profile_url": "https://coe.northeastern.edu/people/liu-yongmin/",
+    "scholar_url": "https://scholar.google.com/citations?user=dHuCYVUAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Swastik Kar",
+    "title": "Associate Professor, Physics; Deputy Director, Quantum Materials and Sensing Institute",
+    "lab": null,
+    "focus": "2D-material optical and radiation sensors, including stacked-film colour identification filters",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://coe.northeastern.edu/people/kar-swastik/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Octavia Camps",
+    "title": "Professor, Electrical and Computer Engineering",
+    "lab": "Physical AI Research (PAIR) Initiative",
+    "focus": "Computer vision, image processing and machine learning for video analysis",
+    "relevance": "adjacent",
+    "lab_url": "https://pair.sites.northeastern.edu/",
+    "profile_url": "https://coe.northeastern.edu/people/camps-octavia/",
+    "scholar_url": "https://scholar.google.com/citations?user=htt9T1AAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Only two core people. Scholar IDs for DiMarzio, Liu, Camps are from their official Northeastern profile pages. Kar has no Scholar link; his fit is inferred from patents, page text was partly collapsed. DiMarzio page does not state emeritus status."
+ },
+ "norwegian-university-of-life-sciences": {
+  "university": "Norwegian University of Life Sciences",
+  "faculty": [
+   {
+    "name": "Ingunn Burud",
+    "title": "Professor and Dean, Faculty of Science and Technology",
+    "lab": null,
+    "focus": "Hyperspectral imaging and image analysis for solar cells, wood surfaces and urban microclimate",
+    "relevance": "core",
+    "lab_url": "https://susoltech.no",
+    "profile_url": "https://nmbu.no/en/about/employees/ingunn-burud",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Kristian Hovde Liland",
+    "title": "Professor, Faculty of Science and Technology",
+    "lab": null,
+    "focus": "Multivariate analysis and machine learning for spectroscopy and hyperspectral imaging data",
+    "relevance": "core",
+    "lab_url": "https://khliland.no",
+    "profile_url": "https://nmbu.no/en/about/employees/kristian-hovde-liland",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Cecilia Marie Futsæther",
+    "title": "Professor, Department of Physics",
+    "lab": null,
+    "focus": "Deep learning and multivariate image analysis for medical images",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://nmbu.no/en/about/employees/cecilia-marie-futsaether",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Terje Gobakken",
+    "title": "Professor, Forestry and Renewable Energy",
+    "lab": null,
+    "focus": "Forest inventory and biodiversity mapping from above using remote sensing",
+    "relevance": "adjacent",
+    "lab_url": "https://forestinventory.no",
+    "profile_url": "https://nmbu.no/en/about/employees/terje-gobakken",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Only two core people. No Scholar IDs seen (Liland page links one but URL not exposed). Burud and Liland titles from official pages (Burud is also Dean). Gobakken research summary inferred from project titles."
+ },
+ "university-of-arkansas": {
+  "university": "University of Arkansas",
+  "faculty": [
+   {
+    "name": "Junliang Dong",
+    "title": "Assistant Professor, Electrical Engineering and Computer Science",
+    "lab": "Intelligent Terahertz Laboratory (iTHz-Lab)",
+    "focus": "Computational terahertz imaging with optics and algorithm co-design, THz sensing",
+    "relevance": "core",
+    "lab_url": "https://jd-terahertz.netlify.app/",
+    "profile_url": "https://jd-terahertz.netlify.app/",
+    "scholar_url": "https://scholar.google.com/citations?user=AKR48hoAAAAJ",
+    "orcid": "0000-0003-3109-185X",
+    "pubs_url": null
+   },
+   {
+    "name": "Magda El-Shenawee",
+    "title": "Professor, Electrical Engineering",
+    "lab": "Terahertz Imaging and Spectroscopy Lab",
+    "focus": "Pulsed terahertz spectroscopy and imaging, including breast tumor margin detection",
+    "relevance": "core",
+    "lab_url": "https://terahertz.uark.edu/",
+    "profile_url": "https://terahertz.uark.edu/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": "https://terahertz.uark.edu/publications/"
+   },
+   {
+    "name": "Omar Manasreh",
+    "title": "Professor, Electrical Engineering",
+    "lab": "Optoelectronics Research Lab",
+    "focus": "Infrared and long-wavelength infrared detectors from semiconductor quantum structures",
+    "relevance": "adjacent",
+    "lab_url": "https://optoelectronics.uark.edu/",
+    "profile_url": "https://optoelectronics.uark.edu/biography/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": "https://optoelectronics.uark.edu/publications/"
+   },
+   {
+    "name": "Greg Salamo",
+    "title": "Distinguished Professor of Physics",
+    "lab": null,
+    "focus": "Semiconductor nanostructures and photonic materials; collaborator on terahertz imaging",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://physics.uark.edu/directory/index/uid/salamo/name/Gregory+Salamo/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "No spectral/hyperspectral imaging specialist found; terahertz imaging is the closest. Official uark.edu directory pages failed (certificate rejected), so El-Shenawee and Dong profile_url point to lab pages. Salamo fit inferred from co-investigator listing; research not read on his own page."
+ },
+ "kth-royal-institute-of-technology": {
+  "university": "KTH Royal Institute of Technology",
+  "faculty": [
+   {
+    "name": "Ilja Sychugov",
+    "title": "Professor, Applied Physics",
+    "lab": "Bio-Opto-Nano Physics",
+    "focus": "Nanophotonics, nanofabrication and optical properties of semiconductor nanostructures",
+    "relevance": "adjacent",
+    "lab_url": "https://www.kth.se/directory/s/sk/sks",
+    "profile_url": "https://www.kth.se/profile/ilyas/",
+    "scholar_url": "https://scholar.google.com/citations?user=F2Ws0aQAAAAJ",
+    "orcid": "0000-0003-2562-0540",
+    "pubs_url": null
+   },
+   {
+    "name": "Yifang Ban",
+    "title": "Professor, Division of Geoinformatics",
+    "lab": "Geoinformatics group",
+    "focus": "AI-driven Earth observation and urban and environmental mapping from satellite data",
+    "relevance": "adjacent",
+    "lab_url": "https://www.kth.se/directory/a/ag/agf",
+    "profile_url": "https://www.kth.se/profile/yifang?l=en",
+    "scholar_url": "https://scholar.google.com/citations?user=E7dz2H4AAAAJ",
+    "orcid": "0000-0003-1369-3216",
+    "pubs_url": null
+   },
+   {
+    "name": "Hjalmar Brismar",
+    "title": "Professor, Biophysics",
+    "lab": "Biophysics group",
+    "focus": "Super-resolution and fast volume microscopy methods, cell biophysics",
+    "relevance": "adjacent",
+    "lab_url": "https://www.aphys.kth.se/biophysics",
+    "profile_url": "https://www.kth.se/profile/brismar",
+    "scholar_url": null,
+    "orcid": "0000-0003-0578-4003",
+    "pubs_url": null
+   },
+   {
+    "name": "Hedvig Kjellström",
+    "title": "Professor, Robotics, Perception and Learning",
+    "lab": "Robotics, Perception and Learning (RPL)",
+    "focus": "Computer vision for modelling behaviour of humans and animals",
+    "relevance": "adjacent",
+    "lab_url": "https://www.kth.se/rpl/",
+    "profile_url": "https://www.kth.se/profile/hedvig",
+    "scholar_url": "https://scholar.google.com/citations?user=wr3CtKAAAAAJ",
+    "orcid": "0000-0002-5750-9655",
+    "pubs_url": null
+   }
+  ],
+  "notes": "No core spectral/computational-imaging faculty found at KTH; all four are adjacent. Brismar Scholar link on his page looked malformed, so left null. Search budget ran out, so no wider KTH scan (e.g. photonics/metasurface groups)."
+ },
+ "case-western-reserve-university": {
+  "university": "Case Western Reserve University",
+  "faculty": [
+   {
+    "name": "Andrew Rollins",
+    "title": "Leonard Case Jr. Professor of Engineering, Biomedical Engineering",
+    "lab": null,
+    "focus": "Optical coherence tomography and biomedical optical imaging for heart and cancer",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://case.edu/engineering/about/faculty-and-staff-directory/andrew-rollins",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": "http://www.ncbi.nlm.nih.gov/sites/myncbi/andrew.rollins.1/bibliography/42969738/public/"
+   },
+   {
+    "name": "David L. Wilson",
+    "title": "Robert J. Herbold Professor of Biomedical Engineering and Radiology",
+    "lab": "Biomedical Imaging Laboratory (BMIL)",
+    "focus": "Biomedical image analysis, 3D colour and fluorescence cryo-imaging systems",
+    "relevance": "adjacent",
+    "lab_url": "https://case.edu/bme/research/labs/biomedical-imaging-laboratory-bmil",
+    "profile_url": "https://case.edu/engineering/about/faculty-and-staff-directory/david-l-wilson",
+    "scholar_url": "https://scholar.google.com/citations?user=06_cmxYAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Gourav Datta",
+    "title": "Assistant Professor, Electrical, Computer, and Systems Engineering",
+    "lab": null,
+    "focus": "In-sensor computing, energy-efficient computer vision and embedded machine learning",
+    "relevance": "adjacent",
+    "lab_url": "https://godatta.github.io/",
+    "profile_url": "https://case.edu/engineering/about/faculty-and-staff-directory/gourav-datta",
+    "scholar_url": "https://scholar.google.com/citations?user=T1ko4ScAAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Maryse Lapierre-Landry",
+    "title": "Research Assistant Professor, Biomedical Engineering",
+    "lab": null,
+    "focus": "Image processing and machine learning for 3D microscopy and OCT datasets",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://case.edu/engineering/about/faculty-and-staff-directory/maryse-lapierre-landry",
+    "scholar_url": "https://scholar.google.com/citations?user=iOGX9b8AAAAJ",
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "No core spectral imaging or metasurface faculty found in the ECSE and BME directories; all four are adjacent. Lapierre-Landry is a research assistant professor. Scholar links come from the CWRU profile pages. Physics-department optics faculty not checked."
+ },
+ "iowa-state-university": {
+  "university": "Iowa State University",
+  "faculty": [
+   {
+    "name": "Meng Lu",
+    "title": "Associate Professor, Electrical and Computer Engineering",
+    "lab": null,
+    "focus": "Nanophotonic and plasmonic sensors and imaging for biosensing (from general knowledge, not on page)",
+    "relevance": "adjacent",
+    "lab_url": null,
+    "profile_url": "https://faculty.sites.iastate.edu/menglu/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   }
+  ],
+  "notes": "Only 1 verified person. iastate.edu directory pages block automated fetch and web search budget ran out. Meng Lu rank and Coover Hall office confirmed on his page, but research focus text is from general knowledge, not the page. Cheng Huang (ECpE, CogniSense member, from CogniSense team page) not listed: no official profile URL or title verified."
+ },
+ "drexel-university": {
+  "university": "Drexel University",
+  "faculty": [
+   {
+    "name": "Adam Fontecchio",
+    "title": "Professor, Electrical and Computer Engineering; Director, CASTLE",
+    "lab": "NanoPhotonics+ Lab",
+    "focus": "Electro-optics, liquid crystals, holography, colour filtration and remote sensing",
+    "relevance": "core",
+    "lab_url": null,
+    "profile_url": "https://drexel.edu/engineering/about/faculty-staff/F/fontecchio-adam/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": null
+   },
+   {
+    "name": "Bahram Nabet",
+    "title": "Professor, Electrical and Computer Engineering",
+    "lab": "Nanophotonics and Plasmonics Lab",
+    "focus": "Photodetectors, plasmonic and nanophotonic optoelectronic devices",
+    "relevance": "adjacent",
+    "lab_url": "https://research.coe.drexel.edu/ece/npl/",
+    "profile_url": "https://drexel.edu/engineering/about/faculty-staff/N/nabet-bahram/",
+    "scholar_url": null,
+    "orcid": null,
+    "pubs_url": "https://research.coe.drexel.edu/ece/npl/publications/"
+   }
+  ],
+  "notes": "Only 2 people confirmed; Drexel faculty directory would not load and web search budget ran out. Fontecchio listed core because of colour filtration (spectral filters); fit is modest. Kambiz Pourrezaei (BME, NIR imaging) page seen but may be stale, so not listed."
+ }
+}

@@ -1,0 +1,687 @@
+[
+ {
+  "id": "norwegian-university-of-science-and-technology",
+  "university": "Norwegian University of Science and Technology",
+  "city": "Trondheim",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD programme in Computer Science (Colourlab, Gjøvik) or in Electronic Systems / Engineering Cybernetics (SmallSat Lab, Trondheim)",
+  "alt_programs": "Other NTNU PhD programmes depending on host department",
+  "labs": [
+   {
+    "name": "Prof. Jon Yngve Hardeberg",
+    "lab": "Colourlab, Dept of Computer Science, Gjøvik",
+    "focus": "Multispectral colour imaging, colorimetric device characterization, cultural heritage and medical imaging",
+    "url": "https://www.ntnu.edu/employees/jon.hardeberg"
+   },
+   {
+    "name": "Assoc. Prof. Milica Orlandic",
+    "lab": "NTNU SmallSat Lab / Dept of Electronic Systems",
+    "focus": "Hyperspectral remote sensing, HYPSO CubeSat missions, onboard processing and compression, classification",
+    "url": "https://www.ntnu.edu/employees/milica.orlandic"
+   },
+   {
+    "name": "Prof. Tor Arne Johansen",
+    "lab": "NTNU SmallSat Lab",
+    "focus": "Runs HYPSO-1 and HYPSO-2 hyperspectral ocean-colour satellites (lab page lists name and title only)",
+    "url": "https://www.ntnu.edu/ie/smallsat"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: PhD research fellow posts advertised individually on Jobbnorge. One matching call (CAPTURE multispectral capsule endoscopy) has a deadline of 2026-11-19, seen via karrierestart.no mirror and search summaries; the official Jobbnorge page was not read.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 5,
+  "fit_reason": "Colourlab works on multispectral colour imaging and has a live multispectral-imaging PhD call; SmallSat Lab builds hyperspectral cubesat payloads.",
+  "admissions_url": "https://www.ntnu.edu/phd",
+  "jobs_url": "https://www.ntnu.edu/vacancies",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [
+   {
+    "title": "PhD Candidate in Multispectral Wireless Capsule Endoscopy (CAPTURE MSCA Doctoral Network, Colourlab, Gjøvik)",
+    "url": "https://karrierestart.no/ledig-stilling/3032531",
+    "deadline": "2026-11-19",
+    "note": "36 months, expected start 1 Aug 2027, conditional on external funding; focus on optimal spectral bands for pathologies and efficient spectral imaging design; builds an emulated capsule. Deadline taken from a job-board mirror (page returned 403 to me, details via search summaries); confirm on Jobbnorge. MSCA doctoral network, so mobility rules may apply (not verified). Confirmed by search 2026-11-11: deadline 19.11.2026, start 2027-08-01, 36 months, conditional on EU funding; CAPTURE recruits 15 doctoral candidates across 14 partners, coordinated by NTNU Colourlab. Karrierestart blocks scripts but opens in a browser."
+   },
+   {
+    "title": "PhD Candidate, Colour Correction and Visualisation for Wireless Capsule Endoscopy (CAPTURE, Colourlab Gjovik)",
+    "url": "https://karrierestart.no/ledig-stilling/3032120",
+    "deadline": null,
+    "note": "Same EU CAPTURE doctoral network; colour correction, contrast enhancement and consistent visualisation of capsule images; immediate leader is the Colourlab unit leader. Deadline not confirmed, the sister posts close 2026-11-19, so treat it as the same until checked."
+   },
+   {
+    "title": "PhD Candidate, Explainable AI for Wireless Capsule Endoscopy (CAPTURE, Colourlab Gjovik)",
+    "url": "https://karrierestart.no/ledig-stilling/3031910",
+    "deadline": "2026-11-19",
+    "note": "CAPTURE network; XAI for automated diagnostic decisions; 36 months from 2027-08-01; secondments to Robert Gordon University and TU Darmstadt."
+   }
+  ],
+  "sources": [
+   "https://www.ntnu.edu/employees/jon.hardeberg",
+   "https://www.ntnu.edu/employees/milica.orlandic",
+   "https://www.ntnu.edu/ie/smallsat",
+   "https://karrierestart.no/ledig-stilling/3032531",
+   "https://karrierestart.no/ledig-stilling/3032531/print",
+   "https://www.ntnu.edu/colourlab/phd-theses",
+   "https://euraxess.ec.europa.eu/jobs/114843",
+   "https://www.ntnu.edu/vacancies",
+   "https://karrierestart.no/ledig-stilling/3031910",
+   "https://karrierestart.no/ledig-stilling/3032120",
+   "https://cordis.europa.eu/project/id/101311908"
+  ],
+  "notes": "The lead that Colourlab would post about 12 PhDs in autumn 2026 was NOT confirmed: only the CAPTURE calls (LinkedIn snippets mention three CAPTURE positions at NTNU, deadline 19 Nov 2026) and an earlier Spectral Imaging PhD (Jobbnorge job 298131, deadline 2026-04-15, closed) were found. A second CAPTURE call (Explainable AI for capsule endoscopy, same deadline) is less relevant. Sony George was not confirmed on an official page (LinkedIn only). Job-board mirror has an inconsistent department label. Salary not read from the NTNU ad."
+ },
+ {
+  "id": "university-of-oslo",
+  "university": "University of Oslo",
+  "city": "Oslo",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Physics or Informatics via Dept of Technology Systems / CENSSS (Centre for Space Sensors and Systems)",
+  "alt_programs": "Other UiO departments",
+  "labs": [
+   {
+    "name": "Prof. Torbjørn Skauli",
+    "lab": "CENSSS space sensors, Dept of Technology Systems (ITS)",
+    "focus": "Multi- and hyperspectral cameras for satellites; camera characterization; IEEE P4001 hyperspectral calibration standard",
+    "url": "https://www.mn.uio.no/its/english/people/aca/torbskau/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. UiO posts on Jobbnorge. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 4,
+  "fit_reason": "CENSSS builds and characterizes multi- and hyperspectral cameras (Skauli, IEEE P4001 standard), but the work is instrument characterization rather than filter fabrication.",
+  "admissions_url": "https://www.uio.no/english/research/phd/",
+  "jobs_url": "https://www.uio.no/english/about/vacancies/",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://www.mn.uio.no/censss/english/news/student-opportunities-with-satellite-sensors-at-ce.html",
+   "https://www.mn.uio.no/censss/english/people/",
+   "https://www.mn.uio.no/its/english/people/aca/torbskau/",
+   "https://www.ffi.no/publikasjoner/arkiv/feasibility-of-a-standard-for-full-specification-of-spectral-imager-performance"
+  ],
+  "notes": "CENSSS news article is from June 2022; its planned 2023 PhD is not confirmed. Skauli still listed as professor on the CENSSS people page (page not date-checked); search results also show him at FFI. admissions_url and jobs_url are standard UiO addresses not opened by me. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-bergen",
+  "university": "University of Bergen",
+  "city": "Bergen",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Physics (Dept of Physics and Technology)",
+  "alt_programs": "Medical Physics PhD",
+  "labs": [
+   {
+    "name": "Prof. Børge Hamre",
+    "lab": "Optics group, Dept of Physics and Technology",
+    "focus": "Ocean and atmosphere optics, bio-optical modelling, satellite remote sensing reflectance",
+    "url": "https://www4.uib.no/en/research/research-groups/optics"
+   },
+   {
+    "name": "Renate Grüner",
+    "lab": "Medical Physics group",
+    "focus": "Diagnostic imaging including optical imaging (named as contact on group page)",
+    "url": "https://www4.uib.no/en/research/research-groups/medical-physics"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 2,
+  "fit_reason": "Optics group does ocean and atmospheric optics and remote sensing, not camera or filter design.",
+  "admissions_url": "https://www.uib.no/en/rg/optics",
+  "jobs_url": "https://www.uib.no/en/about/74975/vacancies",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://www4.uib.no/en/research/research-groups/optics",
+   "https://www4.uib.no/en/research/research-groups/medical-physics"
+  ],
+  "notes": "Only one search plus group pages seen; URLs for admissions and jobs are standard UiB addresses not opened. Contact roles for Hamre and Grüner taken from search summaries."
+ },
+ {
+  "id": "uit-the-arctic-university-of-norway",
+  "university": "UiT The Arctic University of Norway",
+  "city": "Tromsø",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Physics (Earth Observation group, Dept of Physics and Technology)",
+  "alt_programs": "Other UiT PhDs",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Malin Johansson",
+    "lab": "Earth Observation (EO) Group, Dept of Physics and Technology",
+    "focus": "Satellite, airborne and drone remote sensing; SAR, laser altimetry and optical instruments; Arctic sea ice",
+    "url": "https://uit.no/research/earthobservation"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. EO group states its PhD positions are advertised on Jobbnorge. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 2,
+  "fit_reason": "EO group is mainly SAR and sea ice; page mentions optical instruments but not hyperspectral or multispectral work.",
+  "admissions_url": "https://uit.no/research/earthobservation",
+  "jobs_url": "https://uit.no/research/earthobservation",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://uit.no/research/earthobservation"
+  ],
+  "notes": "Only the first 100,000 characters of the group page were read. Hyperspectral work in Tromsø appears at NORCE, not UiT."
+ },
+ {
+  "id": "norwegian-university-of-life-sciences",
+  "university": "Norwegian University of Life Sciences",
+  "city": "Ås",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Physics or Geomatics (Faculty of Science and Technology)",
+  "alt_programs": "PhD in Data Science / other NMBU faculties",
+  "labs": [
+   {
+    "name": "Prof. Ingunn Burud",
+    "lab": "Dept of Physics / Faculty of Science and Technology (listed Dean)",
+    "focus": "Image analysis, hyperspectral imaging, solar cells, wood and urban surfaces; past lidar plus hyperspectral PhD posts with camera maker NEO",
+    "url": "https://nmbu.no/en/about/employees/ingunn-burud"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. NMBU posts on Jobbnorge. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 3,
+  "fit_reason": "Burud has an established hyperspectral imaging line (wood, solar cells, airborne) but now holds a dean role and I found no filter or camera-design group.",
+  "admissions_url": "https://www.nmbu.no/en/research/phd",
+  "jobs_url": "https://www.jobbnorge.no/search",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://nmbu.no/en/about/employees/ingunn-burud",
+   "https://stilling.forskning.no/nmbu-phd-viken/phd-or-postdoc-position-within-lidar-and-hyperspectral-imaging-remote-sensing/2109029",
+   "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/306464"
+  ],
+  "notes": "NMBU staff page lists Burud's title as Dean, Faculty of Science and Technology. Hyperspectral PhD calls found were closed (2023). Admissions URL is a guess of a standard address. Jobbnorge PDF 306464 was unreadable (compressed). Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-south-eastern-norway",
+  "university": "University of South-Eastern Norway",
+  "city": "Kongsberg",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Applied Micro- and Nanosystems (Dept of Microsystems)",
+  "alt_programs": "Other USN PhDs",
+  "labs": [
+   {
+    "name": "Prof. Einar Halvorsen",
+    "lab": "Micro- and Nanoelectromechanical Systems (MNEMS) group",
+    "focus": "Group leader; MEMS; projects include IR imager, meta-optics for IR imaging, metalenses, computational imaging",
+    "url": "https://usn.no/english/research/our-research/technology/micro-and-nanoelectromechanical-systems"
+   },
+   {
+    "name": "Prof. Anna Pachol / Prof. Lars Hoff / Prof. Ulrik Hanke",
+    "lab": "MNEMS group",
+    "focus": "Listed as optics-related members; specific expertise not stated on the page",
+    "url": "https://usn.no/english/research/our-research/technology/micro-and-nanoelectromechanical-systems"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. USN posts on Jobbnorge. No current meta-optics call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 4,
+  "fit_reason": "MNEMS group works on metalenses, meta-optics for IR imaging and computational imaging with in-house micro/nanofabrication, close to the applicant's filter-fabrication aim, though not spectral filters specifically.",
+  "admissions_url": null,
+  "jobs_url": "https://www.jobbnorge.no/search",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://usn.no/english/research/our-research/technology/micro-and-nanoelectromechanical-systems",
+   "https://stilling.forskning.no/job-ads-phd-universitetet-i-sorost-norge/phd-research-fellow-in-applied-micro--and-nanosystems-miniaturized-computational-imaging/1689721",
+   "https://stilling.forskning.no/job-ads-phd-universitetet-i-sorost-norge/phd-research-fellow-in-applied-micro--and-nanosystems/1913337"
+  ],
+  "notes": "The group sits in Dept of Microsystems whose PhD posts were located in Horten (Campus Vestfold) in search results, not Kongsberg; the page does not name a campus. Older PhD posts (2021) on LWIR meta-lenses and a computational-imaging post (date not shown) were found; none confirmed open. Admissions URL is a guess of a standard address. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-agder",
+  "university": "University of Agder",
+  "city": "Grimstad",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Engineering Sciences (Faculty of Engineering and Science)",
+  "alt_programs": "PhD in Information and Communication Technology",
+  "labs": [
+   {
+    "name": "Faculty, Dept of Information and Communication Technology",
+    "lab": "Remote sensing PhD project (vision-language models)",
+    "focus": "2026 PhD call asks for remote sensing data experience including hyperspectral imagery; supervisor names not read",
+    "url": "https://academicpositions.com/ad/university-of-agder-uia/2026/phd-research-fellow-in-vision-language-models-in-remote-sensing/249620"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. UiA posts on Jobbnorge. The 2026 remote-sensing post (start 2026-08-01) appears closed.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 2,
+  "fit_reason": "Only machine-vision and remote-sensing AI posts found; no spectral camera or filter group seen.",
+  "admissions_url": null,
+  "jobs_url": "https://www.jobbnorge.no/search",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://academicpositions.com/ad/university-of-agder-uia/2026/phd-research-fellow-in-vision-language-models-in-remote-sensing/249620",
+   "https://stilling.forskning.no/agder-job-ads-phd/phd-research-fellow-in-mechatronics-machine-vision/2149645"
+  ],
+  "notes": "academicpositions page returned 403; details are from search summaries. No named faculty verified. Admissions URL is a guess. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-stavanger",
+  "university": "University of Stavanger",
+  "city": "Stavanger",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Information Technology / Electrical Engineering (Faculty of Science and Technology)",
+  "alt_programs": "Other UiS PhDs",
+  "labs": [
+   {
+    "name": "Dr. Karl Skretting",
+    "lab": "Dept of Electrical Engineering and Computer Science",
+    "focus": "Supervised a 2021 bachelor thesis on hyperspectral imaging for vegetable quality; no research profile found",
+    "url": "https://openpolar.no/Record/ftunivstavanger:oai:uis.brage.unit.no:11250%2F2786157"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Norway: no general application round. PhD research fellow (stipendiat) posts are advertised individually on Jobbnorge; the appointee must be admitted to the PhD programme within about 3 months of starting. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "NOK 550,800 per year starting salary, state code 1017 PhD research fellow, as quoted in a 2026 NMBU job ad seen in search results (not an official scale table); Tekna says the collective-agreement minimum was removed 1 May 2026, so pay is negotiated; UiO states automatic 3% annual increase for code 1017",
+  "fit": 1,
+  "fit_reason": "Only a student thesis on hyperspectral imaging; no research group found.",
+  "admissions_url": "https://www.uis.no/en/research/phd-programmes",
+  "jobs_url": "https://www.jobbnorge.no/search",
+  "jobs_platform": "Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://openpolar.no/Record/ftunivstavanger:oai:uis.brage.unit.no:11250%2F2786157"
+  ],
+  "notes": "Very thin evidence; the Skretting entry is weak (the linked record is a seafood spectral paper, his bachelor-thesis supervision came from a search summary) and his current role was not verified. Admissions URL is a guess. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "sintef",
+  "university": "SINTEF",
+  "city": "Trondheim",
+  "country": "Norway",
+  "area": "Europe",
+  "type": "institute",
+  "program": "No degree-awarding PhD programme: SINTEF hires PhD fellows or researchers who are enrolled in a PhD at a partner university (typically NTNU or UiO) while working on a SINTEF-funded project. Positions are advertised by SINTEF; admission is handled by the university.",
+  "alt_programs": "Industrial PhD or university co-supervised PhD through SINTEF projects",
+  "labs": [
+   {
+    "name": "Marion O. Farrell (Research Manager)",
+    "lab": "Applied Optics Research Group, SINTEF Digital, Smart Sensors and Microsystems",
+    "focus": "Builds multispectral and hyperspectral imaging systems for industrial inspection, spectroscopy UV to IR; one PhD fellow listed",
+    "url": "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Positions advertised individually on SINTEF's site and Jobbnorge; PhD fellows are co-enrolled at a university. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "Not stated on pages read",
+  "fit": 4,
+  "fit_reason": "SINTEF Applied Optics builds multispectral and hyperspectral systems, and MiNaLab co-developed a metasurface polarimeter with SDU, but a PhD must go through a partner university.",
+  "admissions_url": null,
+  "jobs_url": null,
+  "jobs_platform": "SINTEF own site / Jobbnorge",
+  "open_positions": [],
+  "sources": [
+   "https://www.sintef.no/en/digital/departments/department-of-smart-sensors-and-microsystems/applied-optics/",
+   "https://www.sintef.no/en/projects/qvision",
+   "https://www.alphagalileo.org/en-gb/Item-Display/ItemId/271826"
+  ],
+  "notes": "How a SINTEF PhD works is described from general knowledge plus the group page showing a PhD Fellow; no official SINTEF PhD policy page was read. The MiNaLab/SDU link comes from a search summary of a press item. Careers URL not opened; platform not verified. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "technical-university-of-denmark",
+  "university": "Technical University of Denmark",
+  "city": "Kongens Lyngby",
+  "country": "Denmark",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Electrical Engineering, Physics, Health Technology or Applied Mathematics and Computer Science (hosting department)",
+  "alt_programs": "DTU Space and DTU Compute PhD schools",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Søren Raza",
+    "lab": "Applied Nano-optics, DTU Physics",
+    "focus": "Designs and fabricates metasurfaces, flat metalenses for incoherent light",
+    "url": null
+   },
+   {
+    "name": "Prof. Anders Kristensen",
+    "lab": "Optofluidics, OASIS section, DTU Health Tech",
+    "focus": "Metasurface flat optics, meta-lenses, laser-printed metasurfaces",
+    "url": "https://healthtech.dtu.dk/research/research-sections/section-optical-sensing-and-imaging-systems-oasis/group-optofluidics"
+   },
+   {
+    "name": "Prof. Anders Bjorholm Dahl",
+    "lab": "Visual Computing section, DTU Compute",
+    "focus": "Image analysis; coauthor of a spectral imaging foundation model paper (arXiv 2503.01628)",
+    "url": "https://people.compute.dtu.dk/abda"
+   },
+   {
+    "name": "Binbin Zhou (Assoc. Prof., enquiry contact)",
+    "lab": "DTU Electro, INSPIRING project",
+    "focus": "High-speed hyperspectral and super-resolution terahertz imaging",
+    "url": "https://www.applykite.com/scholarships/phd-scholarship-in-high-speed-hyperspectral-and-super-resolution-terahertz-imaging-42qgodbknz"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Denmark: PhD scholarships are advertised individually; the DTU ad text says materials go in one PDF through the Apply now link. No open-application route found; a DTU form says posts must be advertised unless majority funding is tied to a named person.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "DKK about 32,000 per month for a DTU Electro PhD (seen in DTU job-ad text in search results); other DTU ads quote a minimum base about DKK 29,692 plus PhD supplement and 18.07% pension; official scale not read",
+  "fit": 4,
+  "fit_reason": "Strong meta-optics groups (Raza, Kristensen) plus a live hyperspectral imaging PhD, though the open post is terahertz rather than visible/NIR and DTU Compute's spectral work looks historic.",
+  "admissions_url": "https://www.dtu.dk/english/education/phd",
+  "jobs_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/da/sites/CX_1/job/8309",
+  "jobs_platform": "DTU Oracle HCM (DTU Jobs site); also mirrored on jobindex and jobbank",
+  "open_positions": [
+   {
+    "title": "PhD scholarship in High-Speed Hyperspectral and Super-Resolution Terahertz Imaging, DTU Electro",
+    "url": "https://www.jobindex.dk/vis-job/h1702574?lang=en",
+    "deadline": "2026-11-30",
+    "note": "3 years, DFF INSPIRING project, published 2026-11-02; deadline 30 Nov 2026 23:59 Danish time from applykite mirror; needs experimental photonics/optics background; 3-6 month stay at Rochester planned; critical-technology background checks possible. THz range, not visible. Official DTU page content did not load for me."
+   }
+  ],
+  "sources": [
+   "https://www.jobindex.dk/vis-job/h1702574?lang=en",
+   "https://www.applykite.com/scholarships/phd-scholarship-in-high-speed-hyperspectral-and-super-resolution-terahertz-imaging-42qgodbknz",
+   "https://physics.dtu.dk/research/sections/2dphys/research-at-2dphys/applied-nano-optics",
+   "https://healthtech.dtu.dk/research/research-sections/section-optical-sensing-and-imaging-systems-oasis/group-optofluidics",
+   "https://electro.dtu.dk/research/research-areas/nanophotonics/metamaterials",
+   "https://people.compute.dtu.dk/abda",
+   "https://arxiv.org/html/2503.01628v1",
+   "https://www.dtu.dk:443/-/media/dtudk/uddannelse/phd-udannelse/dokumenter/application-academic-approval.pdf"
+  ],
+  "notes": "Group pages for Raza and Kristensen came from search summaries (direct fetch of the DTU Physics page returned 404). No DTU Electro metasurface imaging group was confirmed. Videometer history not verified. Binbin Zhou name is from a search summary. The DTU PhD admission page I tried returned 404, so admissions_url is a guess. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-copenhagen",
+  "university": "University of Copenhagen",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Geosciences / Natural Resource Management (Faculty of Science) or Computer Science (DIKU)",
+  "alt_programs": "PhD in Plant and Environmental Sciences",
+  "labs": [
+   {
+    "name": "Assoc. Prof. Andreas Westergaard-Nielsen",
+    "lab": "Terrestrial Ecosystem Analysis, Dept of Geosciences and Natural Resource Management",
+    "focus": "Multi- and hyperspectral UAV imaging for Arctic tundra (AVOCA project)",
+    "url": "https://nyuddannet.dk/en/job/2637982/kobenhavns-universitet-ku/phd-project-in-image-analysis-of-hyperspectral-uav-remote-sensing"
+   },
+   {
+    "name": "Jesper Cairo Westergaard",
+    "lab": "Dept of Plant and Environmental Sciences",
+    "focus": "Coauthor of a general-purpose spectral imaging foundation model (arXiv 2503.01628)",
+    "url": "https://arxiv.org/html/2503.01628v1"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Denmark: PhD fellowships advertised individually via the university's recruitment site; no open-application route verified. No matching open call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "Danish collective agreement; no UCPH pay page read (DTU example: DKK about 32,000 per month)",
+  "fit": 3,
+  "fit_reason": "Spectral work exists in remote sensing (UAV hyperspectral) and plant science (spectral foundation model), but no dedicated spectral camera or filter group.",
+  "admissions_url": "https://www.science.ku.dk/phd/",
+  "jobs_url": "https://employment.ku.dk/",
+  "jobs_platform": "UCPH own recruitment site (employment.ku.dk)",
+  "open_positions": [],
+  "sources": [
+   "https://nyuddannet.dk/en/job/2637982/kobenhavns-universitet-ku/phd-project-in-image-analysis-of-hyperspectral-uav-remote-sensing",
+   "https://arxiv.org/html/2503.01628v1",
+   "https://jobbank.dk/job/2637982"
+  ],
+  "notes": "The UCPH hyperspectral UAV PhD was posted in 2024 and is closed; whether Westergaard-Nielsen is still at UCPH was not verified. Admissions and jobs URLs are standard addresses not opened."
+ },
+ {
+  "id": "aarhus-university",
+  "university": "Aarhus University",
+  "city": "Aarhus",
+  "country": "Denmark",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Engineering (Dept of Electrical and Computer Engineering) or Agroecology / Food Science",
+  "alt_programs": "Graduate School of Technical Sciences",
+  "labs": [
+   {
+    "name": "AU-Food Videometer lab",
+    "lab": "Food Biophysics Platform, Agro Food Park",
+    "focus": "19-wavelength multispectral imaging (365-970 nm) of food; no named person read",
+    "url": "https://food.au.dk/foodhay/instruments/food-biophysics-platform/food-biophysics-lab/videometer"
+   },
+   {
+    "name": "Computer Vision and Biosystem Signal Processing group",
+    "lab": "Dept of Electrical and Computer Engineering",
+    "focus": "Image analysis for precision agriculture, crop and weed classification",
+    "url": "https://ece.au.dk/en/research/research-areas-department-of-electrical-and-computer-engineering-technical-sciences-aarhus-university/signal-processing-and-machine-learning/computer-vision-and-biosystem-signal-processing"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Denmark: PhD scholarships advertised individually on the Graduate School Technical Sciences site; no open-application route verified. A 2026 call on remote sensing for climate-smart agriculture closed 2026-08-03.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "Danish collective agreement; amount not read",
+  "fit": 3,
+  "fit_reason": "Multispectral imaging of food and agricultural remote sensing exist, but no filter or camera-design group found.",
+  "admissions_url": "https://phd.tech.au.dk/for-applicants/apply-here",
+  "jobs_url": "https://phd.tech.au.dk/for-applicants/apply-here",
+  "jobs_platform": "Graduate School of Technical Sciences site; AU HR portal",
+  "open_positions": [],
+  "sources": [
+   "https://food.au.dk/foodhay/instruments/food-biophysics-platform/food-biophysics-lab/videometer",
+   "https://ece.au.dk/en/research/research-areas-department-of-electrical-and-computer-engineering-technical-sciences-aarhus-university/signal-processing-and-machine-learning/computer-vision-and-biosystem-signal-processing",
+   "https://agro.au.dk/en/research/research-areas/soil-sensors"
+  ],
+  "notes": "Pages above came from search summaries; no faculty names verified. The closed 2026 remote-sensing call page returned 404 so its supervisors are unknown. Admissions URL is a likely address, not opened."
+ },
+ {
+  "id": "aalborg-university",
+  "university": "Aalborg University",
+  "city": "Aalborg",
+  "country": "Denmark",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD at the Technical Faculty (Dept of Materials and Production, or Dept of Electronic Systems / Architecture, Design and Media Technology)",
+  "alt_programs": "The Doctoral School of Engineering and Science",
+  "labs": [
+   {
+    "name": "Prof. Mogens Hinge",
+    "lab": "Dept of Materials and Production (contact on the forensic hyperspectral PhD ad)",
+    "focus": "Hyperspectral imaging system for forensic bulk evidence (ref 2026/816)",
+    "url": "https://jobdanmark.dk/job/one-or-more-phd-positions-in-hyperspectral-imaging-for-bulk-evidence-analysis"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Denmark: PhD scholarships advertised individually on AAU's vacancy site; no open-application route verified. The forensic hyperspectral PhD closed 2026-08-15.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "Danish collective agreement; amount not read",
+  "fit": 3,
+  "fit_reason": "A 2026 hyperspectral PhD shows active spectral system building, but it is forensic and closed; the Visual Analysis and Perception lab lead was not confirmed.",
+  "admissions_url": "https://www.vacancies.aau.dk/phd-positions",
+  "jobs_url": "https://www.vacancies.aau.dk/",
+  "jobs_platform": "AAU vacancies site",
+  "open_positions": [],
+  "sources": [
+   "https://jobdanmark.dk/job/one-or-more-phd-positions-in-hyperspectral-imaging-for-bulk-evidence-analysis",
+   "https://www.vacancies.aau.dk/phd-positions",
+   "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/944356"
+  ],
+  "notes": "Hinge details (including professor title, which is not verified) are from a search summary of the ad; the AAU vacancy page returned 'position not found' and the jobdanmark page did not load. No page found for the Visual Analysis and Perception lab or Moeslund. AAU vacancy listing page showed no positions in the text I received."
+ },
+ {
+  "id": "university-of-southern-denmark",
+  "university": "University of Southern Denmark",
+  "city": "Odense",
+  "country": "Denmark",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD at the Faculty of Engineering or Natural Sciences (SDU Nano Optics)",
+  "alt_programs": "SDU Graduate School of Technical Sciences",
+  "labs": [
+   {
+    "name": "Prof. Sergey I. Bozhevolnyi",
+    "lab": "Centre for Nano Optics (SDU Nano Optics)",
+    "focus": "Optical metasurfaces; dynamic metasurfaces with SINTEF MiNaLab; metasurface polarimeter for histopathology imaging (2026)",
+    "url": "https://www.sdu.dk/en/forskning/nanooptics/phdprojects"
+   },
+   {
+    "name": "Prof. N. Asger Mortensen",
+    "lab": "SDU Nano Optics",
+    "focus": "Listed as PhD supervisor (plasmonics, nano-optics)",
+    "url": "https://www.sdu.dk/en/forskning/nanooptics/phdprojects"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English proficiency required; exact test not checked on pages read",
+  "deadline": null,
+  "deadline_note": "Denmark: PhD scholarships advertised individually on SDU's site; no open-application route verified. No open metasurface call found.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee",
+  "salary": "Danish collective agreement; amount not read",
+  "fit": 4,
+  "fit_reason": "Leading metasurface group, and 2026 work on a metasurface polarimeter for tissue imaging with SINTEF, but not spectral cameras; fabrication training would transfer directly.",
+  "admissions_url": "https://www.sdu.dk/en/forskning/phd/adgangskrav",
+  "jobs_url": "https://www.sdu.dk/en/service/ledige_stillinger",
+  "jobs_platform": "SDU own site",
+  "open_positions": [],
+  "sources": [
+   "https://www.sdu.dk/en/forskning/nanooptics/phdprojects",
+   "https://www.sdu.dk/en/forskning/nanooptics",
+   "https://www.alphagalileo.org/en-gb/Item-Display/ItemId/271826"
+  ],
+  "notes": "The PhD projects page lists no dates or application instructions. The 2026 polarimeter item comes from search summaries. A 2025 NanoSyd hyperspectral PhD (Odense) was closed. Jobs URL is a guess. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-iceland",
+  "university": "University of Iceland",
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Electrical and Computer Engineering (Faculty of Electrical and Computer Engineering, 3 years, 180 ECTS)",
+  "alt_programs": "Faculty of Industrial Engineering, Mechanical Engineering and Computer Science doctoral programme",
+  "labs": [
+   {
+    "name": "Prof. Magnús Örn Úlfarsson",
+    "lab": "Faculty of Electrical and Computer Engineering",
+    "focus": "Hyperspectral image classification and unmixing in published work (opinvisindi); UI staff page lists no speciality",
+    "url": "https://english.hi.is/staff/mou"
+   },
+   {
+    "name": "Prof. Jón Atli Benediktsson",
+    "lab": "Faculty of Electrical and Computer Engineering",
+    "focus": "Remote sensing, hyperspectral image classification (publications); current role not verified",
+    "url": "https://opinvisindi.is/handle/20.500.11815/141"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English statement of purpose required; language requirement not specified on pages read",
+  "deadline": null,
+  "deadline_note": "Iceland: applicants must find a supervisor and have a research project idea before applying; no deadline found for doctoral applications. Funded posts are advertised individually.",
+  "deadline_cycle": "Application rounds not verified; supervisor-first",
+  "fee": "Not found on pages read",
+  "salary": "Not stated on pages read",
+  "fit": 3,
+  "fit_reason": "Strong hyperspectral image analysis and remote sensing tradition, but no camera hardware or filter work found.",
+  "admissions_url": "https://english.hi.is/node/23509",
+  "jobs_url": null,
+  "jobs_platform": "University of Iceland own site",
+  "open_positions": [],
+  "sources": [
+   "https://english.hi.is/node/23509",
+   "https://english.hi.is/staff/mou",
+   "https://opinvisindi.is/handle/20.500.11815/141",
+   "https://opinvisindi.is/items/666c03c3-98eb-41bc-8df5-907094649243/full"
+  ],
+  "notes": "Faculty naming differs: the doctoral page found belongs to the Industrial Engineering/Computer Science faculty; the staff page lists Úlfarsson in Electrical and Computer Engineering. Benediktsson's current UI role was not checked (he served as rector). Jobs URL is a guess. Admission steps and deadlines were not on the page. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "reykjavik-university",
+  "university": "Reykjavik University",
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "area": "Europe",
+  "type": "university",
+  "program": "PhD in Engineering (Dept of Engineering)",
+  "alt_programs": "PhD in Computer Science",
+  "labs": [],
+  "gre": "Not considered",
+  "gre_note": "Admission needs a master's degree and agreement of a proposed supervisor; English test not checked",
+  "deadline": null,
+  "deadline_note": "Iceland: engineering PhD deadline not found; Business PhD rounds are 30 April (autumn) and 5 November (spring), not engineering. RU says international PhD students are considered for assistantships automatically.",
+  "deadline_cycle": "Application rounds not verified",
+  "fee": "Not stated",
+  "salary": "Not stated on pages read",
+  "fit": 1,
+  "fit_reason": "No hyperspectral, spectral imaging or optics faculty found.",
+  "admissions_url": "https://www.ru.is/en/namid/find-your-study-programme/doctoral",
+  "jobs_url": null,
+  "jobs_platform": "RU own site",
+  "open_positions": [],
+  "sources": [
+   "https://en.ru.is/st/de/phd",
+   "https://en.ru.is/application-process"
+  ],
+  "notes": "Only search summaries were read for RU, and the engineering page redirect was not followed; jobs URL is a guess. No computer vision group confirmed. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ }
+]

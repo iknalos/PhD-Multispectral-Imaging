@@ -1,0 +1,25 @@
+[
+ {
+  "id": "washington-state-university",
+  "university": "Washington State University",
+  "city": "Pullman",
+  "state": "WA",
+  "program": "PhD Biological and Agricultural Engineering (Dept of Biological Systems Engineering)",
+  "alt_programs": "PhD Electrical and Computer Engineering",
+  "labs": [
+   {"name": "Prof. Sindhuja Sankaran", "lab": "Agricultural Automation Engineering", "focus": "proximal and UAV remote sensing for high-throughput crop phenotyping", "url": "https://bsyse.wsu.edu/faculty/sankaran/"},
+   {"name": "Prof. Lav R. Khot", "lab": "Agricultural Automation Engineering", "focus": "ground and aerial crop sensing for precision agriculture", "url": "https://bsyse.wsu.edu/faculty/khot/"}
+  ],
+  "gre": "Optional",
+  "gre_note": "Dept page: GRE \"may be submitted but is not required for our department.\" TOEFL 75 / IELTS 6.5 / Duolingo 105.",
+  "deadline": "2027-01-10",
+  "deadline_note": "Dept page lists \"Fall Semester - January 10\" with no year; contact the department before applying after the deadline.",
+  "deadline_cycle": "Recurring date, year not printed",
+  "fee": "$90",
+  "fit": 3,
+  "fit_reason": "UAV and proximal crop-sensing phenotyping group; spectral imaging sits inside agricultural sensing, and neither faculty page names hyperspectral explicitly.",
+  "admissions_url": "https://bsyse.wsu.edu/graduate-program/how-to-apply/",
+  "sources": ["https://bsyse.wsu.edu/graduate-program/how-to-apply/", "https://bsyse.wsu.edu/research/ag-automation/", "https://bsyse.wsu.edu/faculty/sankaran/", "https://bsyse.wsu.edu/faculty/khot/"],
+  "notes": "Added in the final pass. QS 2027 rank was not found in the table pages checked (551-1200), so it shows n/a. QS EE subject 2026 lists WSU at 251-300."
+ }
+]

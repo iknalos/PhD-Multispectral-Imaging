@@ -1,0 +1,486 @@
+[
+ {
+  "id": "aalto-university",
+  "university": "Aalto University",
+  "city": "Espoo",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Aalto Doctoral Programme in Electrical Engineering (ELEC); Science (SCI) and Engineering (ENG) programmes are alternatives",
+  "alt_programs": "ELEC and SCI accept study-right applications continuously; ENG and CHEM have four rounds in 2026 (January, May, September, November). Salaried doctoral researcher positions are advertised individually and the study right is applied for after hiring.",
+  "labs": [
+   {
+    "name": "Prof. Zhipei Sun",
+    "lab": "Photonics group, Department of Electronics and Nanoengineering",
+    "focus": "Miniature spectral sensor chips that read spectra from the electrical response of a tunable optoelectronic interface plus machine learning (Science Advances, Jan 2025, about 0.2 nm accuracy); spin-off Agate Sensors reported in news",
+    "url": "https://www.aalto.fi/en/news/tiny-chip-big-breakthrough-in-spectral-sensing-for-everyday-devices"
+   },
+   {
+    "name": "Prof. Miina Rautiainen",
+    "lab": "Remote Sensing Research Team, Department of Built Environment",
+    "focus": "Spectral libraries and hyperspectral remote sensing of boreal forests; ERC-funded forest remote sensing work",
+    "url": "https://aalto.fi/en/news/spectral-library-reveals-how-boreal-trees-reflect-solar-radiation"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English requirement is on a separate Aalto page (eligibility and language requirements in doctoral admissions); not read in detail",
+  "deadline": null,
+  "deadline_note": "ELEC and SCI take applications continuously with a decision within a month (no processing in July); ENG has a November 2026 round but its exact dates were not found. Most technology applicants apply to an advertised position first.",
+  "deadline_cycle": "ELEC/SCI continuous; positions advertised individually",
+  "fee": "No tuition fees for doctoral studies; application fee not mentioned on the page",
+  "salary": null,
+  "fit": 4,
+  "fit_reason": "Zhipei Sun's group builds nanophotonic spectral sensors with ML reconstruction, and Rautiainen's team does forest hyperspectral work, but no dedicated multispectral camera group was confirmed.",
+  "admissions_url": "https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies",
+  "jobs_url": "https://www.aalto.fi/en/open-positions",
+  "jobs_platform": "Workday",
+  "open_positions": [],
+  "sources": [
+   "https://www.aalto.fi/en/news/tiny-chip-big-breakthrough-in-spectral-sensing-for-everyday-devices",
+   "https://aalto.fi/en/news/spectral-library-reveals-how-boreal-trees-reflect-solar-radiation",
+   "https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies",
+   "https://www.aalto.fi/en/open-positions",
+   "https://www.aalto.fi/en/open-positions?page=1"
+  ],
+  "notes": "Open doctoral listings seen on the Aalto page (VIcTOR torque sensing, security, Power-to-X, compound semiconductor energy converters, 2D quantum devices, edge datacenters, offshore wind) are not spectral imaging; the semiconductor one was not opened. A search snippet mentioned an Aalto optics and photonics doctoral post that closed 2026-08-04. Rautiainen's current title is inconsistent in sources (assistant professor in older news, professor in a thesis record). Matthieu Roussey and Ville Viikari were not confirmed. Aalto states it does not offer doctoral scholarships."
+ },
+ {
+  "id": "university-of-helsinki",
+  "university": "University of Helsinki",
+  "city": "Helsinki",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Doctoral Programme in Atmospheric, Earth and Environmental Sciences or SciDoc (Doctoral Programme in Science), depending on supervisor's unit",
+  "alt_programs": "The Faculty of Science doctoral admissions page lists rounds; the programme matching Forest Sciences supervisors was not confirmed",
+  "labs": [
+   {
+    "name": "Assoc. Prof. (Docent) Albert Porcar-Castell",
+    "lab": "Optics of Photosynthesis Laboratory, Ecosystem Processes Group, INAR/Forest Sciences",
+    "focus": "Optical and remote sensing methods for plant ecophysiology, chlorophyll fluorescence, solar-induced fluorescence; lab lists a hyperspectral imaging collaborator at FGI",
+    "url": "https://blogs.helsinki.fi/optics-of-photosynthesis/?p=15"
+   },
+   {
+    "name": "Dr. Tomas Kohout",
+    "lab": "Planetary science, Smart-HSI project coordinator (2021-2023)",
+    "focus": "Smart-HSI: miniature hyperspectral imagers and computational methods for CubeSats; Helsinki leads planetary missions. Current Helsinki status not verified; project ended 2023-12-31.",
+    "url": "https://www.jyu.fi/en/projects/smart-hsi-smart-hyperspectral-imaging-solutions-for-new-era-in-earth-and-planetary-observations"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Language requirement not stated on the admissions page read",
+  "deadline": "2026-11-16",
+  "deadline_note": "Faculty of Science (SciDoc) study-right rounds: 3-16 Nov 2026, 12-25 Jan 2027, 2-15 Apr 2027; a signed supervision agreement with a docent/professor of the Faculty is required, so a supervisor must be agreed first. 16 Nov 2026 is a real upcoming round, but applying requires a supervisor within days.",
+  "deadline_cycle": "Three rounds per year; positions also advertised individually",
+  "fee": "Not stated on the page read",
+  "salary": null,
+  "fit": 2,
+  "fit_reason": "Plant optics and remote sensing of photosynthesis plus a past hyperspectral space project, but no camera-hardware or filter group found.",
+  "admissions_url": "https://www.helsinki.fi/en/admissions-and-education/apply-doctoral-programmes/doctoral-programmes/doctoral-programme-science/admissions-doctoral-studies",
+  "jobs_url": "https://jobs.helsinki.fi",
+  "jobs_platform": "Own site (jobs.helsinki.fi)",
+  "open_positions": [],
+  "sources": [
+   "https://www.helsinki.fi/en/admissions-and-education/apply-doctoral-programmes/doctoral-programmes/doctoral-programme-science/admissions-doctoral-studies",
+   "https://blogs.helsinki.fi/optics-of-photosynthesis/?p=15",
+   "https://www.jyu.fi/en/projects/smart-hsi-smart-hyperspectral-imaging-solutions-for-new-era-in-earth-and-planetary-observations",
+   "https://www.helsinki.fi/en/news/mathematics-and-science/compact-hyperspectral-cameras-be-launched-space-will-generate-information-concerning-earth-and-solar-system-academy-finland-grants-eu12-million-space-researchers",
+   "https://jobs.helsinki.fi"
+  ],
+  "notes": "A 3D forest modelling and remote sensing doctoral post (laser scanning, not spectral) had deadline 2026-08-31, closed. The jobs.helsinki.fi listing page had no jobs in the fetched text, so no current spectral vacancy was verified. Kohout's page did not give his Helsinki unit or current status."
+ },
+ {
+  "id": "university-of-oulu",
+  "university": "University of Oulu",
+  "city": "Oulu",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Doctoral Programme in Information Technology and Electrical Engineering (ITEE-DP) or Doctoral Programme in Technology and Natural Sciences, via the University of Oulu Graduate School (UniOGS)",
+  "alt_programs": "Funded positions are posted individually and the doctoral study right is handled through UniOGS",
+  "labs": [
+   {
+    "name": "Biophotonics Group",
+    "lab": "Optoelectronics and Measurement Techniques Unit",
+    "focus": "Biomedical photonics, optical modelling of tissue, time-gated Raman and diffuse optics; a 2026 doctoral post on digital-twin tissue optics (closed 2026-01-07)",
+    "url": "https://applyindex.com/finland/university-of-oulu/phd-position/83046/"
+   },
+   {
+    "name": "Center for Machine Vision and Signal Analysis (CMVS)",
+    "lab": "Machine Vision Group",
+    "focus": "Listed areas are affective computing, biometrics, human-computer interaction, biosignals; spectral imaging not listed",
+    "url": "https://www.oulu.fi/cmvs/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Not verified",
+  "deadline": null,
+  "deadline_note": "Official UniOGS admission dates were not found. Funded doctoral posts are advertised individually.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "Not verified",
+  "salary": "Doctoral researcher posts seen quote about EUR 2,600-2,900 per month (aggregator listing for a photonics post, not an official salary page)",
+  "fit": 2,
+  "fit_reason": "Photonics and biomedical optics exist, but no multispectral camera, filter or computational spectral imaging group was confirmed; hyperspectral history in Oulu is mostly company (Specim) and VTT.",
+  "admissions_url": null,
+  "jobs_url": "https://www.oulu.fi/en/news/doctoral-researcher-positions-several-doctoral-programmes-university-oulu",
+  "jobs_platform": "Not confirmed (postings are mirrored on jobly.fi and duunitori.fi; official portal page returned 404)",
+  "open_positions": [],
+  "sources": [
+   "https://www.oulu.fi/cmvs/",
+   "https://applyindex.com/finland/university-of-oulu/phd-position/83046/",
+   "https://www.oulu.fi/en/news/doctoral-researcher-positions-several-doctoral-programmes-university-oulu"
+  ],
+  "notes": "The CMVS staff page returned 403, so people were not verified. All Oulu optics-related posts found had passed deadlines. The 'optoelectronics / measurement unit' lead on hyperspectral was not confirmed."
+ },
+ {
+  "id": "tampere-university",
+  "university": "Tampere University",
+  "city": "Tampere",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Doctoral Programme in Engineering and Natural Sciences (photonics supervisors) / Doctoral Programme in Engineering Sciences",
+  "alt_programs": "Funded positions are advertised individually; study right applied through Studyinfo with a signed research plan and agreed supervisor",
+  "labs": [
+   {
+    "name": "Asst. Prof. Sergey Kruk",
+    "lab": "MetaPhotonics group (FutureChips supervisor)",
+    "focus": "Metasurfaces for flat lenses, holograms and beam generators, nanolasers, topological photonics; about 1300 sq m cleanroom access. A search snippet says he joined Tampere in 2026 (from Cornell), unconfirmed on an official page.",
+    "url": "https://projects.tuni.fi/futurechips/supervisors/sergey-kruk/"
+   },
+   {
+    "name": "Prof. Humeyra Caglayan",
+    "lab": "Metaplasmonics group",
+    "focus": "Meta-optics, plasmonic metasurfaces; metaoptic design in the EPheS project (metalens plus MEMS filter spectral imaging, with VTT). A 2026 thesis on analog computational imaging with meta-optics had her as Custos. Note: an Eindhoven page reportedly lists her at TU/e since Aug 2024, while VTT and Tampere pages from 2025-26 still list her at Tampere; verify.",
+    "url": "https://www.tuni.fi/en/news/new-photonics-project-targets-smarter-greener-sensing-technologies"
+   },
+   {
+    "name": "Prof. Karen Egiazarian",
+    "lab": "Computational Imaging Group",
+    "focus": "Image and video denoising, compressed sensing, coherent phase imaging; spectral content is indirect (hyperspectral phase retrieval papers with Katkovnik)",
+    "url": "https://webpages.tuni.fi/imaging/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Language requirement not stated on the page read",
+  "deadline": "2026-11-30",
+  "deadline_note": "The Doctoral Programme in Engineering Sciences page states a continuous application period 3 Aug to 30 Nov 2026 at 15.00; a responsible supervisor is needed before applying. It was not confirmed that photonics supervisors use this exact programme (the Engineering and Natural Sciences page showed no dates).",
+  "deadline_cycle": "Programme application rounds (about two per year) plus positions advertised individually",
+  "fee": "Not stated on the page read",
+  "salary": "Typically about EUR 3,000 per month at start per a 2026 Tampere photonics posting (aggregator snippet, not fetched)",
+  "fit": 4,
+  "fit_reason": "Metasurface and meta-optics groups with cleanroom plus a VTT-linked metalens and tunable-filter spectral imaging project, and a strong computational imaging group, though no dedicated multispectral camera lab.",
+  "admissions_url": "https://www.tuni.fi/en/study-with-us/doctoral-programme-engineering-sciences",
+  "jobs_url": "https://www.tuni.fi/en/about-us/working-at-tampere-university",
+  "jobs_platform": "Not confirmed (postings appear on academicpositions.com and laura.fi)",
+  "open_positions": [],
+  "sources": [
+   "https://www.tuni.fi/en/study-with-us/doctoral-programme-engineering-sciences",
+   "https://projects.tuni.fi/futurechips/supervisors/sergey-kruk/",
+   "https://www.tuni.fi/en/news/new-photonics-project-targets-smarter-greener-sensing-technologies",
+   "https://www.tuni.fi/en/news/linzhi-yu-analog-computational-imaging-meta-optics",
+   "https://webpages.tuni.fi/imaging/",
+   "https://www.vttresearch.com/en/news-and-ideas/future-substances-can-be-identified-miniature-devices-based-metalenses",
+   "https://academicpositions.com/ad/tampere-university/2026/doctoral-researcher-nanophotonics-and-meta-optics/250061"
+  ],
+  "notes": "A Doctoral Researcher (Nanophotonics and Meta-Optics) post with Kruk as contact closed 2026-08-16. A search result showed a Tampere MSCA doctoral post on structured light in fibres closing 2026-11-03 (already past, not imaging). The tuni.fi Caglayan page returned 404 and the academicpositions page returned 403, so those details come from search snippets. Open positions that are currently valid: none verified."
+ },
+ {
+  "id": "university-of-turku",
+  "university": "University of Turku",
+  "city": "Turku",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Doctoral Programme in Technology (DSc Tech or PhD in Computer Science fields)",
+  "alt_programs": "Funded doctoral researcher posts are also advertised in the September call",
+  "labs": [
+   {
+    "name": "Department of Computing (geospatial AI group, names not verified)",
+    "lab": "Geospatial AI / explainable AI / ML for environmental modelling",
+    "focus": "Remote sensing data processing (Sentinel, Landsat, drone imagery, LiDAR); a 1-2 post postdoc/doctoral call closed around 2026-08-05",
+    "url": "https://academicpositions.com/ad/university-of-turku/2026/1-2-postdoctoral-researcher-or-doctoral-researcher-positions-in-geospatial-ai-explainable-ai-and-machine-learning-for-large-scale-environmental-modelling/250393"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Not stated on the page read",
+  "deadline": "2026-12-01",
+  "deadline_note": "Doctoral Programme in Technology study-right calls: 25 Aug-8 Sep 2026, 1-15 Dec 2026 (study right from 1 Apr 2027), 16-30 Mar 2027. Supervisor requirement not stated on the page. 1 Dec is the opening of the next window; close is 2026-12-15.",
+  "deadline_cycle": "Study-right calls March, September, plus additional calls (December seen)",
+  "fee": "No tuition fee; application fee not stated",
+  "salary": "Space physics doctoral/project researcher post quoted about EUR 2,550-2,750 per month (aggregator listing, different unit)",
+  "fit": 1,
+  "fit_reason": "No spectral imaging, filter or camera group was found at Turku; only generic remote sensing and data science.",
+  "admissions_url": "https://www.utu.fi/en/study-at-utu/doctoral-programme-in-technology-3-4-yrs",
+  "jobs_url": null,
+  "jobs_platform": "Talentadore (inferred from posting URLs)",
+  "open_positions": [],
+  "sources": [
+   "https://www.utu.fi/en/study-at-utu/doctoral-programme-in-technology-3-4-yrs",
+   "https://academicpositions.com/ad/university-of-turku/2026/1-2-postdoctoral-researcher-or-doctoral-researcher-positions-in-geospatial-ai-explainable-ai-and-machine-learning-for-large-scale-environmental-modelling/250393",
+   "https://ats.talentadore.com/apply/projektitutkija-vaitoskirjatutkija/m6rMgp?lang=en"
+  ],
+  "notes": "jobs.utu.fi did not resolve. The Turku Talentadore posting I opened was closed with no topic. Space Research Laboratory and spectroscopy groups were not researched. Not verified that anyone at Turku works on spectral imaging. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-jyvaskyla",
+  "university": "University of Jyväskylä",
+  "city": "Jyväskylä",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Doctoral Programme in Information Technology (Faculty of Information Technology); Doctoral Programme in Mathematics and Science is an alternative",
+  "alt_programs": "JYU reorganised to six doctoral programmes from 1 Aug 2026; Mathematics and Science takes applications twice a year with a research plan and a supervisor approval form",
+  "labs": [
+   {
+    "name": "Prof. Ilkka Pölönen",
+    "lab": "Spectral Imaging Laboratory (HSILab), Faculty of Information Technology",
+    "focus": "Hyperspectral imaging with ML, modelling and simulation; remote sensing in forestry, agriculture, marine biology, food and pharma quality, wounds, skin and cancer; several spectral cameras 400-2500 nm; works with hardware developers",
+    "url": "https://www.jyu.fi/en/it/research-at-the-faculty-of-information-technology/spectral-imaging-laboratory"
+   },
+   {
+    "name": "Academy Research Fellow Anna-Maria Raita",
+    "lab": "Spectral Imaging Laboratory (listed as co-head)",
+    "focus": "Hyperspectral imaging; lab page lists her as Academy Research Fellow",
+    "url": "https://www.jyu.fi/en/people/anna-maria-raita"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Certificate of language proficiency is a required attachment for the Mathematics and Science programme; waiver rules not read",
+  "deadline": null,
+  "deadline_note": "Next JYU doctoral application period is April 2027 (exact dates not published in the sources read; previous rounds were 1-30 Apr and 1-30 Sep). The lab does not respond to inquiries outside open calls; official JYU positions are the route.",
+  "deadline_cycle": "Doctoral programme rounds: April and September; lab positions advertised individually",
+  "fee": "No tuition fees (stated in JYU IT doctoral position postings); application fee not stated",
+  "salary": "Not stated for these postings in sources read; JYU follows the Finnish university pay scale",
+  "fit": 5,
+  "fit_reason": "Dedicated hyperspectral imaging laboratory with ML and analysis methods and past Fabry-Perot imager work, directly matching his camera and classifier background.",
+  "admissions_url": "https://www.jyu.fi/en/news/get-ready-to-apply-to-doctoral-programmes-at-jyu-in-autumn-2026",
+  "jobs_url": null,
+  "jobs_platform": "Talentadore",
+  "open_positions": [],
+  "sources": [
+   "https://www.jyu.fi/en/it/research-at-the-faculty-of-information-technology/spectral-imaging-laboratory",
+   "https://www.jyu.fi/en/people/ilkka-polonen",
+   "https://www.jyu.fi/en/news/get-ready-to-apply-to-doctoral-programmes-at-jyu-in-autumn-2026",
+   "https://www.jyu.fi/en/study-with-us/doctoral-programme-in-mathematics-and-science-spring-2027",
+   "https://www.jyu.fi/en/projects/smart-hsi-smart-hyperspectral-imaging-solutions-for-new-era-in-earth-and-planetary-observations",
+   "https://ats.talentadore.com/apply/5-vaitoskirjatutkijaa-informaatioteknologia/Db7rzN?lang=en"
+  ],
+  "notes": "The lab lists doctoral researchers Salli Paakkonen, Johanna Riihimaki and Pritish Naik. The Mathematics and Science programme page labelled 'spring 2027' shows an application window 1-30 Sep 2026 (study start Jan 2027), which has already closed; the IT programme's own dates were not read. A 2024 JYU DREAM call (Mathematics of Sensing, Imaging and Modelling) exists but is not current. No currently open spectral imaging post at JYU was verified; the Faculty IT posts found had passed deadlines. Ilkka Pölönen is called both professor and associate professor in sources. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "university-of-eastern-finland",
+  "university": "University of Eastern Finland",
+  "city": "Joensuu",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "LUMETO doctoral programme (Faculty of Science, Forestry and Technology; formerly SCITECO, merged 2023)",
+  "alt_programs": "Rolling admission through Studyinfo; at least two supervisors with written consent, one from UEF Faculty staff; research plan is the most important part",
+  "labs": [
+   {
+    "name": "Prof. Markku Hauta-Kasari",
+    "lab": "Spectral Color Research Group / Computational Spectral Imaging (School of Computing and Dept of Physics and Mathematics, Center for Photonics Sciences)",
+    "focus": "Spectral measurement and imaging 200-2500 nm, multiangle and fluorescence characterisation, spectral image compression, reconstruction and segmentation; medical imaging, industrial quality control and airborne forest hyperspectral analysis",
+    "url": "https://uefconnect.uef.fi/en/computational-spectral-imaging"
+   },
+   {
+    "name": "Dr. Victor Maus (PI) and Prof. Markku Tukiainen (contact)",
+    "lab": "MINE-THE-GAP project, School of Computing, Kuopio",
+    "focus": "Deep learning on satellite, radar and hyperspectral data for mining sites",
+    "url": "https://uef.varbi.com/en/what:job/jobID:978704/"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Foreign applicants must demonstrate sufficient English proficiency (LUMETO); the Kuopio posting requires good written and spoken English",
+  "deadline": null,
+  "deadline_note": "LUMETO study-right admission is rolling with decisions several times a year. The open hyperspectral-related Kuopio post closes 2026-11-17 23:59 EET; the study right is applied for after selection via Studyinfo.",
+  "deadline_cycle": "Rolling doctoral admission; positions advertised individually",
+  "fee": "Not stated on the pages read",
+  "salary": "About EUR 2,710-2,845 per month at start (UEF posting, three-year contract from 1 Feb 2027)",
+  "fit": 5,
+  "fit_reason": "Long-standing dedicated spectral imaging group (Hauta-Kasari) plus a live doctoral post using multispectral and hyperspectral classification.",
+  "admissions_url": "https://sites.uef.fi/dp-fobi/wp-content/uploads/sites/575/2026/07/DP_FOBI_Application_Guide-1.pdf",
+  "jobs_url": "https://uef.varbi.com",
+  "jobs_platform": "Varbi",
+  "open_positions": [
+   {
+    "title": "Doctoral Researcher (PhD Student), 3 positions, Development of Data Science and AI for Spatial Data (topic 3: minerals and commodities from multispectral/hyperspectral data)",
+    "url": "https://uef.varbi.com/en/what:job/jobID:978704/",
+    "deadline": "2026-11-17",
+    "note": "Kuopio campus, School of Computing, ERC MINE-THE-GAP, 3 years from 2027-02-01; deep learning on Earth observation data, not camera hardware. Master's in a quantitative field; final-year Master's students can apply if degree is delivered by 2026-12-15."
+   }
+  ],
+  "sources": [
+   "https://uefconnect.uef.fi/en/computational-spectral-imaging",
+   "https://uefconnect.uef.fi/en/person/markku.hauta-kasari/",
+   "https://uef.varbi.com/en/what:job/jobID:978704/",
+   "https://duunitori.fi/tyopaikat/tyo/doctoral-researcher-phd-student-3-positions-development-of-data-science-and-ai-for-spatial-data-scsom-20675870",
+   "https://sites.uef.fi/dp-fobi/wp-content/uploads/sites/575/2026/07/DP_FOBI_Application_Guide-1.pdf",
+   "https://sites.uef.fi/spectral/research/"
+  ],
+  "notes": "The LUMETO details came from a search summary of the UEF DP-FOBI/LUMETO guide, not read in full. The Spectral Color group is located in Joensuu; the open post is in Kuopio, not Joensuu. The uefconnect page was 403 to the fetch tool, so group details come from sites.uef.fi/spectral/research and search results. Hauta-Kasari's current status is shown as head of the group. No currently open post at the Joensuu spectral group was verified. A UEF Joensuu physics/mathematics post with deadline 2026-10-01 is closed."
+ },
+ {
+  "id": "lut-university",
+  "university": "LUT University",
+  "city": "Lappeenranta",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "LUT Doctoral School, doctoral programme in Computational Engineering / Engineering Science (field to be agreed with supervisors)",
+  "alt_programs": "Junior researcher posts also require applying for the doctoral study right within the first two months of employment",
+  "labs": [
+   {
+    "name": "Prof. Lasse Lensu",
+    "lab": "Computer Vision and Pattern Recognition Laboratory (CVPRL), Department of Computational Engineering",
+    "focus": "Machine vision, pattern recognition, medical image analysis; earlier spectral retinal imaging and hyperspectral segmentation papers (2014-2018), spectral imaging not listed as a current research area",
+    "url": "https://www.lut.fi/en/profiles/lasse-lensu"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Not verified",
+  "deadline": null,
+  "deadline_note": "LUT doctoral admission is rolling: supervisors must support the plan before applying via Studyinfo; applicants with no LUT connection should use the Expression of Interest form. LUT gives no doctoral scholarships.",
+  "deadline_cycle": "Rolling admission; positions advertised individually",
+  "fee": "Not verified",
+  "salary": null,
+  "fit": 2,
+  "fit_reason": "Computer vision lab with older spectral retinal imaging work, but no current spectral camera or filter research confirmed.",
+  "admissions_url": "https://elut.lut.fi/en/node/560",
+  "jobs_url": "https://www.lut.fi/en/careers",
+  "jobs_platform": "Not confirmed (postings appear on laura.fi, academicpositions.com and duunitori.fi)",
+  "open_positions": [],
+  "sources": [
+   "https://www.lut.fi/en/profiles/lasse-lensu",
+   "https://elut.lut.fi/en/node/560",
+   "https://academicpositions.es/ad/lut-university/2026/post-doctoral-researcher-in-computer-vision-with-applications-in-conservation-and-environmental-science/250224?locale=it"
+  ],
+  "notes": "The jobs_url is a guess at the official work page and was not opened. A 2026 LUT computer vision postdoc (deadline 2026-08-16) is closed and is a postdoc. Kaarna and Parkkinen (spectral image database authors) were not checked for current LUT status; the last 6,709 characters of Lensu's profile were not read. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ },
+ {
+  "id": "abo-akademi-university",
+  "university": "Åbo Akademi University",
+  "city": "Turku",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "university",
+  "program": "Faculty of Science and Engineering doctoral studies (no spectral imaging programme identified)",
+  "alt_programs": "Salaried doctoral researcher posts are advertised individually",
+  "labs": [],
+  "gre": "Not considered",
+  "gre_note": "Not verified",
+  "deadline": null,
+  "deadline_note": "No admission rounds were researched; doctoral researcher posts are advertised individually with their own deadlines.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "Not verified",
+  "salary": "About EUR 2,700 per month at start for a 2026 phytoplankton ecology post (aggregator snippet, not an imaging post)",
+  "fit": 1,
+  "fit_reason": "No spectral, hyperspectral, metasurface or computational imaging group was found at Åbo Akademi.",
+  "admissions_url": null,
+  "jobs_url": "https://laura.fi",
+  "jobs_platform": "Laura (laura.fi), per search results; not opened",
+  "open_positions": [],
+  "sources": [
+   "https://academicpositions.fi/employer/abo-akademi-university?locale=no",
+   "https://laura.fi/?p=3663268"
+  ],
+  "notes": "Only searched generically; no faculty were verified. A bioimaging postdoc (cell migration lab) closed 2026-02-23. Turku PET Centre imaging work is medical, joint with the University of Turku, not spectral."
+ },
+ {
+  "id": "vtt",
+  "university": "VTT Technical Research Centre of Finland",
+  "city": "Espoo",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "institute",
+  "program": "VTT is not degree-granting: a doctorate is done as a VTT employee (research scientist) enrolled at a partner university such as Aalto or Tampere. VTT's careers page lists a Postdoctoral Programme but no doctoral researcher posts.",
+  "alt_programs": "VTT collaborates with Tampere University (EPheS), Jyväskylä and Helsinki (Smart-HSI); the route to a PhD there is to be hired on a project and register at the university",
+  "labs": [
+   {
+    "name": "Dr. Heikki Saari",
+    "lab": "VTT hyperspectral imaging (Fabry-Perot interferometer technologies)",
+    "focus": "Piezo and MOEMS Fabry-Perot interferometer based hyperspectral imagers (e.g. 450-850 nm tunable source paper, 2026, Sensing and Imaging 27, 99, co-authored); current VTT employment not confirmed on a staff page",
+    "url": "https://cris.vtt.fi/en/publications/active-hyperspectral-imaging-with-a-fabryp%C3%A9rot-interferometer-bas/"
+   },
+   {
+    "name": "Aapo Varpula",
+    "lab": "Medical microsystems team, EPheS project coordinator",
+    "focus": "EPheS (EUR 4.2M, 2025-2028): tunable spectral filters combining metalenses with MEMS Fabry-Perot filters for gas sensing and long-wave IR hyperspectral imaging, built in VTT's 200 mm cleanroom, with Tampere University",
+    "url": "https://www.vttresearch.com/en/news-and-ideas/future-substances-can-be-identified-miniature-devices-based-metalenses"
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "English is the working language in applications; formal test not stated",
+  "deadline": null,
+  "deadline_note": "No doctoral rounds; VTT hires researchers into advertised posts and the doctorate is arranged with a university.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee mentioned",
+  "salary": null,
+  "fit": 5,
+  "fit_reason": "VTT builds the Fabry-Perot hyperspectral imagers and is leading a metalens plus tunable MEMS filter spectral imaging project, matching his filter fabrication goal.",
+  "admissions_url": null,
+  "jobs_url": "https://www.vttresearch.com/en/careers",
+  "jobs_platform": "Talentadore (ats.talentadore.com)",
+  "open_positions": [
+   {
+    "title": "Research Scientist, CMOS integrated 2D sensors",
+    "url": "https://www.vttresearch.com/en/careers",
+    "deadline": "2026-11-15",
+    "note": "Listed on VTT careers page; specific posting not opened, so relevance to imaging is unverified and it is a research scientist (not doctoral) role"
+   }
+  ],
+  "sources": [
+   "https://www.vttresearch.com/en/careers",
+   "https://www.vttresearch.com/en/news-and-ideas/future-substances-can-be-identified-miniature-devices-based-metalenses",
+   "https://www.tuni.fi/en/news/new-photonics-project-targets-smarter-greener-sensing-technologies",
+   "https://cris.vtt.fi/en/publications/active-hyperspectral-imaging-with-a-fabryp%C3%A9rot-interferometer-bas/",
+   "https://jyx.jyu.fi/jyx/Record/jyx_123456789_110778"
+  ],
+  "notes": "The program text describing how a doctorate works at VTT is general knowledge of the Finnish system, not from a VTT page I read. Saari's current role and group leadership were not confirmed on an official VTT page. Oulu has a historic VTT hyperspectral team (per a VTT article summary), not verified. The 'Research Scientist, CMOS integrated 2D sensors' post may relate to imaging sensors but is not doctoral-level necessarily."
+ },
+ {
+  "id": "fgi",
+  "university": "Finnish Geospatial Research Institute",
+  "city": "Espoo",
+  "country": "Finland",
+  "area": "Europe",
+  "type": "institute",
+  "program": "FGI (part of the National Land Survey of Finland) is not degree-granting: doctoral researchers are typically employed at FGI while enrolled at a partner university such as Aalto, Helsinki or Jyväskylä; FGI posts PhD student roles through the state job board (e.g. gravity and VLBI posts in 2026).",
+  "alt_programs": "Collaboration with JYU on hyperspectral processing (Smart-HSI) suggests JYU as a possible doctoral route; not confirmed",
+  "labs": [
+   {
+    "name": "Research Prof. Eija Honkavaara",
+    "lab": "Department of Remote Sensing and Photogrammetry (per a 2020s profile), drone hyperspectral imaging",
+    "focus": "UAV-based multi- and hyperspectral imaging with Fabry-Perot camera, radiometric correction, forestry and agriculture; contact for Smart-HSI",
+    "url": "https://www.jyu.fi/en/news/finnish-researchers-developing-new-space-technology-data-from-hyperspectral-cameras-help-society"
+   },
+   {
+    "name": "Research Manager Eetu Puttonen",
+    "lab": "Mapping and Change Analysis Applications with Multiple Scale Remote Sensing",
+    "focus": "Multispectral and hyperspectral laser scanning, change detection (per search summary)",
+    "url": null
+   }
+  ],
+  "gre": "Not considered",
+  "gre_note": "Not verified",
+  "deadline": null,
+  "deadline_note": "No doctoral rounds; PhD roles are advertised individually. Found 2026 PhD posts in geodesy only.",
+  "deadline_cycle": "Positions advertised individually",
+  "fee": "No application fee mentioned",
+  "salary": null,
+  "fit": 4,
+  "fit_reason": "Hyperspectral drone and laser scanning remote sensing with real camera calibration work, but the work is applied remote sensing rather than filter or camera design.",
+  "admissions_url": null,
+  "jobs_url": "https://www.maanmittauslaitos.fi/en/node/18888",
+  "jobs_platform": "Valtiolle.fi (state recruitment portal), per postings found; Talentadore also seen",
+  "open_positions": [],
+  "sources": [
+   "https://www.jyu.fi/en/news/finnish-researchers-developing-new-space-technology-data-from-hyperspectral-cameras-help-society",
+   "https://ictagrifood.eu/user-profile/4004",
+   "https://valtiolle.fi/en/jobs/phd-student-in-gravity-research-23588/",
+   "https://www.maanmittauslaitos.fi/en/node/18888"
+  ],
+  "notes": "Honkavaara's and Puttonen's current employment came from third-party profiles and search summaries; no official FGI staff page was read. jobs_url is the NLS page that appeared in results, not opened. FGI geodesy PhD posts are not relevant. A Smart-HSI page shows FGI and JYU did data processing and VTT hardware; project ended 2023. Links checked 2026-11-11: dead or malformed vacancy/admissions/profile links were removed or replaced."
+ }
+]
