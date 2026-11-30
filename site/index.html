@@ -53,6 +53,18 @@ header p { margin: 0; color: var(--muted); }
 .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; padding: 10px; margin-bottom: 10px; }
 .controls input[type=search] { flex: 1 1 240px; min-width: 0; }
+.datepick { display: inline-flex; max-width: 100%; }
+.datepick select { border-radius: 7px 0 0 7px; border-right: 0; min-width: 0; }
+.datepick input { border-radius: 0 7px 7px 0; min-width: 0; }
+.datepick .dateclear { display: none; border-radius: 0 7px 7px 0; border-left: 0; padding: 6px 10px; }
+.datepick.on input { border-radius: 0; }
+.datepick.on .dateclear { display: inline-block; }
+.datepick.on select, .datepick.on input, .datepick.on .dateclear { border-color: var(--accent); }
+input[type=date] { color-scheme: light; }
+:root[data-theme="dark"] input[type=date] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) input[type=date] { color-scheme: dark; } }
+.datechip { display: inline-block; margin: 8px 4px 0; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.datechip:hover { border-color: var(--accent); }
 input, select, button { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
   border-radius: 7px; padding: 6px 9px; }
 button { cursor: pointer; }
@@ -168,6 +180,15 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
         <option value="60">Next 60 days</option>
         <option value="passed">Passed</option>
       </select>
+      <span class="datepick" title="Pick a date to see which universities have a deadline then">
+        <select id="fDlMode" aria-label="How to match the date">
+          <option value="on" title="Deadline on exactly this date">Deadline on</option>
+          <option value="by" title="Deadline between today and this date">Deadline by</option>
+          <option value="after" title="Deadline on or after this date">Deadline from</option>
+        </select>
+        <input type="date" id="fDate" aria-label="Deadline date">
+        <button type="button" class="dateclear" data-for="fDate" title="Clear the date">&times;</button>
+      </span>
       <select id="fRegion" title="Region or country"></select>
       <select id="fStatus" title="My status">
         <option value="">My status: any</option>
@@ -211,6 +232,15 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
         <option value="dementia">Dementia &amp; Alzheimer's</option>
         <option value="ageing">Ageing &amp; care of older adults</option>
       </select>
+      <span class="datepick" title="Pick a date to see which positions close then">
+        <select id="oDlMode" aria-label="How to match the date">
+          <option value="on" title="Deadline on exactly this date">Deadline on</option>
+          <option value="by" title="Deadline between today and this date">Deadline by</option>
+          <option value="after" title="Deadline on or after this date">Deadline from</option>
+        </select>
+        <input type="date" id="oDate" aria-label="Deadline date">
+        <button type="button" class="dateclear" data-for="oDate" title="Clear the date">&times;</button>
+      </span>
       <select id="oCountry" title="Country"></select>
       <select id="oStatus" title="My status">
         <option value="">My status: any</option>
@@ -289,6 +319,29 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     var p = String(d).slice(0, 10).split("-"); var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1] - 1];
     return m + " " + (+p[2]) + ", " + p[0];
   }
+  // deadline date filter: "on" that day, "by" from today through that day, "after" on or after it
+  function dateTest(mode, pick) {
+    if (!pick) return null;
+    return function (d) {
+      d = d ? String(d).slice(0, 10) : "";
+      if (!d) return false;
+      return mode === "by" ? d >= todayISO && d <= pick : mode === "after" ? d >= pick : d === pick;
+    };
+  }
+  function dateDesc(mode, pick) {
+    return (mode === "by" ? "deadline between today and " : mode === "after" ? "deadline on or after " : "deadline on ") + fmtDate(pick);
+  }
+  // when nothing matches the picked day, offer the nearest days that do have a deadline
+  function nearDates(dates, pick) {
+    var n = {};
+    dates.forEach(function (d) { if (d) { d = String(d).slice(0, 10); n[d] = (n[d] || 0) + 1; } });
+    var t = new Date(pick).getTime();
+    var keys = Object.keys(n).sort(function (a, b) { return Math.abs(new Date(a) - t) - Math.abs(new Date(b) - t); }).slice(0, 5).sort();
+    if (!keys.length) return "";
+    return "<div>Nearest days with a deadline: " + keys.map(function (d) {
+      return '<a class="datechip" data-date="' + d + '" title="Show this day">' + fmtDate(d) + " (" + n[d] + ")</a>";
+    }).join("") + "</div>";
+  }
   function nname(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
   function val(id) { return document.getElementById(id).value; }
   function setVal(id, v) { document.getElementById(id).value = v; }
@@ -359,6 +412,15 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     var ds = (openByUni[u.id] || []).filter(function (o) { return o._dl != null; }).sort(function (a, b) { return a._dl - b._dl; });
     if (ds.length) { u._posDeadline = ds[0].deadline; u._dl = ds[0]._dl; }
   });
+  // every date the date filter can match: the program deadline, and for Nordic rows each open position's deadline too
+  DATA.forEach(function (u) {
+    var ds = u.deadline ? [String(u.deadline).slice(0, 10)] : [];
+    if (u.area !== "US") (openByUni[u.id] || []).forEach(function (o) {
+      var d = o.deadline ? String(o.deadline).slice(0, 10) : "";
+      if (d && ds.indexOf(d) < 0) ds.push(d);
+    });
+    u._dates = ds.sort();
+  });
 
   // ================= Programs view =================
   var COLS = [
@@ -392,14 +454,24 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     var cls = d < 0 ? "b-neutral" : d <= 21 ? "b-bad" : d <= 45 ? "b-warn" : "b-good";
     return '<span class="badge ' + cls + '">' + (d < 0 ? "passed" : d === 0 ? "today" : d + " days") + "</span>";
   }
+  // a Nordic row shows only its earliest date, so say which later position or round matched the picked date
+  function dateNote(u) {
+    var t = dateTest(val("fDlMode"), val("fDate"));
+    if (!t) return "";
+    var shown = String(u._posDeadline || (u.deadline && u._dl >= 0 ? u.deadline : "")).slice(0, 10);
+    var round = String(u.deadline || "").slice(0, 10);
+    var hit = u._dates.filter(t).filter(function (d) { return d !== shown; });
+    return hit.length ? "<small><b>" + hit.map(function (d) { return (d === round ? "doctoral round " : "a position closes ") + fmtDate(d); }).join(", ") + "</b></small>" : "";
+  }
   function dlCell(u) {
     if (u.area !== "US") {
+      var dn = dateNote(u);
       if (u._posDeadline)
-        return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u._posDeadline) + "</span> " + dlBadge(u._dl) + openBadge(u) + "<small>earliest open position closes</small></div>";
+        return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u._posDeadline) + "</span> " + dlBadge(u._dl) + openBadge(u) + "<small>earliest open position closes</small>" + dn + "</div>";
       if (!u.deadline || u._dl < 0)
-        return '<div class="dl"><span class="badge b-neutral" title="' + esc(u.deadline_cycle || "") + '">Posted positions</span>' + openBadge(u) + "<small>no yearly deadline</small></div>";
+        return '<div class="dl"><span class="badge b-neutral" title="' + esc(u.deadline_cycle || "") + '">Posted positions</span>' + openBadge(u) + "<small>no yearly deadline</small>" + dn + "</div>";
       return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(u.deadline) + "</span> " + dlBadge(u._dl) + openBadge(u) +
-        '<small title="' + esc(u.deadline_cycle || "") + '">doctoral programme round</small></div>';
+        '<small title="' + esc(u.deadline_cycle || "") + '">doctoral programme round</small>' + dn + "</div>";
     }
     if (!u.deadline) return '<span class="badge b-neutral">' + esc(u.deadline_note ? "See note" : "Unverified") + "</span>";
     var cyc = u.deadline_estimated ? '<small title="' + esc(u.deadline_cycle) + '">estimated from last cycle</small>'
@@ -411,9 +483,10 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     return '<span class="fit" title="Research fit ' + n + '/5">' + s + "</span>";
   }
 
-  function filtered() {
+  function filtered(skipDate) {
     var q = val("q").trim().toLowerCase();
     var g = val("fGre"), f = +val("fFit"), dl = val("fDl"), rg = val("fRegion"), st = val("fStatus");
+    var dt = skipDate ? null : dateTest(val("fDlMode"), val("fDate"));
     return DATA.filter(function (u) {
       if (!inArea(u.area)) return false;
       if (q) {
@@ -427,6 +500,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
       if (dl === "open" && !(u._dl == null || u._dl >= 0)) return false;
       if (dl === "passed" && !(u._dl != null && u._dl < 0)) return false;
       if ((dl === "30" || dl === "60") && !(u._dl != null && u._dl >= 0 && u._dl <= +dl)) return false;
+      if (dt && !u._dates.some(dt)) return false;
       if (rg && u.region !== rg) return false;
       if (st === "__any" && !status[u.id]) return false;
       if (st && st !== "__any" && status[u.id] !== st) return false;
@@ -519,8 +593,19 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     document.getElementById("head").innerHTML = headHtml(COLS, sortKey, sortDir);
     var rows = sortRows(filtered());
     var total = DATA.filter(function (u) { return inArea(u.area); }).length;
-    document.getElementById("count").textContent = rows.length + " of " + total + " shown";
-    if (!rows.length) { document.getElementById("body").innerHTML = '<tr><td class="empty" colspan="' + COLS.length + '">No programs match these filters.</td></tr>'; return; }
+    var pick = val("fDate");
+    document.getElementById("fDate").parentNode.classList.toggle("on", !!pick);
+    document.getElementById("count").textContent = rows.length + " of " + total + " shown" + (pick ? ", " + dateDesc(val("fDlMode"), pick) : "");
+    if (!rows.length) {
+      var msg = "No programs match these filters.";
+      if (pick) {
+        var pool = filtered(true), ds = [];
+        pool.forEach(function (u) { ds = ds.concat(u._dates); });
+        msg = "No programs with a " + esc(dateDesc(val("fDlMode"), pick)) + (pool.length < total ? " under the other filters" : "") + "." + nearDates(ds, pick);
+      }
+      document.getElementById("body").innerHTML = '<tr><td class="empty" colspan="' + COLS.length + '">' + msg + "</td></tr>";
+      return;
+    }
     document.getElementById("body").innerHTML = rows.map(function (u) {
       var labs = (u.labs || []).map(function (l) { return esc(l.name.replace(/^Prof\.?\s*/i, "").replace(/^Dr\.?\s*/i, "")); }).join(", ");
       var main = '<tr class="main" data-id="' + esc(u.id) + '">' +
@@ -563,7 +648,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     cards.push([mine, "marked by me", function () { reset(); setVal("fStatus", "__any"); }]);
     statCards("stats", cards, function () { if (view === "programs") render(); });
   }
-  function reset() { ["q", "fGre", "fDl", "fRegion", "fStatus"].forEach(function (id) { setVal(id, ""); }); setVal("fFit", "0"); sortKey = "_idx"; sortDir = 1; }
+  function reset() { ["q", "fGre", "fDl", "fRegion", "fStatus", "fDate"].forEach(function (id) { setVal(id, ""); }); setVal("fFit", "0"); setVal("fDlMode", "on"); sortKey = "_idx"; sortDir = 1; }
 
   // ================= Openings view =================
   var OCOLS = [
@@ -581,10 +666,12 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   var TOPIC_NAMES = { rai: "Responsible AI", dementia: "Dementia & Alzheimer's", ageing: "Ageing & care" };
   var oSortKey = "_default", oSortDir = 1;
 
-  function ofiltered() {
+  function ofiltered(skipDate) {
     var q = val("oq").trim().toLowerCase(), show = val("oShow"), rel = val("oRel"), c = val("oCountry"), st = val("oStatus"), tp = val("oTopic");
+    var dt = skipDate ? null : dateTest(val("oDlMode"), val("oDate"));
     return OPEN.filter(function (o) {
       if (!inArea(o._area)) return false;
+      if (dt && !dt(o.deadline)) return false;
       if (show === "open" && !o._open) return false;
       if (show === "new" && !o._new) return false;
       if (rel === "core" && o.relevance !== "core") return false;
@@ -643,11 +730,17 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     note.innerHTML = area === "US"
       ? "Openings are tracked for Nordic universities. US PhD admission runs through the yearly program application, so there are no posted positions to track; use the Programs tab."
       : "Openings are tracked for Nordic universities, where a PhD is an advertised, salaried position. US programs are in the Programs tab.";
-    var rows = osort(ofiltered());
-    document.getElementById("ocount").textContent = rows.length + " shown";
+    var rows = osort(ofiltered()), pick = val("oDate");
+    document.getElementById("oDate").parentNode.classList.toggle("on", !!pick);
+    document.getElementById("ocount").textContent = rows.length + " shown" + (pick ? ", " + dateDesc(val("oDlMode"), pick) : "");
     if (!rows.length) {
-      document.getElementById("obody").innerHTML = '<tr><td class="empty" colspan="' + OCOLS.length + '">' +
-        (OPEN.length ? "No openings match these filters." : "No openings yet. The daily check writes them here after its first run.") + "</td></tr>";
+      var msg = OPEN.length ? "No openings match these filters." : "No openings yet. The daily check writes them here after its first run.";
+      if (OPEN.length && pick) {
+        msg = "No openings with a " + esc(dateDesc(val("oDlMode"), pick)) + "." +
+          (val("oShow") !== "all" && pick < todayISO ? " That day has passed: choose <b>All, including closed</b> to see posts that closed then." : "") +
+          nearDates(ofiltered(true).map(function (o) { return o.deadline; }), pick);
+      }
+      document.getElementById("obody").innerHTML = '<tr><td class="empty" colspan="' + OCOLS.length + '">' + msg + "</td></tr>";
       return;
     }
     document.getElementById("obody").innerHTML = rows.map(function (o) {
@@ -676,7 +769,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     ];
     statCards("ostats", cards, orender);
   }
-  function oreset() { setVal("oq", ""); setVal("oShow", "open"); setVal("oRel", ""); setVal("oTopic", ""); setVal("oCountry", ""); setVal("oStatus", ""); oSortKey = "_default"; oSortDir = 1; }
+  function oreset() { setVal("oq", ""); setVal("oShow", "open"); setVal("oRel", ""); setVal("oTopic", ""); setVal("oCountry", ""); setVal("oStatus", ""); setVal("oDate", ""); setVal("oDlMode", "on"); oSortKey = "_default"; oSortDir = 1; }
   function renderOFoot() {
     var h = "";
     if (!OMETA) h += "<p><b>The daily check has not run yet.</b> It runs <code>check_openings.py</code> every morning and writes the results here.</p>";
@@ -807,6 +900,33 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   });
   ["oq", "oShow", "oRel", "oTopic", "oCountry", "oStatus"].forEach(function (id) {
     document.getElementById(id).addEventListener(id === "oq" ? "input" : "change", orender);
+  });
+  // date filter: a date range reads best in date order, so leave the default sort for deadline order
+  // and put the default sort back when the date is cleared, unless a column header was clicked meanwhile
+  var autoSort = { f: false, o: false };
+  function onDateChange(isOpen) {
+    if (isOpen) {
+      if (val("oDate") && val("oDlMode") !== "on" && oSortKey === "_default") { oSortKey = "_dl"; oSortDir = 1; autoSort.o = true; }
+      else if (!val("oDate") && autoSort.o && oSortKey === "_dl") { oSortKey = "_default"; oSortDir = 1; autoSort.o = false; }
+      orender();
+    } else {
+      if (val("fDate") && val("fDlMode") !== "on" && sortKey === "_idx") { sortKey = "_dl"; sortDir = 1; autoSort.f = true; }
+      else if (!val("fDate") && autoSort.f && sortKey === "_dl") { sortKey = "_idx"; sortDir = 1; autoSort.f = false; }
+      render();
+    }
+  }
+  [["fDlMode", 0], ["fDate", 0], ["oDlMode", 1], ["oDate", 1]].forEach(function (p) {
+    document.getElementById(p[0]).addEventListener("change", function () { onDateChange(p[1]); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".dateclear"), function (btn) {
+    btn.onclick = function () { var id = btn.getAttribute("data-for"); setVal(id, ""); onDateChange(id === "oDate"); };
+  });
+  // "nearest days" chips in an empty result jump to that day
+  [["body", "fDate", "fDlMode", 0], ["obody", "oDate", "oDlMode", 1]].forEach(function (p) {
+    document.getElementById(p[0]).addEventListener("click", function (e) {
+      var a = e.target.closest("a.datechip"); if (!a) return;
+      e.preventDefault(); setVal(p[1], a.getAttribute("data-date")); setVal(p[2], "on"); onDateChange(p[3]);
+    });
   });
   Array.prototype.forEach.call(document.querySelectorAll(".themebtn"), function (btn) {
     btn.onclick = function () {

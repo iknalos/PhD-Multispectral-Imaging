@@ -14,6 +14,8 @@ On this PC: double-click `start.bat`. It rebuilds `site/data.js` from `research/
 The page also works if you open `site/index.html` directly in a browser.
 `http://localhost:5210/#openings` opens the Openings tab directly.
 
+**Deadline date filter**, on both tabs: pick a date next to the Deadline filter. **Deadline on** shows only deadlines on that day, **Deadline by** shows those between today and that day, and **Deadline from** shows that day and later. On Programs, a Nordic row matches when any of its open positions closes on the date; the cell then says which one, because the row itself shows only the earliest. If nothing falls on the day, the page offers the nearest days that do have a deadline. The × button clears the date.
+
 ## What is in each Programs column
 
 | Column | Source |
