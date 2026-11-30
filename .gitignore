@@ -2,3 +2,6 @@ __pycache__/
 logs/
 # cached copies of vacancy pages, rebuilt by check_openings.py
 research/openings_cache/
+# private: my eligibility verdicts and citizenship-specific scholarships (local copy only)
+research/fellowships_private.json
+site/fellowships_me.js

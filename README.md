@@ -56,6 +56,17 @@ It writes `site/openings.js` and appends one line per run to `logs/openings.log`
 - **Source health:** listed at the bottom of the Openings tab. A source that breaks shows as an error and does not look like "no jobs".
 - **Research badge:** these openings were found by hand during the research pass (`open_positions` in the batch files), not by the daily check.
 
+## Fellowships tab
+
+Added 2026-11-30. External fellowships and scholarships that you apply for yourself, for a PhD in the US or in Europe, with the Nordic foundations that fund doctoral researchers. `http://localhost:5210/#fellowships` opens it directly.
+
+- **Timeline:** the upcoming deadlines, month by month. Click one to show it in the table. A `~` after the day means the date is estimated.
+- **When to apply:** *Before admission* means you can apply as a prospective student, and an award makes the PhD application stronger. *After enrolling* means only enrolled PhD students can apply, often through a university nomination.
+- **Deadline:** read on each official page on the date in the footer. When this cycle has closed, the next cycle's date is shown; *estimated* means the funder has not published it yet, so last cycle's date was moved forward one year.
+- **Add to calendar** downloads the upcoming deadlines in the current view as an `.ics` calendar file, with reminders 14 and 3 days before.
+- My status per fellowship is kept in this browser under the key `usphd_fellowstatus_v1`.
+- **Data:** `research/fellowships.json`, turned into `site/fellowships.js` by `build_data.py`. Deadlines change every year, so re-check them each autumn. A local-only file can add personal notes; it is gitignored and never published.
+
 ## Professors and recent papers
 
 - `research/faculty_g1.json` to `faculty_g10.json` hold the 4 professors per university, keyed by university id. They override the older 1-3 names in the batch files. `g9` and `g10` are a gap-fill pass and override `g1`-`g8` for the universities they contain. A person can have `alt_names`, such as a former name, used for the paper lookup.

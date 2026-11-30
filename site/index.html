@@ -130,7 +130,30 @@ textarea { width: 100%; min-height: 60px; font: inherit; color: var(--ink); back
 .foot td, .foot th { padding: 4px 10px; }
 details.health summary { cursor: pointer; margin: 8px 0 4px; }
 .empty { padding: 30px; text-align: center; color: var(--muted); }
+.timeline { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
+.timeline h3 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
+.tl-month { display: flex; gap: 12px; align-items: baseline; padding: 5px 0; border-top: 1px solid var(--line); }
+.tl-month:first-of-type { border-top: 0; }
+.tl-month > b { flex: 0 0 72px; font-size: 13px; }
+.tl-items { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.tl-item { cursor: pointer; border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 12.5px; color: var(--ink); background: var(--bg); }
+.tl-item:hover { border-color: var(--accent); }
+.tl-item i { font-style: normal; color: var(--muted); margin-right: 5px; font-variant-numeric: tabular-nums; }
+.tl-item.soon { border-color: var(--bad); }
+.tl-item.soon i { color: var(--bad); font-weight: 600; }
+td.fname { min-width: 260px; max-width: 360px; }
+td.fname b { display: block; }
+td.fname small, td.fwhere small { display: block; color: var(--muted); }
+td.fname details { margin-top: 4px; font-size: 12.5px; }
+td.fname summary { cursor: pointer; color: var(--accent); }
+td.fname details p { margin: 4px 0; }
+td.fwhere { min-width: 150px; max-width: 220px; font-size: 13px; }
+td.fwho { min-width: 240px; max-width: 380px; }
+.mereason { font-size: 12.5px; margin-top: 3px; }
+select.wstatus { padding: 4px 6px; font-size: 12.5px; }
 @media (max-width: 700px) {
+  .tl-month { flex-direction: column; gap: 4px; }
+  .tl-month > b { flex: none; }
   header h1 { font-size: 19px; }
   .count { margin-left: 0; width: 100%; }
   .seg button { padding: 7px 12px; }
@@ -152,6 +175,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     <nav class="tabs" id="tabs">
       <button data-v="programs">Programs</button>
       <button data-v="openings">Openings <span class="badge b-bad hidden" id="newcount"></span></button>
+      <button data-v="fellowships">Fellowships</button>
     </nav>
   </header>
 
@@ -259,11 +283,76 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
 
     <div class="foot" id="ofoot"></div>
   </section>
+
+  <section id="vFellowships" class="hidden">
+    <div class="stats" id="wstats"></div>
+    <div class="timeline hidden" id="wtimeline"></div>
+
+    <div class="controls">
+      <input type="search" id="wq" placeholder="Search fellowship, funder, country, topic...">
+      <select id="wStage" title="When you can apply">
+        <option value="">When: any</option>
+        <option value="before">Apply before admission</option>
+        <option value="after">Only after enrolling</option>
+      </select>
+      <select id="wMe" title="Can I apply" class="hidden">
+        <option value="">For me: any</option>
+        <option value="ok">I can apply, or check</option>
+        <option value="yes">I can apply</option>
+        <option value="check">Check the rules</option>
+        <option value="no">Not eligible</option>
+      </select>
+      <select id="wTopic" title="Topic">
+        <option value="">Topic: any</option>
+        <option value="spectral">Spectral imaging &amp; optics</option>
+        <option value="ai">AI</option>
+        <option value="rai">Responsible AI</option>
+        <option value="dementia">Dementia</option>
+        <option value="ageing">Ageing &amp; care</option>
+      </select>
+      <select id="wDl" title="Deadline">
+        <option value="">Deadline: any</option>
+        <option value="upcoming">Upcoming</option>
+        <option value="30">Next 30 days</option>
+        <option value="60">Next 60 days</option>
+        <option value="passed">Closed this cycle</option>
+      </select>
+      <span class="datepick" title="Pick a date to see which fellowships close then">
+        <select id="wDlMode" aria-label="How to match the date">
+          <option value="on" title="Deadline on exactly this date">Deadline on</option>
+          <option value="by" title="Deadline between today and this date">Deadline by</option>
+          <option value="after" title="Deadline on or after this date">Deadline from</option>
+        </select>
+        <input type="date" id="wDate" aria-label="Deadline date">
+        <button type="button" class="dateclear" data-for="wDate" title="Clear the date">&times;</button>
+      </span>
+      <select id="wStatus" title="My status">
+        <option value="">My status: any</option>
+        <option value="__any">Marked by me</option>
+      </select>
+      <button id="wics" title="Download the upcoming deadlines in this view as calendar events, with reminders">Add to calendar</button>
+      <button class="themebtn" title="Toggle light/dark">Theme</button>
+      <span class="count" id="wcount"></span>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead><tr id="whead"></tr></thead>
+        <tbody id="wbody"></tbody>
+      </table>
+    </div>
+
+    <div class="foot" id="wfoot"></div>
+  </section>
 </div>
 
 <script>
 // cache-busting so a page left open picks up the daily openings file on reload
-(function () { var t = Date.now(); document.write('<script src="data.js?t=' + t + '"><\/script><script src="openings.js?t=' + t + '"><\/script>'); })();
+// fellowships_me.js exists only on this PC (gitignored); on the public copy it is simply missing
+(function () {
+  var t = Date.now();
+  document.write(["data.js", "openings.js", "fellowships.js", "fellowships_me.js"].map(function (f) { return '<script src="' + f + "?t=" + t + '"><\/script>'; }).join(""));
+})();
 </script>
 <script>
 (function () {
@@ -288,7 +377,8 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   try { var qa = new URLSearchParams(location.search).get("area"); if (qa) area = qa.charAt(0).toUpperCase() + qa.slice(1).toLowerCase(); } catch (e) {}
   if (area === "Us") area = "US";
   if (["All", "US", "Europe"].indexOf(area) < 0) area = "All";
-  var view = location.hash === "#openings" ? "openings" : "programs";
+  function viewFromHash() { return location.hash === "#openings" ? "openings" : location.hash === "#fellowships" ? "fellowships" : "programs"; }
+  var view = viewFromHash();
 
   try { var t = localStorage.getItem("usphd_theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
 
@@ -790,6 +880,200 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     document.getElementById("ofoot").innerHTML = h;
   }
 
+  // ================= Fellowships view =================
+  // fellowships.js is public. fellowships_me.js stays on this PC (gitignored): my "can I apply" verdicts,
+  // plus scholarships tied to my citizenship. Without it the page shows only each fellowship's own rules.
+  var FME = window.FELLOWSHIPS_ME || null;
+  var FMETA = window.FELLOWSHIPS_META || {};
+  var WSTATUS_KEY = "usphd_fellowstatus_v1";
+  var WSTATUSES = ["", "Interested", "Preparing", "Submitted", "Shortlisted", "Awarded", "Rejected", "Skip"];
+  var wstatus = load(WSTATUS_KEY);
+  var FELL = (window.FELLOWSHIPS || []).concat((FME && FME.entries) || []);
+  var W_TOPICS = { spectral: "Spectral imaging & optics", ai: "AI", rai: "Responsible AI", dementia: "Dementia", ageing: "Ageing & care", any: "Any field" };
+  var ME_LABEL = { yes: ["b-good", "I can apply"], check: ["b-warn", "Check the rules"], no: ["b-bad", "Not eligible"] };
+  var ME_RANK = { yes: 0, check: 1, no: 2 };
+  var STAGE_LABEL = { before: ["b-good", "Before admission"], both: ["b-good", "Before or after admission"], after: ["b-neutral", "After enrolling"] };
+  var STAGE_RANK = { before: 0, both: 0, after: 1 };
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  FELL.forEach(function (f) {
+    var m = FME && FME.me && FME.me[f.id];
+    if (m) { f.me = m.me; f.me_reason = m.me_reason; }
+    f.topics = f.topics || [];
+    var d = daysLeft(f.deadline);
+    // once this cycle's deadline has passed, the next cycle's date (when known) is the one that counts
+    f._passed = d != null && d < 0;
+    f._eff = (f._passed || !f.deadline) && f.next_deadline ? f.next_deadline : f.deadline;
+    f._dl = daysLeft(f._eff);
+    f._dates = [f.deadline, f.next_deadline].filter(Boolean).map(function (s) { return String(s).slice(0, 10); });
+  });
+  function fInArea(f) { return f.region === "Any" || inArea(f.region); }
+  function upcoming(f) { return f._dl != null && f._dl >= 0; }
+  var WCOLS = [
+    { key: "name", label: "Fellowship" },
+    { key: "host", label: "Where" },
+    { key: "stage", label: "When to apply" },
+    { key: "_dl", label: "Deadline", num: true },
+    { key: "who", label: "Who can apply" },
+    { key: "topics", label: "Topics" },
+    { key: "_wstatus", label: "My status" }
+  ];
+  var wSortKey = "_dl", wSortDir = 1;
+
+  function wfiltered(skipDate) {
+    var q = val("wq").trim().toLowerCase(), stg = val("wStage"), me = val("wMe"), tp = val("wTopic"), dl = val("wDl"), st = val("wStatus");
+    var dt = skipDate ? null : dateTest(val("wDlMode"), val("wDate"));
+    return FELL.filter(function (f) {
+      if (!fInArea(f)) return false;
+      if (stg === "before" && f.stage === "after") return false;
+      if (stg === "after" && f.stage !== "after") return false;
+      if (me === "ok" && f.me === "no") return false;
+      if (me && me !== "ok" && f.me !== me) return false;
+      // a fellowship open to any field also serves every topic
+      if (tp && f.topics.indexOf(tp) < 0 && f.topics.indexOf("any") < 0) return false;
+      if (dl === "upcoming" && !upcoming(f)) return false;
+      if ((dl === "30" || dl === "60") && !(upcoming(f) && f._dl <= +dl)) return false;
+      if (dl === "passed" && !f._passed) return false;
+      if (dt && !f._dates.some(dt)) return false;
+      if (st === "__any" && !wstatus[f.id]) return false;
+      if (st && st !== "__any" && wstatus[f.id] !== st) return false;
+      if (q) {
+        var hay = [f.name, f.funder, f.host, f.country, f.region, f.covers, f.who, f.how, f.why_it_helps, f.deadline_note, f.me_reason,
+          f.topics.map(function (t) { return W_TOPICS[t] || t; }).join(" "), wstatus[f.id] || ""].join(" ").toLowerCase();
+        if (q.split(/\s+/).some(function (w) { return hay.indexOf(w) < 0; })) return false;
+      }
+      return true;
+    });
+  }
+  function wsort(rows) {
+    function dkey(f) { return f._dl == null ? 99999 : f._dl < 0 ? f._dl + 100000 : f._dl; }
+    function rank(map, k) { var r = map[k]; return r == null ? 3 : r; }
+    return rows.sort(function (a, b) {
+      var x, y;
+      if (wSortKey === "_dl") { x = dkey(a); y = dkey(b); }
+      else if (wSortKey === "_wstatus") { x = WSTATUSES.indexOf(wstatus[a.id] || ""); y = WSTATUSES.indexOf(wstatus[b.id] || ""); if (!x) x = 99; if (!y) y = 99; }
+      else if (wSortKey === "who") { x = rank(ME_RANK, a.me); y = rank(ME_RANK, b.me); }
+      else if (wSortKey === "stage") { x = rank(STAGE_RANK, a.stage); y = rank(STAGE_RANK, b.stage); }
+      else if (wSortKey === "topics") { x = a.topics.join(" "); y = b.topics.join(" "); }
+      else { x = String(a[wSortKey] || ""); y = String(b[wSortKey] || ""); }
+      var r = typeof x === "string" ? x.localeCompare(y) : x - y;
+      return r * wSortDir || dkey(a) - dkey(b) || String(a.name).localeCompare(String(b.name));
+    });
+  }
+  function wdl(f) {
+    var note = f.deadline_note ? "<small>" + esc(f.deadline_note) + "</small>" : "";
+    var day = function (d) { return '<span style="white-space:nowrap">' + fmtDate(d) + "</span> "; };
+    if (!f.deadline && !f.next_deadline)
+      return '<div class="dl"><span class="badge b-neutral">' + (f.deadline_status === "rolling" ? "Rolling" : "Not published") + "</span>" + note + "</div>";
+    if (f._passed)
+      return '<div class="dl"><small>This cycle closed ' + fmtDate(f.deadline) + "</small>" +
+        (f.next_deadline ? day(f.next_deadline) + dlBadge(f._dl) + "<small>next cycle</small>" : '<span class="badge b-neutral">passed</span>') + note + "</div>";
+    if (!f.deadline) return '<div class="dl">' + day(f.next_deadline) + dlBadge(f._dl) + "<small>next cycle</small>" + note + "</div>";
+    return '<div class="dl">' + day(f.deadline) + dlBadge(f._dl) + (f.deadline_status === "estimated" ? "<small>estimated from last cycle</small>" : "") + note + "</div>";
+  }
+  function wrender() {
+    document.getElementById("whead").innerHTML = headHtml(WCOLS, wSortKey, wSortDir);
+    var rows = wsort(wfiltered()), pick = val("wDate");
+    document.getElementById("wDate").parentNode.classList.toggle("on", !!pick);
+    var total = FELL.filter(fInArea).length;
+    document.getElementById("wcount").textContent = rows.length + " of " + total + " shown" + (pick ? ", " + dateDesc(val("wDlMode"), pick) : "");
+    renderTimeline();
+    if (!rows.length) {
+      var msg = FELL.length ? "No fellowships match these filters." : "No fellowship data yet. Run build_data.py.";
+      if (FELL.length && pick)
+        msg = "No fellowships with a " + esc(dateDesc(val("wDlMode"), pick)) + "." + nearDates([].concat.apply([], wfiltered(true).map(function (f) { return f._dates; })), pick);
+      document.getElementById("wbody").innerHTML = '<tr><td class="empty" colspan="' + WCOLS.length + '">' + msg + "</td></tr>";
+      return;
+    }
+    var A = function (u, t) { return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + t + "</a>" : t; };
+    document.getElementById("wbody").innerHTML = rows.map(function (f) {
+      var stg = STAGE_LABEL[f.stage] || ["b-neutral", f.stage || "unknown"], me = f.me && ME_LABEL[f.me];
+      var opens = f.opens ? (/^\d{4}-\d\d-\d\d$/.test(f.opens) ? fmtDate(f.opens) : f.opens) : "";
+      var more = (f.how ? "<p>" + esc(f.how) + "</p>" : "") + (f.why_it_helps ? "<p><b>Why it helps:</b> " + esc(f.why_it_helps) + "</p>" : "") +
+        (opens ? "<p><b>Opens:</b> " + esc(opens) + "</p>" : "") + (f.checked ? '<p class="terms">Checked on the official page ' + esc(fmtDate(f.checked)) + "</p>" : "");
+      return "<tr>" +
+        '<td class="fname"><b>' + A(f.url, esc(f.name)) + "</b><small>" + esc(f.funder || "") + "</small>" +
+          (f.covers ? '<div class="terms">' + esc(f.covers) + "</div>" : "") + (more ? "<details><summary>How to apply</summary>" + more + "</details>" : "") + "</td>" +
+        '<td class="fwhere">' + esc(f.host || "") + "<small>" + esc(f.country || (f.region === "Any" ? "US or Europe" : f.region || "")) + "</small></td>" +
+        '<td><span class="badge ' + stg[0] + '">' + esc(stg[1]) + "</span></td>" +
+        "<td>" + wdl(f) + "</td>" +
+        '<td class="fwho">' + (me ? '<span class="badge ' + me[0] + '">' + me[1] + "</span>" + (f.me_reason ? '<div class="mereason">' + esc(f.me_reason) + "</div>" : "") : "") +
+          '<div class="terms">' + esc(f.who || "") + "</div></td>" +
+        '<td><div class="topicrow">' + f.topics.map(function (t) { return '<span class="badge b-topic">' + esc(W_TOPICS[t] || t) + "</span>"; }).join("") + "</div></td>" +
+        "<td>" + selectHtml("wstatus", WSTATUSES, wstatus[f.id], f.id) + "</td></tr>";
+    }).join("");
+  }
+  // upcoming deadlines month by month, following the filters except the date picker; leaves out ones I cannot apply to
+  function renderTimeline() {
+    var box = document.getElementById("wtimeline");
+    var items = wfiltered(true).filter(function (f) { return upcoming(f) && f.me !== "no"; })
+      .sort(function (a, b) { return a._dl - b._dl || String(a.name).localeCompare(String(b.name)); });
+    box.classList.toggle("hidden", !items.length);
+    if (!items.length) return;
+    var months = {}, order = [];
+    items.forEach(function (f) { var k = String(f._eff).slice(0, 7); if (!months[k]) { months[k] = []; order.push(k); } months[k].push(f); });
+    box.innerHTML = "<h3>Upcoming deadlines" + (FME ? ", leaving out the ones I cannot apply to" : "") + ". Click one to show it.</h3>" + order.map(function (k) {
+      return '<div class="tl-month"><b>' + MONTHS[+k.slice(5, 7) - 1] + " " + k.slice(0, 4) + '</b><div class="tl-items">' + months[k].map(function (f) {
+        var d = String(f._eff).slice(0, 10), n = f.short || f.name;
+        var est = f._passed || !f.deadline || f.deadline_status === "estimated";
+        return '<a class="tl-item' + (f._dl <= 14 ? " soon" : "") + '" data-date="' + d + '" title="' +
+          esc(f.name + ", " + fmtDate(d) + (f._dl === 0 ? ", today" : ", in " + f._dl + " days") + (est ? ", date estimated" : "")) + '"><i>' + (+d.slice(8)) + (est ? "~" : "") + "</i>" +
+          esc(n.length > 42 ? n.slice(0, 40) + "..." : n) + "</a>";
+      }).join("") + "</div></div>";
+    }).join("");
+  }
+  function renderWStats() {
+    var F = FELL.filter(fInArea);
+    var cards = [[F.length, "fellowships listed", function () { wreset(); setVal("wMe", ""); }],
+      [F.filter(function (f) { return upcoming(f) && f._dl <= 30 && f.me !== "no"; }).length, "deadlines in next 30 days", function () { wreset(); setVal("wDl", "30"); if (FME) setVal("wMe", "ok"); }]];
+    if (FME) {
+      cards.push([F.filter(function (f) { return f.me === "yes" && f.stage !== "after"; }).length, "I can apply to before admission", function () { wreset(); setVal("wMe", "yes"); setVal("wStage", "before"); }]);
+      cards.push([F.filter(function (f) { return f.me === "check"; }).length, "worth checking the rules", function () { wreset(); setVal("wMe", "check"); }]);
+      cards.push([F.filter(function (f) { return f.me === "no"; }).length, "closed to me, with the reason", function () { wreset(); setVal("wMe", "no"); }]);
+    } else {
+      cards.push([F.filter(function (f) { return f.stage !== "after"; }).length, "can be applied for before admission", function () { wreset(); setVal("wStage", "before"); }]);
+    }
+    cards.push([F.filter(function (f) { return wstatus[f.id]; }).length, "marked by me", function () { wreset(); setVal("wStatus", "__any"); }]);
+    statCards("wstats", cards, wrender);
+  }
+  // with my verdicts loaded, the default view hides the ones closed to me (a stat card shows them, with reasons)
+  function wreset() { ["wq", "wStage", "wTopic", "wDl", "wStatus", "wDate"].forEach(function (id) { setVal(id, ""); }); setVal("wMe", FME ? "ok" : ""); setVal("wDlMode", "on"); wSortKey = "_dl"; wSortDir = 1; }
+  function renderWFoot() {
+    document.getElementById("wfoot").innerHTML =
+      "<p><b>Before admission</b>: you apply yourself, before or alongside the PhD application, and an award makes the PhD application much stronger. <b>After enrolling</b>: only for enrolled PhD students, often through a university nomination; listed so you can plan for later years.</p>" +
+      "<p><b>Deadline</b>: read on each official page" + (FMETA.checked ? " on " + esc(fmtDate(FMETA.checked)) : "") + ". When this cycle has closed, the next cycle's date is shown. <b>Estimated</b>, or a ~ in the timeline, means the funder has not published the date yet, so last cycle's date was moved forward one year. University nominations and recommendation letters are often due weeks before the funder's date. <b>Always check the official page before you apply.</b></p>" +
+      "<p><b>Add to calendar</b> downloads the upcoming deadlines in the current view as a calendar file, with reminders 14 and 3 days before each one. Open the file to add them to Outlook or Google Calendar.</p>" +
+      (FME ? "<p>The <b>I can apply</b> verdicts, and the scholarships tied to citizenship, come from <code>fellowships_me.js</code>, which stays on this PC and is not on GitHub.</p>" : "");
+  }
+  function icsText(s) { return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+  function icsFold(line) { var out = []; while (line.length > 74) { out.push(line.slice(0, 74)); line = " " + line.slice(74); } out.push(line); return out.join("\r\n"); }
+  function ymdCompact(dt) { return dt.getFullYear() + String(dt.getMonth() + 1).padStart(2, "0") + String(dt.getDate()).padStart(2, "0"); }
+  document.getElementById("wics").onclick = function () {
+    var rows = wsort(wfiltered()).filter(function (f) { return upcoming(f) && f.me !== "no"; });
+    if (!rows.length) { alert("No upcoming deadlines in this view."); return; }
+    var stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+    var L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//phd-search//fellowships//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:PhD fellowship deadlines"];
+    rows.forEach(function (f) {
+      var d = String(f._eff).slice(0, 10), start = new Date(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+      var end = new Date(start.getTime()); end.setDate(end.getDate() + 1);
+      var est = f._passed || !f.deadline || f.deadline_status === "estimated" ? "The date is an estimate: confirm it on the official page." : "";
+      L.push("BEGIN:VEVENT", "UID:" + f.id + "-" + ymdCompact(start) + "@phd-fellowships", "DTSTAMP:" + stamp,
+        "DTSTART;VALUE=DATE:" + ymdCompact(start), "DTEND;VALUE=DATE:" + ymdCompact(end),
+        icsFold("SUMMARY:" + icsText("Deadline: " + f.name)),
+        icsFold("DESCRIPTION:" + icsText([f.funder, f.deadline_note, est, f.how, f.url].filter(Boolean).join("\n"))));
+      if (f.url) L.push(icsFold("URL:" + f.url));
+      [14, 3].forEach(function (n) {
+        L.push("BEGIN:VALARM", "ACTION:DISPLAY", icsFold("DESCRIPTION:" + icsText("In " + n + " days: " + f.name)), "TRIGGER:-P" + n + "D", "END:VALARM");
+      });
+      L.push("END:VEVENT");
+    });
+    L.push("END:VCALENDAR");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([L.join("\r\n") + "\r\n"], { type: "text/calendar" }));
+    a.download = "phd_fellowship_deadlines.ics"; a.click();
+  };
+  document.getElementById("wMe").classList.toggle("hidden", !FME);
+  if (FME) setVal("wMe", "ok");
+
   // ================= shared =================
   function buildSelects() {
     var sel = document.getElementById("fRegion"), cur = sel.value;
@@ -832,9 +1116,11 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     view = v;
     document.getElementById("vPrograms").classList.toggle("hidden", v !== "programs");
     document.getElementById("vOpenings").classList.toggle("hidden", v !== "openings");
+    document.getElementById("vFellowships").classList.toggle("hidden", v !== "fellowships");
     Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.classList.toggle("on", b.getAttribute("data-v") === v); });
-    try { history.replaceState(null, "", v === "openings" ? "#openings" : "#programs"); } catch (e) {}
+    try { history.replaceState(null, "", "#" + v); } catch (e) {}
     if (v === "openings") { renderOStats(); orender(); renderOFoot(); markSeen(); }
+    else if (v === "fellowships") { renderWStats(); wrender(); renderWFoot(); }
     else { renderStats(); render(); }
     updateTabBadge();
   }
@@ -846,7 +1132,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   }
 
   // status filter options
-  [["fStatus", STATUSES], ["oStatus", OSTATUSES]].forEach(function (p) {
+  [["fStatus", STATUSES], ["oStatus", OSTATUSES], ["wStatus", WSTATUSES]].forEach(function (p) {
     var fs = document.getElementById(p[0]);
     p[1].slice(1).forEach(function (s) { var o = document.createElement("option"); o.value = s; o.textContent = s; fs.appendChild(o); });
   });
@@ -857,7 +1143,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   document.getElementById("tabs").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (b) showView(b.getAttribute("data-v"));
   });
-  window.addEventListener("hashchange", function () { var v = location.hash === "#openings" ? "openings" : "programs"; if (v !== view) showView(v); });
+  window.addEventListener("hashchange", function () { var v = viewFromHash(); if (v !== view) showView(v); });
 
   document.getElementById("head").addEventListener("click", function (e) {
     var th = e.target.closest("th"); if (!th) return;
@@ -905,6 +1191,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   // and put the default sort back when the date is cleared, unless a column header was clicked meanwhile
   var autoSort = { f: false, o: false };
   function onDateChange(isOpen) {
+    if (isOpen === "w") { wrender(); return; }  // fellowships already sort by deadline
     if (isOpen) {
       if (val("oDate") && val("oDlMode") !== "on" && oSortKey === "_default") { oSortKey = "_dl"; oSortDir = 1; autoSort.o = true; }
       else if (!val("oDate") && autoSort.o && oSortKey === "_dl") { oSortKey = "_default"; oSortDir = 1; autoSort.o = false; }
@@ -915,18 +1202,34 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
       render();
     }
   }
-  [["fDlMode", 0], ["fDate", 0], ["oDlMode", 1], ["oDate", 1]].forEach(function (p) {
+  [["fDlMode", 0], ["fDate", 0], ["oDlMode", 1], ["oDate", 1], ["wDlMode", "w"], ["wDate", "w"]].forEach(function (p) {
     document.getElementById(p[0]).addEventListener("change", function () { onDateChange(p[1]); });
   });
   Array.prototype.forEach.call(document.querySelectorAll(".dateclear"), function (btn) {
-    btn.onclick = function () { var id = btn.getAttribute("data-for"); setVal(id, ""); onDateChange(id === "oDate"); };
+    btn.onclick = function () { var id = btn.getAttribute("data-for"); setVal(id, ""); onDateChange(id === "wDate" ? "w" : id === "oDate"); };
   });
-  // "nearest days" chips in an empty result jump to that day
-  [["body", "fDate", "fDlMode", 0], ["obody", "oDate", "oDlMode", 1]].forEach(function (p) {
+  // "nearest days" chips in an empty result, and the fellowship timeline, jump to that day
+  [["body", "fDate", "fDlMode", 0], ["obody", "oDate", "oDlMode", 1], ["wbody", "wDate", "wDlMode", "w"], ["wtimeline", "wDate", "wDlMode", "w"]].forEach(function (p) {
     document.getElementById(p[0]).addEventListener("click", function (e) {
-      var a = e.target.closest("a.datechip"); if (!a) return;
+      var a = e.target.closest("a.datechip, a.tl-item"); if (!a) return;
       e.preventDefault(); setVal(p[1], a.getAttribute("data-date")); setVal(p[2], "on"); onDateChange(p[3]);
     });
+  });
+  ["wq", "wStage", "wMe", "wTopic", "wDl", "wStatus"].forEach(function (id) {
+    document.getElementById(id).addEventListener(id === "wq" ? "input" : "change", wrender);
+  });
+  document.getElementById("whead").addEventListener("click", function (e) {
+    var th = e.target.closest("th"); if (!th) return;
+    var k = th.getAttribute("data-k");
+    if (k === wSortKey) wSortDir = -wSortDir; else { wSortKey = k; wSortDir = 1; }
+    wrender();
+  });
+  document.getElementById("wbody").addEventListener("change", function (e) {
+    if (e.target.matches("select.wstatus")) {
+      var id = e.target.getAttribute("data-id");
+      if (e.target.value) wstatus[id] = e.target.value; else delete wstatus[id];
+      save(WSTATUS_KEY, wstatus); renderWStats();
+    }
   });
   Array.prototype.forEach.call(document.querySelectorAll(".themebtn"), function (btn) {
     btn.onclick = function () {
