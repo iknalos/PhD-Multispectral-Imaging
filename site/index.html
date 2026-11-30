@@ -82,6 +82,8 @@ td.otitle small { display: block; color: var(--muted); font-size: 12.5px; margin
 .b-warn { background: var(--warn-soft); color: var(--warn); }
 .b-bad { background: var(--bad-soft); color: var(--bad); }
 .b-neutral { background: var(--neutral-soft); color: var(--muted); }
+.b-topic { background: var(--accent-soft); color: var(--accent); }
+.topicrow { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px; }
 a.openlink { cursor: pointer; text-decoration: none; }
 a.openlink:hover { outline: 1px solid var(--good); }
 .dl small { display: block; color: var(--muted); }
@@ -200,6 +202,14 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
       <select id="oRel" title="Match strength">
         <option value="">Match: any</option>
         <option value="core">Core spectral-imaging only</option>
+      </select>
+      <select id="oTopic" title="Research topic">
+        <option value="">Topic: all</option>
+        <option value="spectral">Spectral imaging</option>
+        <option value="__care">Responsible AI, dementia or ageing</option>
+        <option value="rai">Responsible AI</option>
+        <option value="dementia">Dementia &amp; Alzheimer's</option>
+        <option value="ageing">Ageing &amp; care of older adults</option>
       </select>
       <select id="oCountry" title="Country"></select>
       <select id="oStatus" title="My status">
@@ -326,11 +336,14 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
       if (OPEN.some(function (o) { return o.origin === "check" && o.uni_id === u.id && similar(p.title, o.title); })) return;
       OPEN.push({ id: "research-" + u.id + "-" + i, title: p.title, org: u.university, uni_id: u.id, country: u.country, url: p.url,
         deadline: p.deadline, posted: null, first_seen: META.researched || null, active: true, relevance: "research",
-        matched: [], snippet: p.note || "", source: "Found during research", origin: "research" });
+        matched: [], snippet: p.note || "", source: "Found during research", origin: "research", topics: { spectral: [] } });
     });
   });
   OPEN.forEach(function (o) {
     var u = o.uni_id && byId[o.uni_id];
+    // older openings.js files have no topics field: a spectral match is the only topic then
+    if (!o.topics) { o.topics = {}; if (o.relevance) o.topics.spectral = o.matched || []; }
+    o._care = !!(o.topics.rai || o.topics.dementia || o.topics.ageing);
     o._dl = daysLeft(o.deadline);
     o._open = o.active !== false && (o._dl == null || o._dl >= 0);
     o._uni = u ? u.university : (o.org || "");
@@ -563,21 +576,26 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     { key: "_ostatus", label: "My status" }
   ];
   var REL_RANK = { core: 0, research: 1, adjacent: 2 };
-  function rr(o) { var r = REL_RANK[o.relevance]; return r == null ? 3 : r; }
+  // a responsible-AI, dementia or ageing match ranks with hand-found posts, above adjacent spectral ones
+  function rr(o) { var r = REL_RANK[o.relevance]; r = r == null ? 3 : r; return o._care ? Math.min(r, 1) : r; }
+  var TOPIC_NAMES = { rai: "Responsible AI", dementia: "Dementia & Alzheimer's", ageing: "Ageing & care" };
   var oSortKey = "_default", oSortDir = 1;
 
   function ofiltered() {
-    var q = val("oq").trim().toLowerCase(), show = val("oShow"), rel = val("oRel"), c = val("oCountry"), st = val("oStatus");
+    var q = val("oq").trim().toLowerCase(), show = val("oShow"), rel = val("oRel"), c = val("oCountry"), st = val("oStatus"), tp = val("oTopic");
     return OPEN.filter(function (o) {
       if (!inArea(o._area)) return false;
       if (show === "open" && !o._open) return false;
       if (show === "new" && !o._new) return false;
       if (rel === "core" && o.relevance !== "core") return false;
+      if (tp === "__care" && !o._care) return false;
+      if (tp && tp !== "__care" && !o.topics[tp]) return false;
       if (c && o._country !== c) return false;
       if (st === "__any" && !ostatus[o.id]) return false;
       if (st && st !== "__any" && ostatus[o.id] !== st) return false;
       if (q) {
-        var hay = [o.title, o._uni, o.org, o._country, (o.matched || []).join(" "), o.snippet, o.source, ostatus[o.id] || ""].join(" ").toLowerCase();
+        var tw = Object.keys(o.topics).map(function (k) { return (TOPIC_NAMES[k] || "spectral imaging") + " " + (o.topics[k] || []).join(" "); }).join(" ");
+        var hay = [o.title, o._uni, o.org, o._country, (o.matched || []).join(" "), tw, o.snippet, o.source, ostatus[o.id] || ""].join(" ").toLowerCase();
         if (q.split(/\s+/).some(function (w) { return hay.indexOf(w) < 0; })) return false;
       }
       return true;
@@ -604,10 +622,19 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
     return '<div class="dl"><span style="white-space:nowrap">' + fmtDate(o.deadline) + '</span> <span class="badge ' + cls + '">' + (d < 0 ? "closed" : d === 0 ? "today" : d + " days") + "</span></div>";
   }
   function relBadge(o) {
-    var b = o.relevance === "core" ? '<span class="badge b-good">Core</span>'
-      : o.relevance === "research" ? '<span class="badge b-warn" title="Found by hand during the research pass, not by the daily check">Research</span>'
-      : '<span class="badge b-neutral">Adjacent</span>';
-    return b + ((o.matched || []).length ? '<div class="terms">' + esc(o.matched.slice(0, 5).join(", ")) + "</div>" : "");
+    var h = "";
+    if (o.relevance) {
+      h += o.relevance === "core" ? '<span class="badge b-good" title="Spectral imaging">Core</span>'
+        : o.relevance === "research" ? '<span class="badge b-warn" title="Found by hand during the research pass, not by the daily check">Research</span>'
+        : '<span class="badge b-neutral" title="Spectral imaging, adjacent">Adjacent</span>';
+      if ((o.matched || []).length) h += '<div class="terms">' + esc(o.matched.slice(0, 5).join(", ")) + "</div>";
+    }
+    ["rai", "dementia", "ageing"].forEach(function (k) {
+      if (!o.topics[k]) return;
+      h += '<div class="topicrow"><span class="badge b-topic">' + esc(TOPIC_NAMES[k]) + "</span></div>" +
+        '<div class="terms">' + esc(o.topics[k].slice(0, 4).join(", ")) + "</div>";
+    });
+    return h;
   }
   function orender() {
     document.getElementById("ohead").innerHTML = headHtml(OCOLS, oSortKey, oSortDir);
@@ -643,12 +670,13 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
       [open.length, "open positions", function () { oreset(); }],
       [O.filter(function (o) { return o._new; }).length, "new since my last visit", function () { oreset(); setVal("oShow", "new"); }],
       [open.filter(function (o) { return o.relevance === "core"; }).length, "core spectral-imaging matches", function () { oreset(); setVal("oRel", "core"); }],
+      [open.filter(function (o) { return o._care; }).length, "responsible AI, dementia or ageing", function () { oreset(); setVal("oTopic", "__care"); }],
       [open.filter(function (o) { return o._dl != null && o._dl <= 14; }).length, "closing within 14 days", function () { oreset(); oSortKey = "_dl"; oSortDir = 1; }],
       [O.filter(function (o) { return ostatus[o.id]; }).length, "marked by me", function () { oreset(); setVal("oShow", "all"); setVal("oStatus", "__any"); }]
     ];
     statCards("ostats", cards, orender);
   }
-  function oreset() { setVal("oq", ""); setVal("oShow", "open"); setVal("oRel", ""); setVal("oCountry", ""); setVal("oStatus", ""); oSortKey = "_default"; oSortDir = 1; }
+  function oreset() { setVal("oq", ""); setVal("oShow", "open"); setVal("oRel", ""); setVal("oTopic", ""); setVal("oCountry", ""); setVal("oStatus", ""); oSortKey = "_default"; oSortDir = 1; }
   function renderOFoot() {
     var h = "";
     if (!OMETA) h += "<p><b>The daily check has not run yet.</b> It runs <code>check_openings.py</code> every morning and writes the results here.</p>";
@@ -664,7 +692,8 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
             '<td class="num">' + esc(s.listed == null ? "" : s.listed) + '</td><td class="num">' + esc(s.phd == null ? "" : s.phd) + '</td><td class="num">' + esc(s.matched == null ? "" : s.matched) + "</td><td>" + esc(s.error || s.warning || "") + "</td></tr>";
         }).join("") + "</tbody></table></details>";
     }
-    h += "<p><b>NEW</b> marks openings you have not yet seen in this browser. <b>Core</b>: the posting mentions multispectral, hyperspectral or spectral imaging, spectral filters, metasurfaces, colour imaging or similar. <b>Adjacent</b>: computer vision, imaging optics, remote sensing or similar. <b>Research</b>: found by hand during the research pass. Always read the posting itself before applying.</p>";
+    h += "<p><b>NEW</b> marks openings you have not yet seen in this browser. <b>Core</b>: the posting mentions multispectral, hyperspectral or spectral imaging, spectral filters, metasurfaces, colour imaging or similar. <b>Adjacent</b>: computer vision, imaging optics, remote sensing or similar. <b>Research</b>: found by hand during the research pass. Always read the posting itself before applying.</p>" +
+      "<p>Three more topics are matched in every Nordic PhD post. <b>Responsible AI</b>: trustworthy, explainable, fair or privacy-preserving AI, AI ethics, AI governance and regulation. <b>Dementia &amp; Alzheimer's</b>: dementia, Alzheimer's, cognitive decline, neurodegeneration. <b>Ageing &amp; care</b>: older adults, ageing research, elderly care, nursing homes, health and care services, welfare and assistive technology. Words in English, Swedish, Norwegian, Danish and Finnish count; a word mentioned only once in passing does not, unless it is in the title. A post can carry several topics.</p>";
     document.getElementById("ofoot").innerHTML = h;
   }
 
@@ -776,7 +805,7 @@ details.health summary { cursor: pointer; margin: 8px 0 4px; }
   ["q", "fGre", "fFit", "fDl", "fRegion", "fStatus"].forEach(function (id) {
     document.getElementById(id).addEventListener(id === "q" ? "input" : "change", render);
   });
-  ["oq", "oShow", "oRel", "oCountry", "oStatus"].forEach(function (id) {
+  ["oq", "oShow", "oRel", "oTopic", "oCountry", "oStatus"].forEach(function (id) {
     document.getElementById(id).addEventListener(id === "oq" ? "input" : "change", orender);
   });
   Array.prototype.forEach.call(document.querySelectorAll(".themebtn"), function (btn) {

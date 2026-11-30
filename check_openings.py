@@ -119,10 +119,21 @@ UNIS = {
     "university-of-southern-denmark": ("University of Southern Denmark", "Denmark"),
     "university-of-iceland": ("University of Iceland", "Iceland"),
     "reykjavik-university": ("Reykjavik University", "Iceland"),
+    # added 2026-11-30 for the ageing, care and dementia topics
+    "oslomet": ("OsloMet Oslo Metropolitan University", "Norway"),
+    "western-norway-university-of-applied-sciences": ("Western Norway University of Applied Sciences (HVL)", "Norway"),
+    "vid-specialized-university": ("VID Specialized University", "Norway"),
+    "nord-university": ("Nord University", "Norway"),
+    "karlstad-university": ("Karlstad University", "Sweden"),
 }
 
 # Organisation names (lower case substrings) -> uni id, for sources that list several employers.
 ORG_ALIASES = [
+    ("oslomet", "oslomet"), ("oslo metropolitan", "oslomet"), ("storbyuniversitetet", "oslomet"),
+    ("western norway university", "western-norway-university-of-applied-sciences"),
+    ("høgskulen på vestlandet", "western-norway-university-of-applied-sciences"),
+    ("vid specialized", "vid-specialized-university"), ("vid vitenskapelige", "vid-specialized-university"),
+    ("nord university", "nord-university"), ("nord universitet", "nord-university"),
     ("ntnu", "norwegian-university-of-science-and-technology"),
     ("norwegian university of science", "norwegian-university-of-science-and-technology"),
     ("university of oslo", "university-of-oslo"), ("universitetet i oslo", "university-of-oslo"),
@@ -145,6 +156,10 @@ JOBBNORGE_EMPLOYERS = {
     1596: "university-of-south-eastern-norway",
     1573: "university-of-agder",
     867: "university-of-stavanger",
+    2899: "oslomet",
+    1750: "western-norway-university-of-applied-sciences",
+    1668: "vid-specialized-university",
+    1652: "nord-university",
 }
 
 
@@ -583,6 +598,53 @@ def classify(title, text):
     return None, []
 
 
+# Extra topics beside spectral imaging (added 2026-11-30): responsible AI, dementia and
+# Alzheimer's, and ageing and care of older adults. Same (label, regex, minimum mentions
+# when not in the title) scheme as ADJ_TERMS. Bare "ageing"/"aging" is left out on purpose:
+# battery, material and polymer ageing ads use it all the time.
+TOPIC_TERMS = {
+    "rai": [
+        ("responsible AI", _rx(r"\bresponsible (?:ai|artificial intelligence|machine learning|computing|data science)\b|\bansvarsfull (?:ai|artificiell)|\bansvarlig (?:ki|kunstig|ai)\b|\bvastuullis\w* tekoäl"), 1),
+        ("trustworthy AI", _rx(r"\btrustworthy (?:ai|artificial intelligence|machine learning|ml|autonomous)|\btillförlitlig (?:ai|artificiell)|\bluotettav\w* tekoäl|\bpålitelig (?:ki|kunstig)"), 1),
+        ("AI ethics", _rx(r"\b(?:ai|machine|algorithmic) ethics\b|\bethics (?:of|in) (?:ai|artificial intelligence|algorithms|technology|data|machine learning)\b|\bethical (?:ai|artificial intelligence|machine learning)\b|\bai[- ]etik|\btekoälyn etiik|\bteknologietikk|\bteknikens etik"), 1),
+        ("explainable AI", _rx(r"\bexplainable (?:ai|artificial intelligence|machine learning|ml|deep learning|models?|predictions?|methods?)\b|\bexplainability\b|\bxai\b|\binterpretab(?:le|ility) (?:of )?(?:ai|machine learning|ml|deep learning|neural)|\bförklarbar (?:ai|artificiell|maskininlärning)|\bselitettäv\w* tekoäl"), 2),
+        ("algorithmic fairness", _rx(r"\b(?:algorithmic|ai|ml|model) fairness\b|\bfairness (?:in|of) (?:ai|machine learning|ml|algorithm)|\bfair (?:machine learning|ai)\b|\b(?:algorithmic|ai) bias\b|\bbias(?:es)? in (?:ai|machine learning|algorithm)"), 1),
+        ("AI governance", _rx(r"\bai governance\b|\bthe (?:eu )?ai act\b|\bai regulation|\bai policy\b|\b(?:regulat\w*|governance|accountability|oversight|auditing) (?:\w+ ){0,3}(?:of|for) (?:ai|artificial intelligence|algorithms|algorithmic systems)\b"), 1),
+        ("privacy-preserving AI", _rx(r"\bprivacy[- ]preserving (?:ai|machine learning|ml|learning|data analys\w*|analytics|federated|health data|deep learning)|\bdifferential privacy\b|\bprivacy (?:in|of) (?:ai|machine learning|llms?|large language models)"), 1),
+        ("federated learning", _rx(r"\bfederated learning\b"), 2),
+        ("human-centred AI", _rx(r"\bhuman[- ]cent(?:er|re)d (?:ai|artificial intelligence|machine learning)|\bhuman[- ]ai (?:interaction|collaboration|teaming)|\bsocietal (?:impacts?|implications|aspects|consequences) of (?:ai|artificial intelligence)"), 1),
+        ("AI and society", _rx(r"\bai (?:and|&|in) society\b"), 2),
+    ],
+    "dementia": [
+        ("dementia", _rx(r"\bdementi|\bdemens|\bmuistisairau|\bmuistisairas"), 2),
+        ("Alzheimer's", _rx(r"\balzheimer"), 2),
+        ("cognitive decline", _rx(r"\bcognitive (?:decline|impairment|ageing|aging|frailty)|\bmild cognitive|\bkognitiv (?:svikt|svekkelse|svækkelse|nedsättning)|\bkognitiivi\w* heikkene"), 2),
+        ("neurodegeneration", _rx(r"\bneurodegenerat|\bnevrodegenerat|\bneurodegenerativ"), 2),
+    ],
+    "ageing": [
+        ("older adults", _rx(r"\bolder (?:adults?|people|persons?|individuals|patients|population|women|men|workers|drivers|citizens)\b|\belderly\b|\bseniors\b|\bäldre (?:personer|människor|vuxna|patienter)|\beldre (?:personer|mennesker|voksne|pasienter)|\bældre (?:mennesker|personer|borgere)|\bikääntyne|\bikäihmi|\bvanhu(?:s|ks)"), 2),
+        ("ageing research", _rx(r"\bhealthy (?:ageing|aging)|\bactive (?:ageing|aging)|\b(?:ageing|aging) (?:population|society|societies|people|persons|adults|and health|well|in place|research|workforce)\b|\bpopulation (?:ageing|aging)|\bgerontolog|\bgeriatri|\bgerontechnolog|\bäldreforskning|\baldringsforskning|\baldring\b|\bikääntymi"), 1),
+        ("elderly care", _rx(r"\b(?:elderly|elder|aged|geriatric|dementia|long[- ]term|residential|nursing[- ]home) care\b|\beldercare|\bnursing homes?\b|\bcare homes?\b|\bhome[- ]care\b|\bäldreomsorg|\beldreomsorg|\bældrepleje|\bhemtjänst|\bhjemmetjeneste|\bhjemmesykepleie|\bsykehjem|\bplejehjem|\bvanhustyö|\bvanhuspalvel|\bkotihoi|\bhoivakoti|\bomsorgsforskning|\bcare research\b"), 1),
+        ("health and care services", _rx(r"\bhelse- og omsorgstjenest|\bomsorgstjenest|\bkommunale helse- og omsorg|\bsocial care\b|\b(?:health|social) and (?:social )?care services\b|\bcare services for older"), 2),
+        ("welfare / assistive technology", _rx(r"\bwelfare technolog|\bvelferdsteknologi|\bvälfärdsteknik|\bvelfærdsteknologi|\bhyvinvointiteknologi|\bassistive (?:technolog|robot|device|living)|\bambient assisted living|\b(?:ageing|aging) in place\b|\bfrailty\b|\bfall (?:detection|prevention|risk)"), 2),
+    ],
+}
+TOPIC_LABELS = {"spectral": "Spectral imaging", "rai": "Responsible AI",
+                "dementia": "Dementia & Alzheimer's", "ageing": "Ageing & care"}
+
+
+def classify_topics(title, text):
+    """{topic: [matched labels]} for the extra topics; empty dict when none match."""
+    title = title or ""
+    body = text or ""
+    out = {}
+    for topic, terms in TOPIC_TERMS.items():
+        hit = [lab for lab, rx, need in terms if rx.search(title) or len(rx.findall(body)) >= need]
+        if hit:
+            out[topic] = hit
+    return out
+
+
 REF_RX = re.compile(r"(?i)(?:reference (?:number|no)\.?|ref\.? ?no\.?|diarienummer|dnr\.?|referensnummer|"
                     r"ärendenummer|case (?:number|no)\.?|saksnummer|journal ?n(?:o|r)\.?)[\s:]*"
                     r"((?:[A-Z]{2,6}[ -]?)?20\d\d[/-]\d{2,6})")
@@ -756,7 +818,7 @@ def jobbnorge():
                                posted=j.get("publicationDate"), text=j.get("summary") or "",
                                hint=hint, detail=jobbnorge_detail(j["id"])))
         return out
-    return Source("Jobbnorge (NTNU, UiO, UiB, UiT, NMBU, USN, UiA, UiS)", url, run, expect_min=40, norway=True)
+    return Source("Jobbnorge (NTNU, UiO, UiB, UiT, NMBU, USN, UiA, UiS, OsloMet, HVL, VID, Nord)", url, run, expect_min=40, norway=True)
 
 
 def jobbnorge_detail(jid):
@@ -1192,6 +1254,7 @@ def build_sources():
         varbi("ki", "karolinska-institutet"),
         varbi("miun", "mid-sweden-university"),
         varbi("hh", "halmstad-university"),
+        varbi("kau", "karlstad-university"),
         varbi("oulunyliopisto", "university-of-oulu"),
         varbi("uef", "university-of-eastern-finland"),
         reachmee("chalmers", "I003", "304", [("5", "a72aeedd63ec10de71e46f8d91d0d57c", "UK"),
@@ -1432,6 +1495,7 @@ def main(argv=None):
         c = p["cache"]
         text = c.get("text") or p["text"]
         relevance, matched = classify(p["title"], text)
+        topics = classify_topics(p["title"], text)
         rec = postings.get(pid)
         if rec is None:
             rec = {"first_seen": today}
@@ -1442,7 +1506,8 @@ def main(argv=None):
             "deadline": p["deadline"] or c.get("deadline") or rec.get("deadline"),
             "posted": p["posted"] or c.get("posted") or rec.get("posted"),
             "last_seen": today, "active": True, "relevance": relevance, "matched": matched,
-            "snippet": snippet(text) if relevance else "", "source": p["source"], "ref": ref_number(text),
+            "topics": topics,
+            "snippet": snippet(text) if (relevance or topics) else "", "source": p["source"], "ref": ref_number(text),
         })
         rec.pop("inactive_since", None)
 
@@ -1465,7 +1530,7 @@ def main(argv=None):
             new_ids.difference_update(ids)
     for pid in seen:
         rec = postings.get(pid)
-        if rec and rec.get("last_seen") == today and rec.get("relevance") and not rec.get("dup_of"):
+        if rec and rec.get("last_seen") == today and (rec.get("relevance") or rec.get("topics")) and not rec.get("dup_of"):
             src_stats[rec["source"]]["matched"] += 1
             if pid in new_ids:
                 new_this_run.append(dict(rec, id=pid))
@@ -1530,14 +1595,18 @@ def main(argv=None):
     # ---- outputs
     matched_all = []
     for pid, rec in postings.items():
-        if not rec.get("relevance") or rec.get("dup_of"):
+        if not (rec.get("relevance") or rec.get("topics")) or rec.get("dup_of"):
             continue
+        tp = dict(rec.get("topics") or {})
+        if rec.get("relevance"):
+            tp = dict({"spectral": rec.get("matched") or []}, **tp)
         matched_all.append({
             "id": pid, "title": rec.get("title"), "org": rec.get("org"), "uni_id": rec.get("uni_id"),
             "country": rec.get("country"), "url": rec.get("url"), "deadline": rec.get("deadline"),
             "posted": rec.get("posted"), "first_seen": rec.get("first_seen"), "last_seen": rec.get("last_seen"),
             "active": bool(rec.get("active")), "relevance": rec.get("relevance"), "matched": rec.get("matched") or [],
             "snippet": rec.get("snippet") or "", "source": rec.get("source"),
+            "topics": tp,
         })
     matched_all.sort(key=lambda r: (not r["active"], r["relevance"] != "core", r["deadline"] or "9999", r["title"] or ""))
     new_today = sum(1 for r in matched_all if r["first_seen"] == today)

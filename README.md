@@ -2,7 +2,7 @@
 
 Created 2026-11-09, Nordic universities and the daily openings check added 2026-11-11.
 
-The page has two parts. **Programs** is a sortable list of US programs for Fall 2027 entry, about 100 of them, plus Nordic universities and institutes. All of them have research groups in one or more of: multispectral, hyperspectral or spectral imaging; spectral filters and metasurface cameras; computational imaging; imaging optics. **Openings** lists PhD positions currently advertised at Nordic universities in this area, refreshed once a day.
+The page has two parts. **Programs** is a sortable list of US programs for Fall 2027 entry, about 100 of them, plus Nordic universities and institutes. All of them have research groups in one or more of: multispectral, hyperspectral or spectral imaging; spectral filters and metasurface cameras; computational imaging; imaging optics. **Openings** lists PhD positions currently advertised at Nordic universities in this area, and since 2026-11-30 also in responsible AI, dementia and Alzheimer's, and ageing and care of older adults. It is refreshed once a day.
 
 Use the **All / US / Europe** switch at the top right to choose an area. The page remembers your choice.
 
@@ -34,6 +34,13 @@ My status and notes typed into the page are saved in this browser's localStorage
 - **Core:** multispectral, hyperspectral, spectral imaging, spectral filters, metasurfaces, colour imaging, image sensors.
 - **Adjacent:** computer vision, imaging optics, remote sensing, plant phenotyping.
 
+Three more topics, added 2026-11-30, are matched in every doctoral post. They show as their own badges, and the **Topic** filter selects them:
+- **Responsible AI:** trustworthy, explainable, fair or privacy-preserving AI, AI ethics, AI governance and regulation.
+- **Dementia & Alzheimer's:** dementia, Alzheimer's, cognitive decline, neurodegeneration.
+- **Ageing & care:** older adults, ageing research, elderly care and nursing homes, health and care services, welfare and assistive technology.
+
+The keywords are in English, Swedish, Norwegian, Danish and Finnish and live in `TOPIC_TERMS` in `check_openings.py`. Broad words must appear twice unless they are in the title, so a passing mention or department boilerplate does not count. Bare "ageing" is not used, because battery and material ads use it.
+
 It writes `site/openings.js` and appends one line per run to `logs/openings.log`. When it finds a new match, Windows shows a notification; clicking it opens the Openings tab.
 
 - **Every time you open the site:** `start.bat` runs the check first, which takes about 30 seconds.
@@ -41,7 +48,7 @@ It writes `site/openings.js` and appends one line per run to `logs/openings.log`
   `powershell -NoProfile -ExecutionPolicy Bypass -File install_daily_check.ps1`
 - **Run it now by hand:** `python check_openings.py`. Add `--no-notify` to skip the notification.
 - **Stop the daily task:** `schtasks /Delete /TN "PhD Openings Daily Check" /F`.
-- **Sources:** 33 public vacancy feeds, including Varbi, ReachMee, Jobbnorge (all Norwegian universities), TalentAdore, Workday, Emply and the university pages. EURAXESS and academicpositions.com are skipped, because they ignore script filters or show a bot challenge.
+- **Sources:** 34 public vacancy feeds, including Varbi, ReachMee, Jobbnorge (Norwegian universities, with OsloMet, HVL, VID and Nord University added 2026-11-30 for the care topics), Karlstad University, TalentAdore, Workday, Emply and the university pages. EURAXESS and academicpositions.com are skipped, because they ignore script filters or show a bot challenge.
 - **Relevance:** only real spectral-imaging terms count as Core. Remote sensing or nanophotonics on its own counts as Adjacent, because ecology, climate and quantum-optics ads use those words loosely.
 - **NEW badge:** marks openings you have not yet seen in this browser.
 - **Source health:** listed at the bottom of the Openings tab. A source that breaks shows as an error and does not look like "no jobs".
